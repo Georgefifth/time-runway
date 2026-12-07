@@ -91,4 +91,4 @@ anywhere. If you need a full-day plan, use one of those; this is the five-second
 
 ## License
 
-MIT. See `LICENSE`.
+MIT. See `LICENSE`. Bundled typefaces are under the SIL Open Font License; see `THIRD-PARTY-NOTICES.md`.
