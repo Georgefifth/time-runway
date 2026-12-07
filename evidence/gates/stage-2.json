@@ -2,7 +2,7 @@
   "stage": 2,
   "title": "Spec, design direction and slice contract",
   "exit": 1,
-  "at": "2026-12-07T10:12:08+00:00",
+  "at": "2026-12-07T10:14:11+00:00",
   "failed": [
     {
       "check": "independent slice contract review approves product value",
