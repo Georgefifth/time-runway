@@ -1,10 +1,8 @@
 {
   "stage": 1,
   "title": "Idea selection",
-  "exit": 10,
-  "at": "2026-12-07T10:07:19+00:00",
+  "exit": 0,
+  "at": "2026-12-07T10:07:59+00:00",
   "failed": [],
-  "human": [
-    "Pick one idea. Write it to project/brief.md and set `human_approved_idea: yes` in STATE.md."
-  ]
+  "human": []
 }

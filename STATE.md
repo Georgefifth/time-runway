@@ -2,10 +2,10 @@
 
 - hackathon: hack4service-neurohack
 - url: https://hack4service-neurohack.devpost.com/
-- stage: 1
+- stage: 2
 - status: in_progress
 - human_confirmed_eligible: yes
-- human_approved_idea: no
+- human_approved_idea: yes
 - human_approved_slice: no
 - human_approved_demo: no
 - human_submitted: no
@@ -70,6 +70,8 @@ comfortable; the remaining risk is design polish and the ten-second demo, not pl
 ## Log
 
 Newest first. One line per meaningful step: date, stage, what changed, which command proved it.
+
+- 2026-12-07 stage 1 approved: approved Idea D (Time Runway), wrote `project/brief.md`, set `human_approved_idea: yes`, `python3 scripts/gate.py 1` → PASSED (exit 0), advancing to stage 2.
 
 - 2026-12-07 stage 1: Round 3 discovery (Mastodon/HN first-hand time blindness and transitions, T1-T6; audited TimeSense, Tiimo, Structured, Time Timer, Google Calendar, Day Progress Bar, 5 More Minutes; `## Round 3 Sources` in `evidence/stage-1/sources.md`); wrote `## Idea D: Time Runway` with honest prior-art positioning; one fresh `fireworks/nexus` review returned `supported`; `python3 scripts/gate.py 1` → all automated checks pass, exit 10 awaiting the human's pick/approval of D.
 - 2026-12-07 stage 1: Round 2 discovery (r/autism idioms + ChatGPT interpretation habit, WCAG 3.1.3, COGA 4.4.4/4.4.12, scoping review, prior art incl. Rewordify/Between/Cuevera); wrote `evidence/stage-1/idea-c-dossier.md`, two fresh `fireworks/nexus` reviews returned `needs validation`; `python3 scripts/gate.py 1` → all automated checks pass, exit 10 awaiting the human's validation/new-direction/stop decision.
