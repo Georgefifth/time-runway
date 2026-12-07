@@ -27,13 +27,18 @@ requests. `src/time.ts` (pure clock maths + tests), `src/store.ts` (one localSto
 (state HTML), `src/main.ts` (state machine, test clock, chime, focus). `npm test` = 15 vitest cases;
 `npm run build` = tsc + vite.
 
-Open items: the slice evaluation is running (round 1); the background-tab case is unproven in headless Chromium
-(recorded honestly in `evidence/slice/notes.md`); visual refinement completed one round (round 2 timed out, not
-retried). Stopped before gate 3's human step on purpose.
+Round 1 of the slice evaluation returned FAIL (function 3, design 3, two P1s): the form was clipped at
+1366x625 and the repeat-on past-time button lied. Both were fixed, plus the 44px switches, the time-field focus
+ring, the "Set the next event" dead end, and the empty half of the Now/Passed/Switched cards (they now carry the
+scheduled time as a large figure). `slice-check.mjs` covers 99 assertions and passes on the live URL; probe is
+clean. Round 2 of the evaluation is running.
 
-Next: read the slice report, fix every P0/P1 and any score below threshold, re-review (max 3 rounds), tick the
-contract boxes the report passes, run `python3 scripts/gate.py 3`, then stop and ask the human to open the URL
-and set `human_approved_slice: yes`.
+The background-tab case is still unproven in headless Chromium (recorded honestly in `evidence/slice/notes.md`
+and in both review reports). Visual refinement completed one round (round 2 timed out, not retried).
+
+Next: read the round-2 report, fix any remaining P0/P1 or sub-threshold score, re-review if needed (max 3
+rounds), tick the contract boxes the report passes, run `python3 scripts/gate.py 3`, then stop and ask the human
+to open the URL and set `human_approved_slice: yes`.
 
 Do not edit these five files without re-running the contract review: `project/brief.md`, `project/spec.md`,
 `design/direction.md`, `design/ux-contract.md`, `contracts/slice.md`.
