@@ -17,6 +17,7 @@
       "scripts/benchmark_ux.py": "deny",
       "rules/code/**": "deny",
       "pipeline/profiles/vultr-review.json": "deny",
+      "pipeline/profiles/fireworks-review.json": "deny",
       ".opencode/agents/evaluator.md": "deny",
       ".opencode/skills/browser-verification/references/scoring.md": "deny"
     }

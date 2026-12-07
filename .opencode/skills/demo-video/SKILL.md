@@ -37,7 +37,7 @@ Load the global `demo-recorder` skill alongside this skill:
    - Confirm `demo/capture/detected-theme.json` was extracted and every shot in `demo/capture/timestamps.json` has a valid `.webm` and no `error`.
 3. **Assemble in Remotion with `demo-recorder` v2 kit**:
    - Copy `/home/yap/tools/demo-recorder/kit/remotion` to `src/kit` and resolve `<ThemeRoot theme={resolveTheme(detectedTheme)}>` cleanly.
-   - Run `python3 /home/yap/tools/demo-recorder/kit/tts-prep.py --beats demo/beats.json --out-dir public/audio` (routes `vultr -> alibaba -> edge-tts` with SHA-256 cache; if `--on-exhausted pause` returns **exit 42**, STOP immediately and surface `public/audio/provider-errors.json` so keys can be rotated).
+   - Run `python3 /home/yap/tools/demo-recorder/kit/tts-prep.py --beats demo/beats.json --out-dir public/audio --providers edge-tts` (free neural TTS with SHA-256 cache, zero paid API credit burn).
    - Run `node /home/yap/tools/demo-recorder/kit/retime-clips.mjs --beats demo/beats.prepared.json --out-timeline timeline.json --public-dir public --timestamps demo/capture/timestamps.json --head-pad 0.18 --tail-pad 0.55 --act-gap 0.70 --overlap-frames 8 --bgm editorial` (emits speed-ramped clips, ducked BGM mix `-16 LUFS`, and `captions.en.srt`).
    - Use `<CaptionBar mode="slim-bottom" />` (or `"off"` with external `.srt`) and `<SceneTransition>` between beats.
    - Render `submission/assets/demo.mp4` (`1920x1080`, `h264`, `aac`).

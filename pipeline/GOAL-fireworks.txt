@@ -1,0 +1,37 @@
+Run the hackathon pipeline in this folder until it reaches a human gate or the submission package is ready.
+
+Loop:
+1. Read STATE.md. Read ONLY the stage file for the current stage: pipeline/stages/0<stage>-*.md. Load the skills that stage names.
+2. Do that stage's work.
+3. Run `python3 scripts/gate.py <stage>`.
+   - exit 0: set `stage` to the next number in STATE.md, add one log line, go to 1.
+   - exit 1: read the failed checks, fix the cause, run the gate again. Never edit scripts/gate.py, audit_claims.py or ui_lint.py, never weaken a contract or an evaluation to pass. If the same check fails 3 times with the same cause, write a post-mortem (pipeline/templates/postmortem.md), commit and stop. Before stopping for any reason, update the Handoff in STATE.md.
+   - exit 10: STOP. Tell the human exactly what they must decide or do (the gate prints it). Do not start the next stage.
+4. Evaluation is never done by you. Use /hack-review so the evaluator subagent grades in a fresh context.
+
+The goal is complete only when `python3 scripts/gate.py 7` exits 10 with only the human submit step remaining, or when a human gate is waiting. Completion evidence is the gate output, not your own statement.
+
+FIREWORKS NEXUS & CREDIT-CONSERVATION RULES (FOLLOW STRICTLY):
+1. **Provider & Models:** ONLY use Fireworks Nexus models:
+   - Builder: `fireworks/auto`
+   - Evaluator (`/hack-review`) & Stage 1 `idea-cross-check`: `fireworks/nexus`
+   - Visual refinement (`scripts/visual_refine.py`): `--model fireworks/firerouter --fallback fireworks/nexus --builder-model fireworks/auto`
+   - Mobbin selection (`scripts/select_mobbin_ref.py`): `--judges fireworks/nexus,fireworks/firerouter --tiebreaker fireworks/auto`
+   - NEVER call any `vultr/*` model anywhere.
+2. **Credit & Anti-Spin Discipline:**
+   - `slice_candidates: 1`: Build ONE strong vertical slice. Do NOT run 2-candidate A/B parallel builds (`slice-comparison.md`) or `benchmark_ux.py`.
+   - Cap `scripts/visual_refine.py` at **MAX 2 rounds** (never loop past 2 rounds).
+   - Write crisp, thoroughly testable Stage 2 contracts on round 1 (target 1-2 contract-review rounds max).
+   - Cap `/hack-review` loops at max 3 rounds per contract; fix root causes cleanly rather than chasing minor nitpicks.
+   - Scope Stage 4 build-out to 1-2 high-impact, tightly scoped sprints (no feature bloat).
+   - Never loop-retry HTTP `401/402/403/429`. If web search returns 402, immediately switch to `webfetch`, `curl`, or public APIs. If Fireworks Nexus credits exhaust, halt cleanly, record in `STATE.md`, and stop.
+3. **Design & Quality Bar:**
+   - Follow `taste/mine/mine.md` strictly: shipped funded-team UI quality, zero childish SVG doodles, primary action above the fold at `1366x625` and `390x760`, WCAG AA contrast, full keyboard navigation and accessibility.
+4. **Directory & Port Isolation:**
+   - Keep ALL work strictly inside `/home/yap/Hack/hack4service-neurohack/`. NEVER create sibling folders in `/home/yap/Hack/`.
+   - Configure the dev/preview server strictly on port `5188` (`http://localhost:5188`, e.g., Vite `server: { port: 5188, strictPort: true }`) so it never collides with other runs on ports `5173`/`4183`/`4184`.
+5. **Deployment & Repo Hygiene:**
+   - Deploy free-tier to Vercel (`NO_UPDATE_NOTIFIER=1 vercel --prod --yes </dev/null`) as a brand-new Vercel project (never overwrite `minimum-hack`, `devwoc`, or `build4all`). Verify HTTP 200.
+   - Keep any workspace backup repo private until Stage 7; before creating/pushing a public GitHub repo under `Georgefifth`, verify zero `.env`, secrets, or API keys exist.
+6. **Stage 6 Demo Video:**
+   - Use `/home/yap/tools/demo-recorder` (`director-kit` branch), symlink `/home/yap/tools/demo-recorder/node_modules` into `demo/remotion/node_modules` (NEVER run `npm install` inside `/home/yap/tools/demo-recorder`!), and pass `--providers edge-tts` to `tts-prep.py` (free neural voice, zero paid API credit burn).

@@ -4,7 +4,7 @@
 - url: https://hack4service-neurohack.devpost.com/
 - stage: 0
 - status: in_progress
-- human_confirmed_eligible: yes
+- human_confirmed_eligible: no
 - human_approved_idea: no
 - human_approved_slice: no
 - human_approved_demo: no

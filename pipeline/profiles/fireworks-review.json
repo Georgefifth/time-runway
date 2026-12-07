@@ -1,0 +1,11 @@
+{
+  "builder": "fireworks/auto",
+  "evaluator": "fireworks/nexus",
+  "visual_refine": "fireworks/firerouter",
+  "fallback": "fireworks/nexus",
+  "vision_models": [
+    "fireworks/auto",
+    "fireworks/nexus",
+    "fireworks/firerouter"
+  ]
+}

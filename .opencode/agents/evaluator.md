@@ -2,8 +2,8 @@
 description: Independent, skeptical evaluator. Tests the running product in a real browser, grades it against a contract and the hackathon rubric, and files bugs. Never fixes anything.
 mode: subagent
 steps: 120
-# Set a model DIFFERENT from your builder's, and one that can read images (provider-agnostic), for example:
-# model: vultr/mimo-v2.6-pro  (or respan/gpt-5.4 once Vultr credits expire)
+model: fireworks/nexus
+# Set a model DIFFERENT from your builder's, and one that can read images (provider-agnostic)
 permission:
   edit:
     "*": deny
