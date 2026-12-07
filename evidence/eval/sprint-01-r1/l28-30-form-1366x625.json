@@ -1,0 +1,112 @@
+{
+  "plain": {
+    "hints": 1,
+    "hintText": "Your browser may show this field as AM/PM; the runway prints 24-hour time.",
+    "hintSize": 14,
+    "hintColor": "rgb(91, 102, 98)",
+    "hintBg": "rgb(255, 255, 255)",
+    "hintRect": {
+      "top": 290,
+      "bottom": 334,
+      "left": 763,
+      "right": 1058
+    },
+    "describedby": "time-hint",
+    "timeType": "time",
+    "tag": "INPUT",
+    "primary": {
+      "text": "Start the runway",
+      "rect": {
+        "top": 523,
+        "bottom": 571,
+        "left": 308,
+        "right": 482
+      }
+    },
+    "cancel": {
+      "text": "Cancel",
+      "rect": {
+        "top": 523,
+        "bottom": 571,
+        "left": 494,
+        "right": 595
+      }
+    },
+    "errVisible": false,
+    "errRect": null,
+    "innerH": 625
+  },
+  "emptyErr": {
+    "nameError": "Give your event a name.",
+    "focus": "event-name-input",
+    "describedby": "time-hint",
+    "hintRect": {
+      "top": 290,
+      "bottom": 334
+    },
+    "errRect": null,
+    "primary": {
+      "text": "Start the runway",
+      "rect": {
+        "top": 523,
+        "bottom": 571
+      }
+    },
+    "cancel": {
+      "text": "Cancel",
+      "rect": {
+        "top": 523,
+        "bottom": 571
+      }
+    },
+    "innerH": 625
+  },
+  "pastOff": {
+    "errText": "08:55 has already passed today.",
+    "focus": "event-time-input",
+    "describedby": "time-error time-hint",
+    "invalid": "true",
+    "primary": {
+      "text": "Use tomorrow",
+      "rect": {
+        "top": 551,
+        "bottom": 599,
+        "left": 308,
+        "right": 462
+      }
+    },
+    "cancel": {
+      "text": "Cancel",
+      "rect": {
+        "top": 551,
+        "bottom": 599,
+        "left": 474,
+        "right": 575
+      }
+    },
+    "hintRect": {
+      "top": 290,
+      "bottom": 334,
+      "left": 763,
+      "right": 1058
+    },
+    "errRect": {
+      "top": 340,
+      "bottom": 361,
+      "left": 763,
+      "right": 1058
+    },
+    "overlap": false,
+    "innerH": 625,
+    "stored": null,
+    "hintSize": 14,
+    "hintColor": "rgb(91, 102, 98)",
+    "errColor": "rgb(163, 59, 43)",
+    "cardBg": "rgb(255, 255, 255)"
+  },
+  "pastOn": {
+    "label": "Preview the 10-minute cue",
+    "state": "runway"
+  },
+  "errors": []
+}

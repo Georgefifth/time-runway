@@ -1,0 +1,140 @@
+{
+  "texts": [
+    {
+      "text": "Time Runway",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 16
+    },
+    {
+      "text": "See how long until your next event.",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 28
+    },
+    {
+      "text": "Type the one thing that comes next. Time Runway sh",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 16
+    },
+    {
+      "text": "Standup",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 22
+    },
+    {
+      "text": "·",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 17
+    },
+    {
+      "text": "20:10",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 16
+    },
+    {
+      "text": "Example",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(247, 246, 241)",
+      "size": 14
+    },
+    {
+      "text": "12 min",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 48
+    },
+    {
+      "text": "left until Standup",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 16
+    },
+    {
+      "text": "Now",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 14
+    },
+    {
+      "text": "10 min",
+      "color": "rgb(138, 85, 16)",
+      "bg": "rgb(251, 241, 222)",
+      "size": 14
+    },
+    {
+      "text": "19:58",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 14
+    },
+    {
+      "text": "20:10",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 14
+    },
+    {
+      "text": "Preview the 10-minute cue",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(15, 107, 99)",
+      "size": 16
+    },
+    {
+      "text": "Use my own event",
+      "color": "rgb(15, 107, 99)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 16
+    },
+    {
+      "text": "This is a sample. Your own event stays in this bro",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 14
+    },
+    {
+      "text": "Visual timers came first: TimeSense, Time Timer, T",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 14
+    },
+    {
+      "text": "No account. Nothing leaves this browser.",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 14
+    }
+  ],
+  "targets": [
+    {
+      "label": "Preview the 10-minute cue",
+      "tag": "BUTTON",
+      "w": 316,
+      "h": 48,
+      "inline": false
+    },
+    {
+      "label": "Use my own event",
+      "tag": "BUTTON",
+      "w": 144,
+      "h": 44,
+      "inline": false
+    }
+  ],
+  "state": "runway",
+  "primary": {
+    "label": "Preview the 10-minute cue",
+    "top": 501,
+    "bottom": 549
+  },
+  "overflow": false,
+  "cardOverflow": false,
+  "innerH": 760,
+  "low": [],
+  "small": [],
+  "errors": []
+}

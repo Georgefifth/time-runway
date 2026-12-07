@@ -1,0 +1,183 @@
+{
+  "texts": [
+    {
+      "text": "Time Runway",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 16
+    },
+    {
+      "text": "See how long until your next event.",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 28
+    },
+    {
+      "text": "Type the one thing that comes next. Time Runway sh",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 16
+    },
+    {
+      "text": "Event name",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 14
+    },
+    {
+      "text": "Time it starts",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 14
+    },
+    {
+      "text": "Your browser may show this field as AM/PM; the run",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 14
+    },
+    {
+      "text": "Get ready before",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 14
+    },
+    {
+      "text": "5 min",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 14
+    },
+    {
+      "text": "10 min",
+      "color": "rgb(15, 107, 99)",
+      "bg": "rgb(220, 235, 230)",
+      "size": 14
+    },
+    {
+      "text": "15 min",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 14
+    },
+    {
+      "text": "Repeat on weekdays",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 16
+    },
+    {
+      "text": "Gentle chime when it's time",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 16
+    },
+    {
+      "text": "No account. No calendar access.",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 14
+    },
+    {
+      "text": "Start the runway",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(15, 107, 99)",
+      "size": 16
+    },
+    {
+      "text": "Cancel",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 16
+    },
+    {
+      "text": "Visual timers came first: TimeSense, Time Timer, T",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 14
+    },
+    {
+      "text": "No account. Nothing leaves this browser.",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 14
+    }
+  ],
+  "targets": [
+    {
+      "label": "text",
+      "tag": "INPUT",
+      "w": 316,
+      "h": 48,
+      "inline": false
+    },
+    {
+      "label": "time",
+      "tag": "INPUT",
+      "w": 316,
+      "h": 48,
+      "inline": false
+    },
+    {
+      "label": "5 min",
+      "tag": "BUTTON",
+      "w": 78,
+      "h": 44,
+      "inline": false
+    },
+    {
+      "label": "10 min",
+      "tag": "BUTTON",
+      "w": 78,
+      "h": 44,
+      "inline": false
+    },
+    {
+      "label": "15 min",
+      "tag": "BUTTON",
+      "w": 78,
+      "h": 44,
+      "inline": false
+    },
+    {
+      "label": "on",
+      "tag": "INPUT",
+      "w": 44,
+      "h": 44,
+      "inline": false
+    },
+    {
+      "label": "on",
+      "tag": "INPUT",
+      "w": 44,
+      "h": 44,
+      "inline": false
+    },
+    {
+      "label": "Start the runway",
+      "tag": "BUTTON",
+      "w": 186,
+      "h": 48,
+      "inline": false
+    },
+    {
+      "label": "Cancel",
+      "tag": "BUTTON",
+      "w": 118,
+      "h": 48,
+      "inline": false
+    }
+  ],
+  "state": "form",
+  "primary": {
+    "label": "Start the runway",
+    "top": 665,
+    "bottom": 713
+  },
+  "overflow": false,
+  "cardOverflow": false,
+  "innerH": 760,
+  "low": [],
+  "small": [],
+  "errors": []
+}

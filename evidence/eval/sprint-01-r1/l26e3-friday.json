@@ -1,0 +1,28 @@
+{
+  "step1": {
+    "primary": "Use tomorrow",
+    "error": "08:55 has already passed today.",
+    "repeat": false
+  },
+  "step2": {
+    "primary": "Use tomorrow",
+    "error": null,
+    "hint": "Your browser may show this field as AM/PM; the runway prints 24-hour time.",
+    "describedby": "time-error time-hint",
+    "invalid": "true",
+    "repeat": true
+  },
+  "step3": {
+    "state": "runway",
+    "eventLine": "Project Sync\n·\nMonday · 08:55",
+    "stored": {
+      "name": "Project Sync",
+      "time": "08:55",
+      "leadMinutes": 10,
+      "repeatWeekdays": true,
+      "chime": false,
+      "savedAt": 1796950800901,
+      "date": "2026-12-14"
+    }
+  }
+}

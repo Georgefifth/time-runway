@@ -30,3 +30,4 @@ evidence/mobbin-refs/
 .vercel
 
 scripts/browser/evidence/
+vite.config.ts.timestamp-*

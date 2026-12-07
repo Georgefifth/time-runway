@@ -1,0 +1,23 @@
+{
+  "state": "runway",
+  "text": "<script>alert(1)</script>",
+  "title": "<script>alert(1)</script>",
+  "scriptNodes": 1,
+  "injected": 0,
+  "overflowDoc": false,
+  "overflowCard": false,
+  "height": 26.390625,
+  "lineHeight": 26.4,
+  "oneLine": true,
+  "right": 248,
+  "innerW": 390,
+  "stored": {
+    "name": "<script>alert(1)</script>",
+    "time": "14:30",
+    "leadMinutes": 10,
+    "repeatWeekdays": false,
+    "chime": false,
+    "savedAt": 1796623200412
+  },
+  "errors": []
+}

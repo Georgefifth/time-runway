@@ -1,0 +1,19 @@
+{
+  "empty": {
+    "msg": "Give your event a name.",
+    "focus": "event-name-input",
+    "invalid": "true",
+    "describedby": "name-error",
+    "stored": null
+  },
+  "past": {
+    "msg": "08:55 has already passed today.",
+    "focus": "event-time-input",
+    "invalid": "true",
+    "describedby": "time-error time-hint",
+    "stored": null,
+    "primary": "Use tomorrow",
+    "hintPresent": true
+  },
+  "errors": []
+}

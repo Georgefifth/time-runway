@@ -1,0 +1,11 @@
+{
+  "state": "switched",
+  "innerText": "Nice. You can close this tab.\n\nProject Sync\n\nSet the next event\n\n14:30\nwas scheduled",
+  "clockCount": 1,
+  "clockText": "14:30\nwas scheduled",
+  "clockLabel": "was scheduled",
+  "nameLine": "Project Sync",
+  "primary": [
+    "Set the next event"
+  ]
+}

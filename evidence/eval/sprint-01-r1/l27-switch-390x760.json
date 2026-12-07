@@ -1,0 +1,209 @@
+{
+  "rows": [
+    {
+      "sel": "input[name=\"repeat\"]",
+      "un": {
+        "checked": false,
+        "input": {
+          "w": 44,
+          "h": 44,
+          "left": 37,
+          "top": 531.421875
+        },
+        "overlapText": false,
+        "before": {
+          "w": 20,
+          "h": 20,
+          "border": "1px rgb(91, 102, 98)",
+          "bg": "rgb(255, 255, 255)",
+          "shadow": "none",
+          "centre": [
+            59,
+            553.4
+          ]
+        },
+        "inputCentre": [
+          59,
+          553.4
+        ],
+        "after": {
+          "w": 12,
+          "h": 12,
+          "scale": 0,
+          "bg": "rgb(15, 107, 99)",
+          "inside": true
+        },
+        "outline": "3px none rgb(0, 0, 0)"
+      },
+      "ch": {
+        "checked": true,
+        "input": {
+          "w": 44,
+          "h": 44,
+          "left": 37,
+          "top": 531.421875
+        },
+        "overlapText": false,
+        "before": {
+          "w": 20,
+          "h": 20,
+          "border": "1px rgb(15, 107, 99)",
+          "bg": "rgb(220, 235, 230)",
+          "shadow": "none",
+          "centre": [
+            59,
+            553.4
+          ]
+        },
+        "inputCentre": [
+          59,
+          553.4
+        ],
+        "after": {
+          "w": 12,
+          "h": 12,
+          "scale": 0.997228,
+          "bg": "rgb(15, 107, 99)",
+          "inside": true
+        },
+        "outline": "3px none rgb(0, 0, 0)"
+      }
+    },
+    {
+      "sel": "input[name=\"chime\"]",
+      "un": {
+        "checked": false,
+        "input": {
+          "w": 44,
+          "h": 44,
+          "left": 37,
+          "top": 575.421875
+        },
+        "overlapText": false,
+        "before": {
+          "w": 20,
+          "h": 20,
+          "border": "1px rgb(91, 102, 98)",
+          "bg": "rgb(255, 255, 255)",
+          "shadow": "none",
+          "centre": [
+            59,
+            597.4
+          ]
+        },
+        "inputCentre": [
+          59,
+          597.4
+        ],
+        "after": {
+          "w": 12,
+          "h": 12,
+          "scale": 0,
+          "bg": "rgb(15, 107, 99)",
+          "inside": true
+        },
+        "outline": "3px none rgb(0, 0, 0)"
+      },
+      "ch": {
+        "checked": true,
+        "input": {
+          "w": 44,
+          "h": 44,
+          "left": 37,
+          "top": 575.421875
+        },
+        "overlapText": false,
+        "before": {
+          "w": 20,
+          "h": 20,
+          "border": "1px rgb(15, 107, 99)",
+          "bg": "rgb(220, 235, 230)",
+          "shadow": "none",
+          "centre": [
+            59,
+            597.4
+          ]
+        },
+        "inputCentre": [
+          59,
+          597.4
+        ],
+        "after": {
+          "w": 12,
+          "h": 12,
+          "scale": 0.997234,
+          "bg": "rgb(15, 107, 99)",
+          "inside": true
+        },
+        "outline": "3px none rgb(0, 0, 0)"
+      }
+    }
+  ],
+  "focused": {
+    "checked": false,
+    "input": {
+      "w": 44,
+      "h": 44,
+      "left": 37,
+      "top": 531.421875
+    },
+    "overlapText": false,
+    "before": {
+      "w": 20,
+      "h": 20,
+      "border": "1px rgb(91, 102, 98)",
+      "bg": "rgb(255, 255, 255)",
+      "shadow": "rgb(15, 107, 99) 0px 0px 0px 3px, rgb(255, 255, 255) 0px 0px 0px 5px",
+      "centre": [
+        59,
+        553.4
+      ]
+    },
+    "inputCentre": [
+      59,
+      553.4
+    ],
+    "after": {
+      "w": 12,
+      "h": 12,
+      "scale": 0,
+      "bg": "rgb(15, 107, 99)",
+      "inside": true
+    },
+    "outline": "3px none rgb(0, 0, 0)"
+  },
+  "blurred": {
+    "checked": false,
+    "input": {
+      "w": 44,
+      "h": 44,
+      "left": 37,
+      "top": 531.421875
+    },
+    "overlapText": false,
+    "before": {
+      "w": 20,
+      "h": 20,
+      "border": "1px rgb(91, 102, 98)",
+      "bg": "rgb(255, 255, 255)",
+      "shadow": "none",
+      "centre": [
+        59,
+        553.4
+      ]
+    },
+    "inputCentre": [
+      59,
+      553.4
+    ],
+    "after": {
+      "w": 12,
+      "h": 12,
+      "scale": 0,
+      "bg": "rgb(15, 107, 99)",
+      "inside": true
+    },
+    "outline": "3px none rgb(0, 0, 0)"
+  },
+  "errors": []
+}

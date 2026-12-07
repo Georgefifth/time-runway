@@ -1,0 +1,23 @@
+{
+  "finalState": "cue",
+  "firstCueVirtual": 1796624400250,
+  "leadVirtual": 1796624400000,
+  "deltaMs": 250,
+  "firstCueSentence": "Project Sync is in 10 minutes.",
+  "cueLive": [
+    {
+      "t": 1796644926021,
+      "virtual": 1796624400032,
+      "type": "childList",
+      "text": "Project Sync is in 10 minutes."
+    }
+  ],
+  "preCueLive": 0,
+  "sampleCount": 26,
+  "negatives": 0,
+  "card": "Get ready\n\nProject Sync is in 10 minutes.\n\nFinish the sentence, then close the tab.\n\nI've switched\n5 more minutes\nBack to the runway\n\n14:30\ntoday",
+  "navs": [
+    "https://hack4service-neurohack.vercel.app/?at=2026-12-07T14%3A19%3A58"
+  ],
+  "errors": []
+}

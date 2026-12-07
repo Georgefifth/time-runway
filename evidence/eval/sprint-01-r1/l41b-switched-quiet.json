@@ -1,0 +1,17 @@
+{
+  "liveAtCue": 1,
+  "start": {
+    "state": "switched",
+    "live": 1,
+    "primaries": [
+      "Set the next event"
+    ]
+  },
+  "end": {
+    "state": "switched",
+    "live": 1,
+    "text": "Nice. You can close this tab. | Project Sync | Set the next event | 14:30 | was scheduled"
+  },
+  "mutsAfterAck": 0,
+  "errors": []
+}

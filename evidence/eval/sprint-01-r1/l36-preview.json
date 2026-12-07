@@ -1,0 +1,20 @@
+{
+  "preview": {
+    "state": "cue",
+    "innerText": "Get ready\n\nStandup is in 10 minutes.\n\nFinish the sentence, then close the tab.\n\nThis is a preview.\n\nBack to the runway\n\n20:10\nstarts at",
+    "primaries": [
+      "Back to the runway"
+    ],
+    "instructionCount": 1,
+    "previewFlag": "true"
+  },
+  "back": {
+    "state": "runway",
+    "badge": "Example",
+    "figure": "12 min",
+    "eventLine": "Standup\n·\n20:10",
+    "focus": "Preview the 10-minute cue"
+  },
+  "ms": 604,
+  "errors": []
+}

@@ -1,0 +1,85 @@
+{
+  "texts": [
+    {
+      "text": "Time Runway",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 16
+    },
+    {
+      "text": "See how long until your next event.",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 28
+    },
+    {
+      "text": "Type the one thing that comes next. Time Runway sh",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 16
+    },
+    {
+      "text": "Project Sync started 10 minutes ago.",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 28
+    },
+    {
+      "text": "Project Sync",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 16
+    },
+    {
+      "text": "Set the next event",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(15, 107, 99)",
+      "size": 16
+    },
+    {
+      "text": "14:30",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 32
+    },
+    {
+      "text": "was scheduled",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(255, 255, 255)",
+      "size": 14
+    },
+    {
+      "text": "Visual timers came first: TimeSense, Time Timer, T",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 14
+    },
+    {
+      "text": "No account. Nothing leaves this browser.",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 14
+    }
+  ],
+  "targets": [
+    {
+      "label": "Set the next event",
+      "tag": "BUTTON",
+      "w": 316,
+      "h": 48,
+      "inline": false
+    }
+  ],
+  "state": "now",
+  "primary": {
+    "label": "Set the next event",
+    "top": 453,
+    "bottom": 501
+  },
+  "overflow": false,
+  "cardOverflow": false,
+  "innerH": 760,
+  "low": [],
+  "small": [],
+  "errors": []
+}

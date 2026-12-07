@@ -1,0 +1,12 @@
+{
+  "trans": {
+    "fill": "0s",
+    "flag": "0s",
+    "card": "0s",
+    "reduced": true
+  },
+  "finalState": "cue",
+  "deltaMs": 251,
+  "sentence": "Project Sync is in 10 minutes.",
+  "card": "Get ready | Project Sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:30 | today"
+}

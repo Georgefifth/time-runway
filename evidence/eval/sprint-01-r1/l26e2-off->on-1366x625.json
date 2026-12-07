@@ -1,0 +1,26 @@
+{
+  "beforeToggle": {
+    "primary": "Use tomorrow",
+    "repeat": false,
+    "error": "08:55 has already passed today."
+  },
+  "afterToggle": {
+    "primary": "Use tomorrow",
+    "repeat": true,
+    "error": null
+  },
+  "after": {
+    "state": "runway",
+    "eventLine": "Project Sync\n·\nTomorrow · 08:55",
+    "stored": {
+      "name": "Project Sync",
+      "time": "08:55",
+      "leadMinutes": 10,
+      "repeatWeekdays": true,
+      "chime": false,
+      "savedAt": 1796605200764,
+      "date": "2026-12-08"
+    },
+    "figure": "23 h 55 min"
+  }
+}

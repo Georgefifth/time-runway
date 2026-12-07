@@ -1,0 +1,51 @@
+{
+  "on": {
+    "audio": {
+      "contexts": 1,
+      "starts": [
+        {
+          "when": 0,
+          "ctxNow": 0
+        },
+        {
+          "when": 0.22,
+          "ctxNow": 0
+        }
+      ],
+      "stops": [
+        {
+          "when": 0.28,
+          "ctxNow": 0
+        },
+        {
+          "when": 0.5,
+          "ctxNow": 0
+        }
+      ],
+      "lastCtx": {}
+    },
+    "chimeCount": "1",
+    "state": "cue",
+    "span": 0.5,
+    "stored": {
+      "name": "Project Sync",
+      "time": "14:30",
+      "leadMinutes": 10,
+      "repeatWeekdays": false,
+      "chime": true,
+      "savedAt": 1796630000000
+    }
+  },
+  "persisted": {
+    "chime": true,
+    "stored": {
+      "name": "Project Sync",
+      "time": "14:30",
+      "leadMinutes": 10,
+      "repeatWeekdays": false,
+      "chime": true,
+      "savedAt": 1796630000000
+    }
+  },
+  "errors": []
+}

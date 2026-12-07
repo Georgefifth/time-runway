@@ -1,0 +1,458 @@
+{
+  "unchecked": {
+    "switches": [
+      {
+        "label": "Repeat on weekdays",
+        "checked": false,
+        "input": {
+          "w": 44,
+          "h": 44
+        },
+        "overlapsText": false,
+        "before": {
+          "w": 20,
+          "h": 20,
+          "display": "block",
+          "content": "\"\"",
+          "bg": "rgb(255, 255, 255)",
+          "border": "1px rgb(91, 102, 98)",
+          "borderRadius": "5px",
+          "shadow": "none",
+          "centre": [
+            59,
+            553.421875
+          ]
+        },
+        "inputCentre": [
+          59,
+          553.421875
+        ],
+        "centreDelta": [
+          0,
+          0
+        ],
+        "after": {
+          "w": 12,
+          "h": 12,
+          "bg": "rgb(15, 107, 99)",
+          "scale": 0,
+          "tickLeft": 59,
+          "tickTop": 553.421875,
+          "insideBox": true
+        },
+        "inputOutline": "3px none rgb(0, 0, 0)",
+        "beforeShadow": "none"
+      },
+      {
+        "label": "Gentle chime when it's time",
+        "checked": false,
+        "input": {
+          "w": 44,
+          "h": 44
+        },
+        "overlapsText": false,
+        "before": {
+          "w": 20,
+          "h": 20,
+          "display": "block",
+          "content": "\"\"",
+          "bg": "rgb(255, 255, 255)",
+          "border": "1px rgb(91, 102, 98)",
+          "borderRadius": "5px",
+          "shadow": "none",
+          "centre": [
+            59,
+            597.421875
+          ]
+        },
+        "inputCentre": [
+          59,
+          597.421875
+        ],
+        "centreDelta": [
+          0,
+          0
+        ],
+        "after": {
+          "w": 12,
+          "h": 12,
+          "bg": "rgb(15, 107, 99)",
+          "scale": 0,
+          "tickLeft": 59,
+          "tickTop": 597.421875,
+          "insideBox": true
+        },
+        "inputOutline": "3px none rgb(0, 0, 0)",
+        "beforeShadow": "none"
+      }
+    ],
+    "cardBg": "rgb(255, 255, 255)",
+    "focusables": 9
+  },
+  "checkedBySpace": {
+    "switches": [
+      {
+        "label": "Repeat on weekdays",
+        "checked": true,
+        "input": {
+          "w": 44,
+          "h": 44
+        },
+        "overlapsText": false,
+        "before": {
+          "w": 20,
+          "h": 20,
+          "display": "block",
+          "content": "\"\"",
+          "bg": "rgb(220, 235, 230)",
+          "border": "1px rgb(15, 107, 99)",
+          "borderRadius": "5px",
+          "shadow": "rgb(15, 107, 99) 0px 0px 0px 3px, rgb(255, 255, 255) 0px 0px 0px 5px",
+          "centre": [
+            59,
+            553.421875
+          ]
+        },
+        "inputCentre": [
+          59,
+          553.421875
+        ],
+        "centreDelta": [
+          0,
+          0
+        ],
+        "after": {
+          "w": 12,
+          "h": 12,
+          "bg": "rgb(15, 107, 99)",
+          "scale": 0.997235,
+          "tickLeft": 53.01659,
+          "tickTop": 547.438465,
+          "insideBox": true
+        },
+        "inputOutline": "3px none rgb(0, 0, 0)",
+        "beforeShadow": "rgb(15, 107, 99) 0px 0px 0px 3px, rgb(255, 255, 255) 0px 0px 0px 5px"
+      },
+      {
+        "label": "Gentle chime when it's time",
+        "checked": false,
+        "input": {
+          "w": 44,
+          "h": 44
+        },
+        "overlapsText": false,
+        "before": {
+          "w": 20,
+          "h": 20,
+          "display": "block",
+          "content": "\"\"",
+          "bg": "rgb(255, 255, 255)",
+          "border": "1px rgb(91, 102, 98)",
+          "borderRadius": "5px",
+          "shadow": "none",
+          "centre": [
+            59,
+            597.421875
+          ]
+        },
+        "inputCentre": [
+          59,
+          597.421875
+        ],
+        "centreDelta": [
+          0,
+          0
+        ],
+        "after": {
+          "w": 12,
+          "h": 12,
+          "bg": "rgb(15, 107, 99)",
+          "scale": 0,
+          "tickLeft": 59,
+          "tickTop": 597.421875,
+          "insideBox": true
+        },
+        "inputOutline": "3px none rgb(0, 0, 0)",
+        "beforeShadow": "none"
+      }
+    ],
+    "cardBg": "rgb(255, 255, 255)",
+    "focusables": 9
+  },
+  "chimeChecked": {
+    "switches": [
+      {
+        "label": "Repeat on weekdays",
+        "checked": true,
+        "input": {
+          "w": 44,
+          "h": 44
+        },
+        "overlapsText": false,
+        "before": {
+          "w": 20,
+          "h": 20,
+          "display": "block",
+          "content": "\"\"",
+          "bg": "rgb(220, 235, 230)",
+          "border": "1px rgb(15, 107, 99)",
+          "borderRadius": "5px",
+          "shadow": "none",
+          "centre": [
+            59,
+            553.421875
+          ]
+        },
+        "inputCentre": [
+          59,
+          553.421875
+        ],
+        "centreDelta": [
+          0,
+          0
+        ],
+        "after": {
+          "w": 12,
+          "h": 12,
+          "bg": "rgb(15, 107, 99)",
+          "scale": 1,
+          "tickLeft": 53,
+          "tickTop": 547.421875,
+          "insideBox": true
+        },
+        "inputOutline": "3px none rgb(0, 0, 0)",
+        "beforeShadow": "none"
+      },
+      {
+        "label": "Gentle chime when it's time",
+        "checked": true,
+        "input": {
+          "w": 44,
+          "h": 44
+        },
+        "overlapsText": false,
+        "before": {
+          "w": 20,
+          "h": 20,
+          "display": "block",
+          "content": "\"\"",
+          "bg": "rgb(220, 235, 230)",
+          "border": "1px rgb(15, 107, 99)",
+          "borderRadius": "5px",
+          "shadow": "none",
+          "centre": [
+            59,
+            597.421875
+          ]
+        },
+        "inputCentre": [
+          59,
+          597.421875
+        ],
+        "centreDelta": [
+          0,
+          0
+        ],
+        "after": {
+          "w": 12,
+          "h": 12,
+          "bg": "rgb(15, 107, 99)",
+          "scale": 0.997238,
+          "tickLeft": 53.016572,
+          "tickTop": 591.438447,
+          "insideBox": true
+        },
+        "inputOutline": "3px none rgb(0, 0, 0)",
+        "beforeShadow": "none"
+      }
+    ],
+    "cardBg": "rgb(255, 255, 255)",
+    "focusables": 9
+  },
+  "focused": {
+    "switches": [
+      {
+        "label": "Repeat on weekdays",
+        "checked": true,
+        "input": {
+          "w": 44,
+          "h": 44
+        },
+        "overlapsText": false,
+        "before": {
+          "w": 20,
+          "h": 20,
+          "display": "block",
+          "content": "\"\"",
+          "bg": "rgb(220, 235, 230)",
+          "border": "1px rgb(15, 107, 99)",
+          "borderRadius": "5px",
+          "shadow": "rgb(15, 107, 99) 0px 0px 0px 3px, rgb(255, 255, 255) 0px 0px 0px 5px",
+          "centre": [
+            59,
+            553.421875
+          ]
+        },
+        "inputCentre": [
+          59,
+          553.421875
+        ],
+        "centreDelta": [
+          0,
+          0
+        ],
+        "after": {
+          "w": 12,
+          "h": 12,
+          "bg": "rgb(15, 107, 99)",
+          "scale": 1,
+          "tickLeft": 53,
+          "tickTop": 547.421875,
+          "insideBox": true
+        },
+        "inputOutline": "3px none rgb(0, 0, 0)",
+        "beforeShadow": "rgb(15, 107, 99) 0px 0px 0px 3px, rgb(255, 255, 255) 0px 0px 0px 5px"
+      },
+      {
+        "label": "Gentle chime when it's time",
+        "checked": false,
+        "input": {
+          "w": 44,
+          "h": 44
+        },
+        "overlapsText": false,
+        "before": {
+          "w": 20,
+          "h": 20,
+          "display": "block",
+          "content": "\"\"",
+          "bg": "rgb(255, 255, 255)",
+          "border": "1px rgb(91, 102, 98)",
+          "borderRadius": "5px",
+          "shadow": "none",
+          "centre": [
+            59,
+            597.421875
+          ]
+        },
+        "inputCentre": [
+          59,
+          597.421875
+        ],
+        "centreDelta": [
+          0,
+          0
+        ],
+        "after": {
+          "w": 12,
+          "h": 12,
+          "bg": "rgb(15, 107, 99)",
+          "scale": 0,
+          "tickLeft": 59,
+          "tickTop": 597.421875,
+          "insideBox": true
+        },
+        "inputOutline": "3px none rgb(0, 0, 0)",
+        "beforeShadow": "none"
+      }
+    ],
+    "cardBg": "rgb(255, 255, 255)",
+    "focusables": 9
+  },
+  "blurred": {
+    "switches": [
+      {
+        "label": "Repeat on weekdays",
+        "checked": false,
+        "input": {
+          "w": 44,
+          "h": 44
+        },
+        "overlapsText": false,
+        "before": {
+          "w": 20,
+          "h": 20,
+          "display": "block",
+          "content": "\"\"",
+          "bg": "rgb(255, 255, 255)",
+          "border": "1px rgb(91, 102, 98)",
+          "borderRadius": "5px",
+          "shadow": "none",
+          "centre": [
+            59,
+            553.421875
+          ]
+        },
+        "inputCentre": [
+          59,
+          553.421875
+        ],
+        "centreDelta": [
+          0,
+          0
+        ],
+        "after": {
+          "w": 12,
+          "h": 12,
+          "bg": "rgb(15, 107, 99)",
+          "scale": 0,
+          "tickLeft": 59,
+          "tickTop": 553.421875,
+          "insideBox": true
+        },
+        "inputOutline": "3px none rgb(0, 0, 0)",
+        "beforeShadow": "none"
+      },
+      {
+        "label": "Gentle chime when it's time",
+        "checked": true,
+        "input": {
+          "w": 44,
+          "h": 44
+        },
+        "overlapsText": false,
+        "before": {
+          "w": 20,
+          "h": 20,
+          "display": "block",
+          "content": "\"\"",
+          "bg": "rgb(220, 235, 230)",
+          "border": "1px rgb(15, 107, 99)",
+          "borderRadius": "5px",
+          "shadow": "none",
+          "centre": [
+            59,
+            597.421875
+          ]
+        },
+        "inputCentre": [
+          59,
+          597.421875
+        ],
+        "centreDelta": [
+          0,
+          0
+        ],
+        "after": {
+          "w": 12,
+          "h": 12,
+          "bg": "rgb(15, 107, 99)",
+          "scale": 1,
+          "tickLeft": 53,
+          "tickTop": 591.421875,
+          "insideBox": true
+        },
+        "inputOutline": "3px none rgb(0, 0, 0)",
+        "beforeShadow": "none"
+      }
+    ],
+    "cardBg": "rgb(255, 255, 255)",
+    "focusables": 9
+  },
+  "contrast": {
+    "borderUnchecked": 5.96,
+    "borderChecked": 6.36,
+    "tickVsBox": 5.17
+  },
+  "errors": []
+}

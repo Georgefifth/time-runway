@@ -1,0 +1,60 @@
+{
+  "requests": [
+    "https://hack4service-neurohack.vercel.app/?at=2026-12-07T13%3A00%3A00",
+    "https://hack4service-neurohack.vercel.app/assets/index-BpTg-YnR.js",
+    "https://hack4service-neurohack.vercel.app/assets/index-DgTfm_Lj.css",
+    "https://hack4service-neurohack.vercel.app/assets/atkinson-hyperlegible-next-latin-400-normal-FfmJh7DR.woff2",
+    "https://hack4service-neurohack.vercel.app/assets/atkinson-hyperlegible-next-latin-700-normal-Dpiyiu63.woff2",
+    "https://hack4service-neurohack.vercel.app/assets/atkinson-hyperlegible-mono-latin-500-normal-CfDLaOZW.woff2",
+    "https://hack4service-neurohack.vercel.app/?at=2026-12-07T14%3A20%3A05",
+    "https://hack4service-neurohack.vercel.app/assets/index-BpTg-YnR.js",
+    "https://hack4service-neurohack.vercel.app/assets/index-DgTfm_Lj.css",
+    "https://hack4service-neurohack.vercel.app/assets/atkinson-hyperlegible-next-latin-400-normal-FfmJh7DR.woff2",
+    "https://hack4service-neurohack.vercel.app/assets/atkinson-hyperlegible-next-latin-700-normal-Dpiyiu63.woff2",
+    "https://hack4service-neurohack.vercel.app/assets/atkinson-hyperlegible-mono-latin-500-normal-CfDLaOZW.woff2"
+  ],
+  "origins": [
+    "https://hack4service-neurohack.vercel.app"
+  ],
+  "savedState": {
+    "state": "runway",
+    "keys": [
+      "time-runway/event-v1"
+    ],
+    "stored": {
+      "name": "Project Sync",
+      "time": "14:30",
+      "leadMinutes": 10,
+      "repeatWeekdays": false,
+      "chime": false,
+      "savedAt": 1796619601158
+    }
+  },
+  "previewAudio": {
+    "contexts": 0,
+    "starts": [],
+    "stops": []
+  },
+  "offAudio": {
+    "audio": {
+      "contexts": 0,
+      "starts": [],
+      "stops": []
+    },
+    "chimeCount": "0",
+    "state": "runway"
+  },
+  "firedOff": {
+    "audio": {
+      "contexts": 0,
+      "starts": [],
+      "stops": []
+    },
+    "chimeCount": "0",
+    "state": "cue",
+    "keys": [
+      "time-runway/event-v1"
+    ]
+  },
+  "errors": []
+}

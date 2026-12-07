@@ -1,0 +1,52 @@
+{
+  "chooseAnother": {
+    "before": {
+      "state": "passed",
+      "card": "18:00 has already passed today. | Project Sync | Use tomorrow | Choose another time"
+    },
+    "form": {
+      "state": "form",
+      "name": "Project Sync",
+      "time": "18:00",
+      "primary": "Start the runway"
+    },
+    "after": {
+      "state": "runway",
+      "eventLine": "Project Sync · Tomorrow · 20:00",
+      "figure": "1 day 0 h 50 min",
+      "stored": {
+        "name": "Project Sync",
+        "time": "20:00",
+        "leadMinutes": 10,
+        "repeatWeekdays": false,
+        "chime": false,
+        "savedAt": 1796987400594,
+        "date": "2026-12-12"
+      }
+    }
+  },
+  "doubleClick": {
+    "state": "runway",
+    "keys": [
+      "time-runway/event-v1"
+    ],
+    "stored": {
+      "name": "Project sync",
+      "time": "14:30",
+      "leadMinutes": 10,
+      "repeatWeekdays": false,
+      "chime": false,
+      "savedAt": 1796619600144
+    },
+    "card": "Project sync | · | 14:30 | Your event | 1 h 30 min | left until Project sync | Now | 10 min | 13:00 | 14:30 | Preview th",
+    "errors": []
+  },
+  "backButton": {
+    "error": "Error: page.evaluate: SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+  },
+  "zoom200": {
+    "overflow": false,
+    "scrollWidth": 1366,
+    "clientWidth": 1366
+  }
+}

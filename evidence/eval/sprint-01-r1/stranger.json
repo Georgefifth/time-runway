@@ -1,0 +1,257 @@
+{
+  "1366x625": {
+    "mode": "mouse",
+    "steps": [
+      {
+        "t": 0.3,
+        "name": "landing",
+        "detail": "Time Runway | See how long until your next event. | Type the one thing that comes next. Time Runway shows the gap, then gives you a calm cue when it's time to get ready. | Standup | · | 14:02 | Example | 12 min | left until Standup | Now | 10 min | 13:50 | 14:02 | Preview the 10-minute cue | Use my own event | This is "
+      },
+      {
+        "t": 5.3,
+        "name": "5 s look",
+        "detail": "screenshot stranger-1366x625-01-landing.png"
+      },
+      {
+        "t": 5.7,
+        "name": "preview cue",
+        "detail": "Get ready | Standup is in 10 minutes. | Finish the sentence, then close the tab. | This is a preview. | Back to the runway | 14:02 | starts at"
+      },
+      {
+        "t": 5.9,
+        "name": "back",
+        "detail": "Standup | · | 14:02 | Example | 12 min | left until Standup | Now | 10 min | 13:50 | 14:02 | Preview the 10-minute cue | Use my own event | This is a sample. Your own event stays in this browser."
+      },
+      {
+        "t": 6.2,
+        "name": "form",
+        "detail": "{\"state\":\"form\",\"focus\":\"event-name-input\"}"
+      },
+      {
+        "t": 6.2,
+        "name": "form geometry",
+        "detail": "[\"event-name-input:236-284\",\"event-time-input:236-284\",\"5 min:373-417\",\"10 min:373-417\",\"15 min:373-417\",\"checkbox:429-473\",\"checkbox:429-473\",\"Start the runway:523-571\",\"Cancel:523-571\"]"
+      },
+      {
+        "t": 6.3,
+        "name": "typed",
+        "detail": "[\"event-name-input=Project sync\",\"event-time-input=14:30\",\"=on\",\"=on\"]"
+      },
+      {
+        "t": 6.7,
+        "name": "runway after save",
+        "detail": "{\"state\":\"runway\",\"card\":\"Project sync | · | 14:30 | Your event | 40 min | left until Project sync | Now | 10 min | 13:50 | 14:30 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event\",\"stored\":{\"name\":\"Project sync\",\"time\":\"14:30\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796622606253}}"
+      },
+      {
+        "t": 7.2,
+        "name": "warning arrived",
+        "detail": "{\"state\":\"cue\",\"card\":\"Get ready | Project sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:30 | today\",\"primary\":[\"I've switched\"]}"
+      }
+    ],
+    "errors": [],
+    "formGeom": {
+      "els": [
+        {
+          "label": "event-name-input",
+          "top": 236,
+          "bottom": 284,
+          "inFold": true
+        },
+        {
+          "label": "event-time-input",
+          "top": 236,
+          "bottom": 284,
+          "inFold": true
+        },
+        {
+          "label": "5 min",
+          "top": 373,
+          "bottom": 417,
+          "inFold": true
+        },
+        {
+          "label": "10 min",
+          "top": 373,
+          "bottom": 417,
+          "inFold": true
+        },
+        {
+          "label": "15 min",
+          "top": 373,
+          "bottom": 417,
+          "inFold": true
+        },
+        {
+          "label": "checkbox",
+          "top": 429,
+          "bottom": 473,
+          "inFold": true
+        },
+        {
+          "label": "checkbox",
+          "top": 429,
+          "bottom": 473,
+          "inFold": true
+        },
+        {
+          "label": "Start the runway",
+          "top": 523,
+          "bottom": 571,
+          "inFold": true
+        },
+        {
+          "label": "Cancel",
+          "top": 523,
+          "bottom": 571,
+          "inFold": true
+        }
+      ],
+      "innerH": 625,
+      "hint": "Your browser may show this field as AM/PM; the runway prints 24-hour time."
+    },
+    "cue": {
+      "state": "cue",
+      "card": "Get ready | Project sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:30 | today",
+      "primary": [
+        "I've switched"
+      ]
+    }
+  },
+  "390x760": {
+    "mode": "keyboard",
+    "steps": [
+      {
+        "t": 0.2,
+        "name": "landing",
+        "detail": "Time Runway | See how long until your next event. | Type the one thing that comes next. Time Runway shows the gap, then gives you a calm cue when it's time to get ready. | Standup | · | 14:02 | Example | 12 min | left until Standup | Now | 10 min | 13:50 | 14:02 | Preview the 10-minute cue | Use my own event | This is "
+      },
+      {
+        "t": 5.2,
+        "name": "5 s look",
+        "detail": "screenshot stranger-390x760-01-landing.png"
+      },
+      {
+        "t": 5.3,
+        "name": "tab 1",
+        "detail": "BUTTON[button] Preview the 10-minute cue"
+      },
+      {
+        "t": 5.3,
+        "name": "tab 2",
+        "detail": "BUTTON[button] Use my own event"
+      },
+      {
+        "t": 5.3,
+        "name": "reached form link",
+        "detail": "Use my own event"
+      },
+      {
+        "t": 5.5,
+        "name": "form open",
+        "detail": "INPUT[text] "
+      },
+      {
+        "t": 5.5,
+        "name": "form geometry",
+        "detail": "[\"event-name-input:276-324\",\"event-time-input:358-406\",\"5 min:481-525\",\"10 min:481-525\",\"15 min:481-525\",\"checkbox:531-575\",\"checkbox:575-619\",\"Start the runway:665-713\",\"Cancel:665-713\"]"
+      },
+      {
+        "t": 5.5,
+        "name": "after tab",
+        "detail": "INPUT[time] "
+      },
+      {
+        "t": 5.6,
+        "name": "typed",
+        "detail": "[\"event-name-input=Project sync\",\"event-time-input=14:30\",\"=on\",\"=on\"]"
+      },
+      {
+        "t": 5.6,
+        "name": "reached start",
+        "detail": "BUTTON[submit] Start the runway"
+      },
+      {
+        "t": 5.9,
+        "name": "runway after save",
+        "detail": "{\"state\":\"runway\",\"card\":\"Project sync | · | 14:30 | Your event | 40 min | left until Project sync | Now | 10 min | 13:50 | 14:30 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event\",\"stored\":{\"name\":\"Project sync\",\"time\":\"14:30\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796622605535}}"
+      },
+      {
+        "t": 6.5,
+        "name": "warning arrived",
+        "detail": "{\"state\":\"cue\",\"card\":\"Get ready | Project sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:30 | today\",\"primary\":[\"I've switched\"]}"
+      }
+    ],
+    "errors": [],
+    "formGeom": {
+      "els": [
+        {
+          "label": "event-name-input",
+          "top": 276,
+          "bottom": 324,
+          "inFold": true
+        },
+        {
+          "label": "event-time-input",
+          "top": 358,
+          "bottom": 406,
+          "inFold": true
+        },
+        {
+          "label": "5 min",
+          "top": 481,
+          "bottom": 525,
+          "inFold": true
+        },
+        {
+          "label": "10 min",
+          "top": 481,
+          "bottom": 525,
+          "inFold": true
+        },
+        {
+          "label": "15 min",
+          "top": 481,
+          "bottom": 525,
+          "inFold": true
+        },
+        {
+          "label": "checkbox",
+          "top": 531,
+          "bottom": 575,
+          "inFold": true
+        },
+        {
+          "label": "checkbox",
+          "top": 575,
+          "bottom": 619,
+          "inFold": true
+        },
+        {
+          "label": "Start the runway",
+          "top": 665,
+          "bottom": 713,
+          "inFold": true
+        },
+        {
+          "label": "Cancel",
+          "top": 665,
+          "bottom": 713,
+          "inFold": true
+        }
+      ],
+      "innerH": 760,
+      "hint": "Your browser may show this field as AM/PM; the runway prints 24-hour time."
+    },
+    "cue": {
+      "state": "cue",
+      "card": "Get ready | Project sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:30 | today",
+      "primary": [
+        "I've switched"
+      ]
+    }
+  },
+  "clockLeak": {
+    "body": false,
+    "html": false
+  }
+}

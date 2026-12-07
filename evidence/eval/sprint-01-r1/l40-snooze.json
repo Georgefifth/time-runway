@@ -1,0 +1,38 @@
+{
+  "cueBefore": {
+    "state": "cue",
+    "sentence": "Project Sync is in 10 minutes."
+  },
+  "afterSnooze": {
+    "state": "runway",
+    "flag": "5 min",
+    "stored": {
+      "name": "Project Sync",
+      "time": "14:30",
+      "leadMinutes": 5,
+      "repeatWeekdays": false,
+      "chime": false,
+      "savedAt": 1796630000000
+    },
+    "figure": "10 min",
+    "liveCount": 1
+  },
+  "finalState": "cue",
+  "firstCueVirtual": 1796624700250,
+  "deltaMs": 250,
+  "sentence": "Project Sync is in 5 minutes.",
+  "live": [
+    {
+      "t": 1796644941637,
+      "virtual": 1796624700030,
+      "type": "childList",
+      "text": "Project Sync is in 5 minutes."
+    }
+  ],
+  "liveBeforeWindow": 0,
+  "liveInWindow": 1,
+  "samples": 48,
+  "flagAtStart": "5 min",
+  "storedFlag": null,
+  "errors": []
+}

@@ -1,0 +1,123 @@
+{
+  "texts": [
+    {
+      "text": "Project Sync is in 10 minutes.",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 17
+    },
+    {
+      "text": "Time Runway",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 16
+    },
+    {
+      "text": "See how long until your next event.",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 28
+    },
+    {
+      "text": "Type the one thing that comes next. Time Runway sh",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 16
+    },
+    {
+      "text": "Get ready",
+      "color": "rgb(138, 85, 16)",
+      "bg": "rgb(251, 241, 222)",
+      "size": 14
+    },
+    {
+      "text": "Project Sync is in 10 minutes.",
+      "color": "rgb(138, 85, 16)",
+      "bg": "rgb(251, 241, 222)",
+      "size": 28
+    },
+    {
+      "text": "Finish the sentence, then close the tab.",
+      "color": "rgb(138, 85, 16)",
+      "bg": "rgb(251, 241, 222)",
+      "size": 17
+    },
+    {
+      "text": "I've switched",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(15, 107, 99)",
+      "size": 16
+    },
+    {
+      "text": "5 more minutes",
+      "color": "rgb(138, 85, 16)",
+      "bg": "rgb(251, 241, 222)",
+      "size": 16
+    },
+    {
+      "text": "Back to the runway",
+      "color": "rgb(15, 107, 99)",
+      "bg": "rgb(251, 241, 222)",
+      "size": 16
+    },
+    {
+      "text": "14:30",
+      "color": "rgb(138, 85, 16)",
+      "bg": "rgb(251, 241, 222)",
+      "size": 32
+    },
+    {
+      "text": "today",
+      "color": "rgb(138, 85, 16)",
+      "bg": "rgb(251, 241, 222)",
+      "size": 14
+    },
+    {
+      "text": "Visual timers came first: TimeSense, Time Timer, T",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 14
+    },
+    {
+      "text": "No account. Nothing leaves this browser.",
+      "color": "rgb(91, 102, 98)",
+      "bg": "rgb(242, 241, 235)",
+      "size": 14
+    }
+  ],
+  "targets": [
+    {
+      "label": "I've switched",
+      "tag": "BUTTON",
+      "w": 316,
+      "h": 48,
+      "inline": false
+    },
+    {
+      "label": "5 more minutes",
+      "tag": "BUTTON",
+      "w": 316,
+      "h": 48,
+      "inline": false
+    },
+    {
+      "label": "Back to the runway",
+      "tag": "BUTTON",
+      "w": 151,
+      "h": 44,
+      "inline": false
+    }
+  ],
+  "state": "cue",
+  "primary": {
+    "label": "I've switched",
+    "top": 490,
+    "bottom": 538
+  },
+  "overflow": false,
+  "cardOverflow": false,
+  "innerH": 760,
+  "low": [],
+  "small": [],
+  "errors": []
+}

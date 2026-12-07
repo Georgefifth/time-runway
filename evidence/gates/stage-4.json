@@ -1,0 +1,21 @@
+{
+  "stage": 4,
+  "title": "Build-out",
+  "exit": 1,
+  "at": "2026-12-07T11:57:28+00:00",
+  "failed": [
+    {
+      "check": "contract 'slice' has no unchecked items",
+      "detail": "1 open: ['- [ ] Given the page open and visible with `?at=` 20 seconds before a lead instant, when the page is hidden for 90 seconds by focusing a second tab (`document.hidden === true` confirmed), then focused again, the `data-state` on the first animation frame after `visibilitychange` matches the real current time, an attribute observer on `#app` records at most 1 `data-state` change after `visibilitychange`, and 50 ms sampling for 1 second never shows a figure that disagrees with `Date.now()` by more than 1 minute.']"
+    },
+    {
+      "check": "contract 'sprint-01' has an evaluation",
+      "detail": "not evaluated yet"
+    },
+    {
+      "check": "contract 'sprint-01' has no unchecked items",
+      "detail": "22 open: ['\\n- [ ] Given a saved event \"Project Sync\" at 14:30 with the 10-minute lead seeded before load by the slice preamble rule, and `?at=2026-12-07T14:20:05`, when \"I\\'ve switched\" is activated, then the Switched card\\'s `innerText` contains the sentence \"Nice. You can close this tab.\" and the event name, and contains exactly **one** `HH:MM` occurrence \u2014 the `[data-role=\"moment-clock\"]` reading \"14:30\" with its `[data-clock-label]` \"was scheduled\"; the event-name line carries no clock. The same counts hold at 1366x625 and at 390x760.', '- [ ] Given the Now card (the same saved event at `?at=2026-12-07T14:40:00`), the Passed card with repeat off (`?at=2026-12-07T15:45:00`), and the Passed card with repeat on (a saved 18:00 event, Friday `?at=2026-12-11T19:10:00`), then the number of `HH:MM` occurrences in each card\\'s `innerText` is exactly: Now **1** (the clock block, label \"was scheduled\", and no clock in the event-name line); Passed with repeat off **1** (only the sentence \"14:30 has already passed today.\", no separate clock block, because the button already names \"tomorrow\"); Passed with repeat on **2** (the sentence, plus the clock block whose label names the day, \"next Monday\", so the second occurrence adds information rather than repeating the same expectation); and each card contains at most one `[data-role=\"moment-clock\"]`.']"
+    }
+  ],
+  "human": []
+}

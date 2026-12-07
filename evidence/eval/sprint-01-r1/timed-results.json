@@ -1,0 +1,42 @@
+[
+  {
+    "name": "L37 cue at 14:20:00 + exactly one live mutation",
+    "ok": true,
+    "detail": "{\"deltaMs\":250,\"sentence\":\"Project Sync is in 10 minutes.\",\"live\":[{\"t\":1796644926021,\"virtual\":1796624400032,\"type\":\"childList\",\"text\":\"Project Sync is in 10 minutes.\"}],\"preCue\":0,\"samples\":26,\"navs\":1,\"negatives\":0,\"errors\":[]}"
+  },
+  {
+    "name": "L40 snooze -> reload -> 14:25 cue, quiet before",
+    "ok": true,
+    "detail": "{\"cueBefore\":{\"state\":\"cue\",\"sentence\":\"Project Sync is in 10 minutes.\"},\"afterSnooze\":{\"state\":\"runway\",\"flag\":\"5 min\",\"stored\":{\"name\":\"Project Sync\",\"time\":\"14:30\",\"leadMinutes\":5,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796630000000},\"figure\":\"10 min\",\"liveCount\":1},\"deltaMs\":250,\"sentence\":\"Project Sync is in 5 minutes.\",\"liveBeforeWindow\":0,\"liveInWindow\":1,\"live\":[{\"t\":1796644941637,\"virtual\":1796624700030,\"type\":\"childList\",\"text\":\"Project Sync is in 5 minutes.\"}],\"errors\":[]}"
+  },
+  {
+    "name": "L41b switched card + 60 s of live silence",
+    "ok": true,
+    "detail": "{\"liveAtCue\":1,\"start\":{\"state\":\"switched\",\"live\":1,\"primaries\":[\"Set the next event\"]},\"end\":{\"state\":\"switched\",\"live\":1,\"text\":\"Nice. You can close this tab. | Project Sync | Set the next event | 14:30 | was scheduled\"},\"mutsAfterAck\":0,\"errors\":[]}"
+  },
+  {
+    "name": "E2 reduced motion: 0 s transitions, cue still on time",
+    "ok": true,
+    "detail": "{\"trans\":{\"fill\":\"0s\",\"flag\":\"0s\",\"card\":\"0s\",\"reduced\":true},\"deltaMs\":251,\"sentence\":\"Project Sync is in 10 minutes.\"}"
+  },
+  {
+    "name": "L39a every request same-origin",
+    "ok": true,
+    "detail": "{\"origins\":[\"https://hack4service-neurohack.vercel.app\"],\"count\":6}"
+  },
+  {
+    "name": "L39b only one persisted key",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"keys\":[\"time-runway/event-v1\"],\"stored\":{\"name\":\"Project Sync\",\"time\":\"14:30\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796619601158}}"
+  },
+  {
+    "name": "L39c chime off: zero AudioContexts, zero starts",
+    "ok": true,
+    "detail": "{\"preview\":{\"contexts\":0,\"starts\":[],\"stops\":[]},\"off\":{\"audio\":{\"contexts\":0,\"starts\":[],\"stops\":[]},\"chimeCount\":\"0\",\"state\":\"runway\"},\"firedOff\":{\"audio\":{\"contexts\":0,\"starts\":[],\"stops\":[]},\"chimeCount\":\"0\",\"state\":\"cue\",\"keys\":[\"time-runway/event-v1\"]},\"errors\":[]}"
+  },
+  {
+    "name": "L39d chime on: one AudioContext, two starts, <1.5 s, count 1, persisted",
+    "ok": true,
+    "detail": "{\"contexts\":1,\"starts\":2,\"stops\":2,\"span\":0.5,\"chimeCount\":\"1\",\"state\":\"cue\",\"persisted\":{\"chime\":true,\"stored\":{\"name\":\"Project Sync\",\"time\":\"14:30\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":true,\"savedAt\":1796630000000}},\"errors\":[]}"
+  }
+]

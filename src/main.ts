@@ -493,14 +493,19 @@ app.addEventListener("input", (event) => {
   const target = event.target as HTMLInputElement;
   if (!state.form) return;
   if (target.name === "name") state.form.name = target.value;
-  if (target.name === "time") state.form.time = target.value;
+  if (target.name === "time") {
+    state.form.time = target.value;
+    // A time the visitor just edited is resolved again from now; a day pinned by
+    // "Use tomorrow" or "Choose another time" only applies to the time it was chosen for.
+    state.form.date = undefined;
+  }
   if (target.name === "repeat") state.form.repeat = target.checked;
   if (target.name === "chime") state.form.chime = target.checked;
   if (state.error) {
+    // Re-render the form so the message, aria-invalid, aria-describedby and the
+    // primary's label/action all leave the past-time state together.
     state.error = null;
-    const errorNode = app.querySelector(".field-error");
-    if (errorNode) errorNode.remove();
-    target.removeAttribute("aria-invalid");
+    render(target.name ? `[name="${target.name}"]` : "#event-name-input");
   }
 });
 

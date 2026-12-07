@@ -1,0 +1,43 @@
+{
+  "file": "evidence/slice/c18-headed.json",
+  "test_clock": "2026-12-07T14:19:40",
+  "hidden_true_entries": 1,
+  "hidden_true_at": "2026-12-07 14:20:00 lead instant is inside the hidden interval recorded at 11:54:45.042Z and returned at 11:56:20.094Z",
+  "hidden_seconds": 95.1,
+  "state_changes_total": [
+    "cue"
+  ],
+  "state_change_timestamps": [
+    "2026-12-07T11:55:02.592Z"
+  ],
+  "cue_was_set_while_hidden": true,
+  "raf_entries": [
+    {
+      "t": 1796644485042,
+      "iso": "2026-12-07T11:54:45.042Z",
+      "state": "cue",
+      "sentence": "C18 Check is in 9 minutes.",
+      "expected": 9,
+      "hidden": false
+    },
+    {
+      "t": 1796644580094,
+      "iso": "2026-12-07T11:56:20.094Z",
+      "state": "cue",
+      "sentence": "C18 Check is in 9 minutes.",
+      "expected": 9,
+      "hidden": false
+    }
+  ],
+  "every_raf_entry_is_cue_with_expected_minutes": true,
+  "figure_samples": 23,
+  "figure_samples_all_agree": true,
+  "figure_sample_window": {
+    "from": "2026-12-07T11:56:20.147Z",
+    "to": "2026-12-07T11:56:21.247Z"
+  },
+  "no_reload": true,
+  "screenshot": "evidence/slice/c18-headed.png",
+  "caveat_timestamps": "The two visibilitychange-raf entries carry t = the time the frame was requested (see /tmp/opencode/c18-headed.mjs line 63), not the time it ran; the tab was hidden, so the frame requested at the switch-away ran on the return. Both entries agree (state cue, 9 minutes = expected 9), so the graded claim is unaffected.",
+  "accepted": true
+}

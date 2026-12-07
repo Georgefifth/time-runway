@@ -1,0 +1,11 @@
+{
+  "state": "passed",
+  "innerText": "18:00 has already passed today.\n\nProject Sync\n\nUse the next weekday\nChoose another time\n\n18:00\nnext Monday",
+  "clockCount": 1,
+  "clockText": "18:00\nnext Monday",
+  "clockLabel": "next Monday",
+  "nameLine": "Project Sync",
+  "primary": [
+    "Use the next weekday"
+  ]
+}

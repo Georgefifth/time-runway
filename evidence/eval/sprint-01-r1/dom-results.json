@@ -1,0 +1,197 @@
+[
+  {
+    "name": "L25 switched card one clock 1366x625",
+    "ok": true,
+    "detail": "{\"occ\":[\"14:30\"],\"clockLabel\":\"was scheduled\",\"nameLine\":\"Project Sync\",\"primary\":[\"Set the next event\"],\"errors\":[]}"
+  },
+  {
+    "name": "L25 switched card one clock 390x760",
+    "ok": true,
+    "detail": "{\"occ\":[\"14:30\"],\"clockLabel\":\"was scheduled\",\"nameLine\":\"Project Sync\",\"primary\":[\"Set the next event\"],\"errors\":[]}"
+  },
+  {
+    "name": "L26 now card clock count",
+    "ok": true,
+    "detail": "{\"state\":\"now\",\"occ\":[\"14:30\"],\"want\":1,\"clockLabel\":\"was scheduled\",\"clockCount\":1,\"nameLine\":\"Project Sync\",\"primary\":[\"Set the next event\"],\"errors\":[]}"
+  },
+  {
+    "name": "L26 passed-off card clock count",
+    "ok": true,
+    "detail": "{\"state\":\"passed\",\"occ\":[\"14:30\"],\"want\":1,\"clockLabel\":null,\"clockCount\":0,\"nameLine\":\"Project Sync\",\"primary\":[\"Use tomorrow\"],\"errors\":[]}"
+  },
+  {
+    "name": "L26 passed-on card clock count",
+    "ok": true,
+    "detail": "{\"state\":\"passed\",\"occ\":[\"18:00\",\"18:00\"],\"want\":2,\"clockLabel\":\"next Monday\",\"clockCount\":1,\"nameLine\":\"Project Sync\",\"primary\":[\"Use the next weekday\"],\"errors\":[]}"
+  },
+  {
+    "name": "L27a switch 44px no overlap 1366x625",
+    "ok": true,
+    "detail": "[[\"Repeat on weekdays\",{\"w\":44,\"h\":44},false],[\"Gentle chime when it's time\",{\"w\":44,\"h\":44},false]]"
+  },
+  {
+    "name": "L27b drawn box 16-22px centred, tick inside 1366x625",
+    "ok": false,
+    "detail": "[{\"label\":\"Repeat on weekdays\",\"before\":[20,20],\"delta\":[0,0],\"afterInside\":true},{\"label\":\"Gentle chime when it's time\",\"before\":[20,20],\"delta\":[0,0],\"afterInside\":true}]"
+  },
+  {
+    "name": "L27c switch borders/tick >=3:1 1366x625",
+    "ok": true,
+    "detail": "{\"borderUnchecked\":5.96,\"borderChecked\":6.36,\"tickVsBox\":5.17,\"uncheckedColors\":\"1px rgb(91, 102, 98)\",\"checkedColors\":\"1px rgb(15, 107, 99)\",\"tick\":\"rgb(15, 107, 99)\",\"boxFill\":\"rgb(220, 235, 230)\"}"
+  },
+  {
+    "name": "L27d label click + Space toggle 1366x625",
+    "ok": true,
+    "detail": "{\"space\":true,\"labelClick\":true}"
+  },
+  {
+    "name": "L27d focus indicator on switch 1366x625",
+    "ok": true,
+    "detail": "{\"focusedShadow\":\"rgb(15, 107, 99) 0px 0px 0px 3px, rgb(255, 255, 255) 0px 0px 0px 5px\",\"blurredShadow\":\"none\",\"focusedOutline\":\"3px none rgb(0, 0, 0)\",\"blurredOutline\":\"3px none rgb(0, 0, 0)\"}"
+  },
+  {
+    "name": "L27a switch 44px no overlap 390x760",
+    "ok": true,
+    "detail": "[[\"Repeat on weekdays\",{\"w\":44,\"h\":44},false],[\"Gentle chime when it's time\",{\"w\":44,\"h\":44},false]]"
+  },
+  {
+    "name": "L27b drawn box 16-22px centred, tick inside 390x760",
+    "ok": false,
+    "detail": "[{\"label\":\"Repeat on weekdays\",\"before\":[20,20],\"delta\":[0,0],\"afterInside\":true},{\"label\":\"Gentle chime when it's time\",\"before\":[20,20],\"delta\":[0,0],\"afterInside\":true}]"
+  },
+  {
+    "name": "L27c switch borders/tick >=3:1 390x760",
+    "ok": true,
+    "detail": "{\"borderUnchecked\":5.96,\"borderChecked\":6.36,\"tickVsBox\":5.17,\"uncheckedColors\":\"1px rgb(91, 102, 98)\",\"checkedColors\":\"1px rgb(15, 107, 99)\",\"tick\":\"rgb(15, 107, 99)\",\"boxFill\":\"rgb(220, 235, 230)\"}"
+  },
+  {
+    "name": "L27d label click + Space toggle 390x760",
+    "ok": true,
+    "detail": "{\"space\":true,\"labelClick\":true}"
+  },
+  {
+    "name": "L27d focus indicator on switch 390x760",
+    "ok": true,
+    "detail": "{\"focusedShadow\":\"rgb(15, 107, 99) 0px 0px 0px 3px, rgb(255, 255, 255) 0px 0px 0px 5px\",\"blurredShadow\":\"none\",\"focusedOutline\":\"3px none rgb(0, 0, 0)\",\"blurredOutline\":\"3px none rgb(0, 0, 0)\"}"
+  },
+  {
+    "name": "L28 time hint copy/size/association 1366x625",
+    "ok": true,
+    "detail": "{\"hints\":1,\"size\":14,\"describedby\":\"time-hint\",\"ratio\":5.96}"
+  },
+  {
+    "name": "L29a plain state fold 1366x625",
+    "ok": true,
+    "detail": "{\"primary\":{\"text\":\"Start the runway\",\"rect\":{\"top\":523,\"bottom\":571,\"left\":308,\"right\":482}},\"cancel\":{\"text\":\"Cancel\",\"rect\":{\"top\":523,\"bottom\":571,\"left\":494,\"right\":595}},\"innerH\":625}"
+  },
+  {
+    "name": "L29b empty-name fold 1366x625",
+    "ok": true,
+    "detail": "{\"primary\":{\"text\":\"Start the runway\",\"rect\":{\"top\":523,\"bottom\":571}},\"cancel\":{\"text\":\"Cancel\",\"rect\":{\"top\":523,\"bottom\":571}}}"
+  },
+  {
+    "name": "L29c past-time fold, primary Use tomorrow 1366x625",
+    "ok": true,
+    "detail": "{\"primary\":{\"text\":\"Use tomorrow\",\"rect\":{\"top\":551,\"bottom\":599,\"left\":308,\"right\":462}},\"cancel\":{\"text\":\"Cancel\",\"rect\":{\"top\":551,\"bottom\":599,\"left\":474,\"right\":575}},\"innerH\":625}"
+  },
+  {
+    "name": "L30 native time field, named error, no hint/error overlap 1366x625",
+    "ok": true,
+    "detail": "{\"tag\":\"INPUT\",\"type\":\"time\",\"err\":\"08:55 has already passed today.\",\"focus\":\"event-time-input\",\"describedby\":\"time-error time-hint\",\"invalid\":\"true\",\"stored\":null,\"overlap\":false,\"hintRect\":{\"top\":290,\"bottom\":334,\"left\":763,\"right\":1058},\"errRect\":{\"top\":340,\"bottom\":361,\"left\":763,\"right\":1058},\"errRatio\":6.53}"
+  },
+  {
+    "name": "L29c past-time with repeat names next weekday 1366x625",
+    "ok": false,
+    "detail": "{\"label\":\"Preview the 10-minute cue\",\"state\":\"runway\"}"
+  },
+  {
+    "name": "L28 time hint copy/size/association 390x760",
+    "ok": true,
+    "detail": "{\"hints\":1,\"size\":14,\"describedby\":\"time-hint\",\"ratio\":5.96}"
+  },
+  {
+    "name": "L29a plain state fold 390x760",
+    "ok": true,
+    "detail": "{\"primary\":{\"text\":\"Start the runway\",\"rect\":{\"top\":665,\"bottom\":713,\"left\":37,\"right\":223}},\"cancel\":{\"text\":\"Cancel\",\"rect\":{\"top\":665,\"bottom\":713,\"left\":235,\"right\":353}},\"innerH\":760}"
+  },
+  {
+    "name": "L29b empty-name fold 390x760",
+    "ok": true,
+    "detail": "{\"primary\":{\"text\":\"Start the runway\",\"rect\":{\"top\":693,\"bottom\":741}},\"cancel\":{\"text\":\"Cancel\",\"rect\":{\"top\":693,\"bottom\":741}}}"
+  },
+  {
+    "name": "L29c past-time fold, primary Use tomorrow 390x760",
+    "ok": true,
+    "detail": "{\"primary\":{\"text\":\"Use tomorrow\",\"rect\":{\"top\":693,\"bottom\":741,\"left\":37,\"right\":223}},\"cancel\":{\"text\":\"Cancel\",\"rect\":{\"top\":693,\"bottom\":741,\"left\":235,\"right\":353}},\"innerH\":760}"
+  },
+  {
+    "name": "L30 native time field, named error, no hint/error overlap 390x760",
+    "ok": true,
+    "detail": "{\"tag\":\"INPUT\",\"type\":\"time\",\"err\":\"08:55 has already passed today.\",\"focus\":\"event-time-input\",\"describedby\":\"time-error time-hint\",\"invalid\":\"true\",\"stored\":null,\"overlap\":false,\"hintRect\":{\"top\":410,\"bottom\":448,\"left\":37,\"right\":353},\"errRect\":{\"top\":454,\"bottom\":475,\"left\":37,\"right\":353},\"errRatio\":6.53}"
+  },
+  {
+    "name": "L29c past-time with repeat names next weekday 390x760",
+    "ok": false,
+    "detail": "{\"label\":\"Preview the 10-minute cue\",\"state\":\"runway\"}"
+  },
+  {
+    "name": "L35 390x760 runway",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"primary\":{\"label\":\"Preview the 10-minute cue\",\"top\":501,\"bottom\":549},\"overflow\":false,\"cardOverflow\":false,\"small\":[],\"low\":[],\"errors\":[]}"
+  },
+  {
+    "name": "L35 390x760 form",
+    "ok": true,
+    "detail": "{\"state\":\"form\",\"primary\":{\"label\":\"Start the runway\",\"top\":665,\"bottom\":713},\"overflow\":false,\"cardOverflow\":false,\"small\":[],\"low\":[],\"errors\":[]}"
+  },
+  {
+    "name": "L35 390x760 cue",
+    "ok": true,
+    "detail": "{\"state\":\"cue\",\"primary\":{\"label\":\"I've switched\",\"top\":490,\"bottom\":538},\"overflow\":false,\"cardOverflow\":false,\"small\":[],\"low\":[],\"errors\":[]}"
+  },
+  {
+    "name": "L35 390x760 now",
+    "ok": true,
+    "detail": "{\"state\":\"now\",\"primary\":{\"label\":\"Set the next event\",\"top\":453,\"bottom\":501},\"overflow\":false,\"cardOverflow\":false,\"small\":[],\"low\":[],\"errors\":[]}"
+  },
+  {
+    "name": "L35 390x760 passed",
+    "ok": true,
+    "detail": "{\"state\":\"passed\",\"primary\":{\"label\":\"Use tomorrow\",\"top\":377,\"bottom\":425},\"overflow\":false,\"cardOverflow\":false,\"small\":[],\"low\":[],\"errors\":[]}"
+  },
+  {
+    "name": "L35 390x760 switched",
+    "ok": true,
+    "detail": "{\"state\":\"switched\",\"primary\":{\"label\":\"Set the next event\",\"top\":453,\"bottom\":501},\"overflow\":false,\"cardOverflow\":false,\"small\":[],\"low\":[],\"errors\":[]}"
+  },
+  {
+    "name": "L36 preview round trip",
+    "ok": true,
+    "detail": "{\"preview\":{\"state\":\"cue\",\"primaries\":[\"Back to the runway\"],\"instructions\":1,\"previewFlag\":\"true\"},\"back\":{\"state\":\"runway\",\"badge\":\"Example\",\"figure\":\"12 min\",\"eventLine\":\"Standup\\n·\\n20:10\",\"focus\":\"Preview the 10-minute cue\"},\"ms\":604,\"badgeBefore\":\"Example\",\"eventLineBefore\":\"Standup\\n·\\n20:10\",\"errors\":[]}"
+  },
+  {
+    "name": "L38 empty name keeps focus + aria-invalid",
+    "ok": true,
+    "detail": "{\"msg\":\"Give your event a name.\",\"focus\":\"event-name-input\",\"invalid\":\"true\",\"describedby\":\"name-error\",\"stored\":null}"
+  },
+  {
+    "name": "L38 past time keeps focus, names both descriptions, saves nothing",
+    "ok": true,
+    "detail": "{\"msg\":\"08:55 has already passed today.\",\"focus\":\"event-time-input\",\"invalid\":\"true\",\"describedby\":\"time-error time-hint\",\"stored\":null,\"primary\":\"Use tomorrow\",\"hintPresent\":true}"
+  },
+  {
+    "name": "L41 forget -> Yes, forget",
+    "ok": true,
+    "detail": "{\"confirm\":{\"buttons\":[\"Yes, forget\",\"Keep\"],\"focus\":\"Yes, forget\"},\"after\":{\"state\":\"runway\",\"badge\":\"Example\",\"figure\":\"12 min\",\"stored\":null,\"focus\":\"Use my own event\",\"keys\":[]},\"errors\":[]}"
+  },
+  {
+    "name": "E1 120-w name at 390x760",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"len\":120,\"title\":120,\"injected\":0,\"overflowDoc\":false,\"overflowCard\":false,\"oneLine\":true,\"right\":248,\"innerW\":390,\"height\":26.390625,\"lh\":26.4,\"errors\":[],\"storedName\":\"WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\"}"
+  },
+  {
+    "name": "E1 script name at 390x760",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"len\":25,\"title\":25,\"injected\":0,\"overflowDoc\":false,\"overflowCard\":false,\"oneLine\":true,\"right\":248,\"innerW\":390,\"height\":26.390625,\"lh\":26.4,\"errors\":[],\"storedName\":\"<script>alert(1)</script>\"}"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "confirm": {
+    "buttons": [
+      "Yes, forget",
+      "Keep"
+    ],
+    "focus": "Yes, forget"
+  },
+  "after": {
+    "state": "runway",
+    "badge": "Example",
+    "figure": "12 min",
+    "stored": null,
+    "focus": "Use my own event",
+    "keys": []
+  },
+  "errors": []
+}
