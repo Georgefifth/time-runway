@@ -1,10 +1,19 @@
 {
   "hackathon_name": "hack4service-neurohack",
   "devpost_url": "https://hack4service-neurohack.devpost.com/",
-  "deadline_iso": "",
-  "video_max_seconds": 180,
+  "deadline_iso": "2026-12-18T17:00:00-05:00",
+  "video_min_seconds": 60,
+  "video_max_seconds": 300,
   "required_paths": [
+    "README.md",
     "LICENSE"
+  ],
+  "required_artifacts": [
+    "public live project URL",
+    "project description (purpose, problem, audience, accessibility connection)",
+    "at least three screenshots",
+    "technology stack list",
+    "public source code link"
   ],
   "sponsor_tech": [],
   "processes_user_input": false,

@@ -1,0 +1,10 @@
+{
+  "stage": 0,
+  "title": "Intake: rules and rubric",
+  "exit": 10,
+  "at": "2026-12-07T09:13:39+00:00",
+  "failed": [],
+  "human": [
+    "Confirm you are eligible (country, age, team rules). Set `human_confirmed_eligible: yes` in STATE.md."
+  ]
+}

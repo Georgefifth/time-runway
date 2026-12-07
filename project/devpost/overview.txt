@@ -1,0 +1,391 @@
+Hack4Service: AcessHack: Build a project that promotes accessibility and inclusion. Be creative, break barriers, and make it count! - Devpost
+
+We've detected that you are using an unsupported browser. Please
+upgrade your browser
+to Internet Explorer 10 or higher.
+
+Log in
+
+Sign up
+
+Join a hackathon
+
+Devpost
+
+Participate in our public hackathons
+
+Hackathons
+
+Projects
+
+Devpost for Teams
+
+Access your company's private hackathons
+
+Login
+
+Host a hackathon
+
+Devpost
+
+Grow your developer ecosystem and promote your platform
+
+Host a public hackathon
+
+Devpost for Teams
+
+Drive innovation, collaboration, and retention within your organization
+
+Host an internal hackathon
+
+By use case
+
+AI hackathons
+
+Customer hackathons
+
+Employee hackathons
+
+Public hackathons
+
+Resources
+
+Blog
+
+Insights into hackathon planning and participation
+
+Customer stories
+
+Inspiration from peers and other industry leaders
+
+Planning guides
+
+Best practices for planning online and in-person hackathons
+
+Webinars & events
+
+Upcoming events and on-demand recordings
+
+Help desk
+
+Common questions and support documentation
+
+Join a hackathon
+
+Devpost
+
+Participate in our public hackathons
+
+Hackathons
+
+Projects
+
+Devpost for Teams
+
+Access your company's private hackathons
+
+Login
+
+Host a hackathon
+
+Devpost
+
+Grow your developer ecosystem and promote your platform
+
+Host a public hackathon
+
+Devpost for Teams
+
+Drive innovation, collaboration, and retention within your organization
+
+Host an internal hackathon
+
+By use case
+
+AI hackathons
+
+Customer hackathons
+
+Employee hackathons
+
+Public hackathons
+
+Resources
+
+Blog
+
+Insights into hackathon planning and participation
+
+Customer stories
+
+Inspiration from peers and other industry leaders
+
+Planning guides
+
+Best practices for planning online and in-person hackathons
+
+Webinars & events
+
+Upcoming events and on-demand recordings
+
+Help desk
+
+Common questions and support documentation
+
+Log in
+
+Sign up
+
+Hack4Service: AcessHack
+
+Deadline: Dec 18, 2026 @ 5:00pm EST
+
+Join hackathon
+
+Descend
+
+Overview
+
+My projects
+
+Participants (15)
+
+Rules
+
+Project gallery
+
+Updates
+
+Discussions
+
+Hack4Service: AcessHack
+
+Build a project that promotes accessibility and inclusion. Be creative, break barriers, and make it count!
+
+Join hackathon
+
+Who can participate
+
+Ages 13+ only
+
+Students only
+
+Companies/professional organizations excluded from participation
+
+All countries/territories, excluding
+standard exceptions
+
+View full rules
+
+December 18 at 5:00pm EST to deadline
+
+View schedule
+
+Deadline: Dec 18, 2026 @ 5:00pm EST
+
+Apple
+
+Google
+
+Outlook
+
+Online
+
+Public
+
+$ 35 in cash
+
+15
+participants
+
+Hack4Service
+
+Design
+
+Education
+
+Health
+
+About the Challenge
+Welcome to Hack4Service: AccessHack , an international innovation competition challenging participants to use technology, creativity, and problem-solving to break accessibility barriers and build a more inclusive society.
+
+Participants are invited to design and develop an original digital solution that addresses a specific problem or unmet need related to accessibility, equality, or inclusion. Whether you build a website, mobile application, software tool, interactive platform, or another digital product, your project should demonstrate how technology can be used to create meaningful, practical impact.
+
+From supporting individuals with disabilities and neurodivergent individuals to improving educational accessibility, overcoming communication barriers, and promoting digital and social inclusion, we encourage participants to explore challenges that matter and develop solutions with the potential to make a difference.
+
+The hackathon aligns with the United Nations' Sustainable Development Goals (SDGs), particularly SDG 3 (Good Health and Well-being), SDG 4 (Quality Education), SDG 10 (Reduced Inequalities), and SDG 11 (Sustainable Cities and Communities).
+
+The hackathon is open to participants worldwide, regardless of prior experience. Students, aspiring developers, designers, innovators, and anyone interested in technology and social impact are welcome to participate. Both individual participants and teams are encouraged to enter.
+
+The Challenge
+Your task is to identify a real-world accessibility or inclusion challenge and develop a digital solution that addresses it.
+
+Your project must:
+
+Identify a specific barrier, problem, or unmet need related to accessibility or inclusion.
+
+Demonstrate how your proposed solution could reduce barriers, expand opportunities, or improve quality of life.
+
+Consider the needs and experiences of the communities your solution aims to support.
+
+Include a functional digital component, such as a website, application, platform, or software tool.
+
+Projects may focus on any industry, community, or area of interest, provided they demonstrate a clear connection to accessibility, inclusion, and meaningful social impact.
+
+Requirements
+
+To be eligible for judging, each submission must include the following:
+
+Project Link: A publicly accessible link to the completed project, such as a live website, deployed application, or accessible prototype.
+
+Project Description: An explanation of the project's purpose, the problem it addresses, its intended audience, and how it promotes accessibility or inclusion.
+
+Project Screenshots: At least three screenshots demonstrating the project's interface, features, or functionality.
+
+Technology Stack: A list of the programming languages, frameworks, platforms, APIs, and other tools used.
+
+Source Code: A link to the project's source code repository or an accessible copy of the code, where applicable.
+
+Optional: A demonstration video (1–5 minutes) showcasing the project, its main features, and how it works.
+
+Rules & Eligibility
+
+The competition is open to participants worldwide.
+
+Both individual participants and teams are eligible.
+
+Participants of all experience levels are welcome, including beginners.
+
+All submissions must be digital projects, such as websites, applications, platforms, or software tools.
+
+Every project must demonstrate a clear connection to accessibility, inclusion, or reducing barriers experienced by underserved communities.
+
+Projects should consider the diverse needs, experiences, privacy, and autonomy of their intended users.
+
+AI-generated content, third-party assets, publicly available datasets, and open-source resources are permitted.
+
+All submissions must be original projects developed or meaningfully adapted by the participants. Existing projects submitted without meaningful development or modification will not qualify as original entries.
+
+Projects must be appropriate for a general audience and must not promote discrimination, harmful stereotypes, or stigma.
+
+Recommended Technologies & Resources
+The following technologies are examples of tools participants may use. This list is not exhaustive, and participants are free to choose their own development stack.
+
+Web Development: React, Next.js, HTML, CSS, JavaScript.
+
+Mobile Development: Flutter, React Native.
+
+Backend & Databases: Firebase, Supabase.
+
+Design & Prototyping: Figma.
+
+AI & Machine Learning: AI APIs, machine learning frameworks, and related tools.
+
+Accessibility & Inclusive Design: WCAG guidelines, Lighthouse, WAVE, and assistive technology testing tools.
+
+No-Code & Low-Code Development: Bubble, Glide, and similar platforms.
+
+Additional Resources: Open-source libraries, APIs, and publicly available datasets.
+
+Prizes
+
+$ 35 in prizes
+
+1st Place
+
+$ 20 in cash
+
+1 winner
+
+2nd Place
+
+$ 10 in cash
+
+1 winner
+
+3rd Place
+
+$ 5 in cash
+
+1 winner
+
+Judges
+
+Peter
+
+Judging Criteria
+
+Impact & Relevance
+
+How clearly does the project address a real-world accessibility or inclusion challenge? Consider the significance of the issue, the thoughtfulness of the approach, and the potential for meaningful impact.
+
+Creativity & Originality
+
+How unique is the concept? Does the project address its chosen challenge in a way that feels fresh, thoughtful, and different from existing solutions?
+
+Execution & Functionality
+
+How well does the project work? Consider how complete and functional the build is, the quality of the user experience, and how effectively the idea was brought to life.
+
+Accessibility & Inclusive Design
+
+How effectively does the project consider the diverse needs of its intended users? Consider accessibility, usability, adaptability, user autonomy, and how thoughtfully the solution reduces barriers.
+
+Questions?
+Email the hackathon manager
+
+Invite others to compete
+
+This site is protected by reCAPTCHA and the Google
+Privacy Policy and
+Terms of Service apply.
+
+Devpost
+
+About
+
+Careers
+
+Contact
+
+Help
+
+Hackathons
+
+Browse hackathons
+
+Explore projects
+
+Host a hackathon
+
+Hackathon guides
+
+Portfolio
+
+Your projects
+
+Your hackathons
+
+Settings
+
+Connect
+
+Twitter
+
+Discord
+
+Facebook
+
+LinkedIn
+
+© 2026 Devpost, Inc. All rights reserved.
+
+Community guidelines
+
+Security
+
+CA notice
+
+Privacy policy
+
+Terms of service
