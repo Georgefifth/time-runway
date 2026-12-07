@@ -33,11 +33,11 @@ Both typefaces are from the Braille Institute's Atkinson Hyperlegible family: ch
 
 ## Layout archetype
 
-One centred column, 880px wide, on the stone ground, with the product card as the only object: a 24px-radius white card that holds a single "Next: Standup · 14:30" line, one very large remaining figure, the full-width runway band, and one teal primary button. The heading and one-sentence explanation sit above the card, left-aligned to the same column. Settings (name, time, lead chips, weekday repeat, chime) take the card's place only after "Use my own event", so the first screen never shows a form and a result at once. Nothing is below the fold on the first screen at 1366x625; the explainer, the honest prior-art note and the reset link sit under the card as quiet text. This is a timetable card, not a dashboard: no navigation, no sidebar, no KPI tiles.
+One centred column, 880px wide, on the stone ground, with the product card as the only object: a 24px-radius white card that holds a single "Next: Standup · 14:42" line (the bundled Example is always 12 minutes ahead of the visitor's clock), one very large remaining figure, the full-width runway band, and one teal primary button. The heading and one-sentence explanation sit above the card, left-aligned to the same column. Settings (name, time, lead chips, weekday repeat, chime) take the card's place only after "Use my own event", so the first screen never shows a form and a result at once. Nothing is below the fold on the first screen at 1366x625; the explainer, the honest prior-art note and the reset link sit under the card as quiet text. This is a timetable card, not a dashboard: no navigation, no sidebar, no KPI tiles.
 
 ## Signature element
 
-The runway band: a full-width 56px interval bar from "now" on the left to the event time on the right, marked with faint minute ticks, filled teal up to a round now-marker, with a dashed lead line and a small sand flag reading "10 min" standing at the lead-time position. When the now-marker reaches the flag the band turns sand, the flag fills and the card becomes the get-ready card. A screenshot of that band with "12 min" above it is recognisably Time Runway.
+The runway band: a full-width 56px interval bar whose window runs from the moment the page was opened (or the runway was started) to the event time, marked with faint minute ticks, filled teal up to a round now-marker that carries the "Now" label, with a dashed lead line and a small sand flag reading "10 min" standing at the lead-time position. When the now-marker reaches the flag the band turns sand, the flag fills and the card becomes the get-ready card. A screenshot of that band with "12 min" above it is recognisably Time Runway.
 
 ## Why this fits the user
 

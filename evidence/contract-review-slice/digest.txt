@@ -1,0 +1,4 @@
+# slice_review_digest() output, python3 scripts/gate.py slice-review-digest
+2026-12-07T10:10:32Z
+
+1b03eda3d11bd2f6de94d7bfaa53bc2e249c6d7c54085e448eef0b05c86a3852

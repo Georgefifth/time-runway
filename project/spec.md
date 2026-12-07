@@ -19,8 +19,9 @@ Source evidence: `evidence/stage-1/sources.md` (T1, T3, T4, T5), `project/ideas.
 2. Click **Preview the 10-minute cue** (primary, above the fold) to see the get-ready card immediately; **Back to the runway** returns.
 3. Or click **Use my own event**: enter name, time, pick a 5/10/15-minute lead (default 10), optionally "Repeat on weekdays" and "Gentle chime when it's time" (off by default). **Start the runway** saves to `localStorage` and returns to the runway with the user's own event.
 4. The page recomputes from `Date.now()` on an interval, on `visibilitychange`, on `focus`, and on `pageshow`, so a sleeping or backgrounded tab shows the truth when it wakes, never a stale accumulated countdown.
-5. At the lead time the card becomes the sand-coloured get-ready card, announces once via `aria-live`, and optionally plays one gentle chime. **I've switched** acknowledges; **5 more minutes** pushes the cue five minutes later.
-6. At the event time the card becomes "Standup started 4 minutes ago." with **Set the next event**. With weekday repeat on, the next weekday occurrence is offered and used automatically.
+5. At the lead time the card becomes the sand-coloured get-ready card, announces once via `aria-live`, and optionally plays one gentle chime. **I've switched** is the only filled button; **5 more minutes** is a quiet secondary button that dismisses the cue, lowers the lead to 5 minutes and brings it back five minutes later; a "Back to the runway" text link also returns without acknowledging.
+6. At the event time the card becomes "Project Sync started just now." (then "started N minutes ago") with **Set the next event** as the only primary action. With weekday repeat on, the next weekday occurrence is offered and used automatically.
+7. A saved event can be removed with **Forget this event**, which shows an inline confirmation ("Yes, forget" / "Keep"), then returns the labelled Example and puts focus on **Use my own event**.
 
 ## Product value
 
@@ -43,14 +44,18 @@ Source evidence: `evidence/stage-1/sources.md` (T1, T3, T4, T5), `project/ideas.
 
 - Public URL, no login: static deployment on Vercel free tier; `live_url` in `project/config.json`; works in a private window, mobile or desktop, with JavaScript only.
 - Local run: `npm install`, `npm run dev` (port 5188, strict), open `http://localhost:5188`; production check `npm run build && npm run preview`.
-- External services, their quotas and the fallback if they fail: Google Fonts for the two Atkinson Hyperlegible faces, with a local serif fallback stack if the request fails; no API key, no quota on the critical path. If the font CDN is unavailable the page stays fully functional in the fallback face.
-- Test clock: `?at=<ISO timestamp>` freezes "now" for automated checks of lead-time, after-midnight, overnight and weekday-repeat behaviour. It is documented here, never offered in the UI, and changes no user-facing state.
+- External services, their quotas and the fallback if they fail: none at runtime. The two Atkinson Hyperlegible faces are bundled from `@fontsource` (woff2 files in the build), so the page makes zero third-party requests and works offline; a local serif fallback stack covers a failed font file.
+- Test clock: `?at=<ISO timestamp>` sets a clock offset for automated checks — "now" starts at that instant and then advances with the real clock. It adds no UI, is never linked from the page, and changes no state a user can reach without it.
 
 ## Data
 
-- Stored in `localStorage` under `time-runway/event-v1`: name (max 80 chars displayed, 120 accepted), clock time as `HH:MM`, lead minutes (5/10/15), weekday repeat boolean, chime boolean, saved timestamp. Device-local only; cleared by "Forget this event".
-- Computed live: the interval start (page load or day rollover), the event instant for today/tomorrow/next weekday, remaining milliseconds, remaining whole minutes, the lead instant, and the band fractions. Recomputed from `Date.now()`, never accumulated.
-- Example data: the bundled Example ("Standup · 14:30", lead 10) is generated as a real interval relative to the visitor's clock, is marked with an "Example" badge and the line "This is a sample. Your own event stays in this browser.", and is replaced the moment the visitor saves their own event.
+- Stored in `localStorage` under `time-runway/event-v1`: name (80 characters displayed, up to 120 accepted), clock time as `HH:MM`, lead minutes (5/10/15), weekday repeat boolean, chime boolean, saved timestamp. Device-local only; cleared by "Forget this event". No other key is written.
+- Computed live: the event instant for today/tomorrow/next weekday, remaining milliseconds, remaining minutes, the lead instant, and the band window. The band spans from the moment the page was opened (or the event was started) to the event instant, with the now-marker at the elapsed fraction and the lead flag at `1 - lead/interval`; the figure is the truth and the band is the session's picture of it. Recomputed from `Date.now()`, never accumulated.
+- Remaining minutes are rounded **up**: 9 min 30 s reads "10 min", so the figure never says a smaller number than a strict floor would. At the event instant or later the card leaves the runway state (Now or Passed, below).
+- Format rules: under 60 minutes reads `N min` ("12 min"); 60 minutes or more reads `N h M min` with the minutes omitted when zero ("1 h", "11 h 5 min"); 24 hours or more reads `N days M h` ("2 days 23 h"). The value is one text node so the figure can be asserted exactly.
+- Occurrence rule: an `HH:MM` later than the current clock time is today; an instant at most 12 hours in the past is still today (so the Now and Passed states can explain it); an instant more than 12 hours in the past is the next day. With "Repeat on weekdays" on, a Saturday or Sunday result moves to Monday and a passed weekday result moves to the next weekday. An event instant already resolved never re-targets while the page stays open, so crossing midnight does not add 24 hours.
+- Example data: the bundled Example is always "Standup · HH:MM" where the event instant is exactly 12 minutes after the page's now and the displayed clock time is that instant rounded up to the next minute, with a 10-minute lead, so a first visit at any hour reads "12 min". It carries the badge text "Example" and the sentence "This is a sample. Your own event stays in this browser.", and it is replaced the moment the visitor saves their own event.
+- Passed boundary: an event that ended at most 60 minutes ago shows the **Now** screen ("started just now" / "started N minutes ago", primary "Set the next event"); an event that ended more than 60 minutes ago shows **Passed on arrival** ("HH:MM has already passed today.", primary "Use tomorrow" or "Use the next weekday" when repeat is on).
 - Nothing is sent anywhere. No telemetry, no "live" claims, no scores.
 
 ## Risks
