@@ -1,0 +1,12 @@
+{
+  "status": "ok",
+  "commit": "aa4aa8e82be861eecfad9145392b74154a542736",
+  "source": "/home/yap/Hack/hack4service-neurohack",
+  "steps": [
+    "install: ok",
+    "build: ok",
+    "start: ok (http://localhost:5188 answers 200)",
+    "probe: ok"
+  ],
+  "at": "2026-12-07T12:33:59+00:00"
+}

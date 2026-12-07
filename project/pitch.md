@@ -26,5 +26,5 @@ Visual timers and planners already exist and do this well in their own settings:
 
 1. The example card and one number: 12 minutes.
 2. Click the cue preview: the sand card in one second.
-3. Set a real event two minutes out with a 5-minute lead, and watch it switch without a reload.
+3. Set a real event six minutes out with a five-minute lead, and watch it switch about a minute later without a reload; or set it two minutes out to land straight on the cue.
 4. Reload: it is still there. Tab: full keyboard pass. Phone: the same card at 390px.

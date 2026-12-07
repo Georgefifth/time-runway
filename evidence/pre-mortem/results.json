@@ -1,0 +1,69 @@
+{
+  "live_url": "https://hack4service-neurohack.vercel.app/",
+  "at": "2026-12-07T12:49:44.264Z",
+  "checks": {
+    "firefox_desktop": {
+      "preview": true,
+      "aboveFold": true,
+      "state": {
+        "state": "runway",
+        "name": "Cross browser",
+        "overflow": false,
+        "stored": {
+          "name": "Cross browser",
+          "time": "22:49",
+          "leadMinutes": 10,
+          "repeatWeekdays": false,
+          "chime": false,
+          "savedAt": 1796647785425
+        }
+      },
+      "ms": 275,
+      "errors": []
+    },
+    "firefox_mobile": {
+      "preview": true,
+      "aboveFold": true,
+      "state": {
+        "state": "runway",
+        "name": "Cross browser",
+        "overflow": false,
+        "stored": {
+          "name": "Cross browser",
+          "time": "22:49",
+          "leadMinutes": 10,
+          "repeatWeekdays": false,
+          "chime": false,
+          "savedAt": 1796647786829
+        }
+      },
+      "ms": 277,
+      "errors": []
+    },
+    "touch": {
+      "preview": true,
+      "aboveFold": true,
+      "state": {
+        "state": "runway",
+        "name": "Cross browser",
+        "overflow": false,
+        "stored": {
+          "name": "Cross browser",
+          "time": "22:49",
+          "leadMinutes": 10,
+          "repeatWeekdays": false,
+          "chime": false,
+          "savedAt": 1796647787434
+        }
+      },
+      "ms": 190,
+      "errors": []
+    },
+    "slow_network": {
+      "usableMs": 2543,
+      "previewAfterClickMs": 2584,
+      "aboveFold": true
+    }
+  },
+  "future_time": "22:49"
+}

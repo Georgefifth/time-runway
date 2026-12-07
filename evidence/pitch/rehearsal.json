@@ -1,0 +1,49 @@
+{
+  "live_url": "https://hack4service-neurohack.vercel.app/",
+  "at": "2026-12-07T12:51:27.700Z",
+  "beats": {
+    "first_screen": {
+      "h1": "See how long until your next event.",
+      "figure": "12 min",
+      "badge": "Example",
+      "primary": "Preview the 10-minute cue",
+      "primaryBottom": 514
+    },
+    "preview": {
+      "sentence": "Standup is in 10 minutes.",
+      "note": "This is a preview."
+    },
+    "runway": {
+      "figure": "22 min",
+      "caption": "left until Budget review",
+      "stored": {
+        "name": "Budget review",
+        "time": "14:30",
+        "leadMinutes": 10,
+        "repeatWeekdays": false,
+        "chime": false,
+        "savedAt": 1796623680275
+      }
+    },
+    "cue": {
+      "state": "cue",
+      "sentence": "Budget review is in 10 minutes.",
+      "badge": "Get ready",
+      "primary": "I've switched",
+      "navigationsAfterReload": 0
+    },
+    "switched": {
+      "state": "switched",
+      "sentence": "Nice. You can close this tab."
+    },
+    "keyboard": {
+      "state": "runway",
+      "name": "Keyboard review",
+      "target": "14:30",
+      "ms": 69
+    },
+    "touch": {
+      "preview": true
+    }
+  }
+}
