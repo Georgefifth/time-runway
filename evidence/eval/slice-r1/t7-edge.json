@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Probe: checkbox input is 22x22 but its label row is the hit area",
+    "ok": true,
+    "detail": "{\"repeat\":{\"input\":{\"w\":22,\"h\":22},\"label\":{\"w\":316,\"h\":44}},\"chime\":{\"input\":{\"w\":22,\"h\":22},\"label\":{\"w\":316,\"h\":44}},\"toggledByLabel\":true}"
+  },
+  {
+    "name": "Probe: double-click on Start the runway saves once and shows the runway",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"saved\":{\"name\":\"Budget review\",\"time\":\"15:00\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796623621153},\"name\":\"Budget review\"}"
+  },
+  {
+    "name": "Probe: 5000-character paste is capped at 120 and does not break the card",
+    "ok": true,
+    "detail": "{\"typed\":120,\"state\":\"runway\",\"stored\":120,\"overflow\":0}"
+  },
+  {
+    "name": "Probe: an impossible time is rejected by the native input and shows the time message",
+    "ok": true,
+    "detail": "{\"val\":\"\",\"msg\":\"Choose the time it starts.\"}"
+  },
+  {
+    "name": "Probe: 200% zoom (683x312) has no horizontal overflow",
+    "ok": true,
+    "detail": "{\"primaryBottom\":502,\"vh\":312,\"overflow\":0}"
+  },
+  {
+    "name": "Probe: refresh mid-form returns to the labelled Example with nothing saved",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"keys\":[]}"
+  },
+  {
+    "name": "Probe: browser Back leaves the single page (no in-app history entries) and the saved event survives",
+    "ok": true,
+    "detail": "{\"before\":\"https://hack4service-neurohack.vercel.app/?at=2026-12-07T07%3A00%3A00.000Z\",\"after\":\"about:blank\",\"saved\":null}"
+  }
+]

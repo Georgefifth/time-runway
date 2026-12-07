@@ -1,0 +1,1426 @@
+[
+  {
+    "clock": "23:59:20",
+    "t": 1796640277985,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:20",
+    "t": 1796640278241,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:20",
+    "t": 1796640278497,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:20",
+    "t": 1796640278753,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:21",
+    "t": 1796640279007,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:21",
+    "t": 1796640279262,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:21",
+    "t": 1796640279518,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:21",
+    "t": 1796640279774,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:22",
+    "t": 1796640280031,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:22",
+    "t": 1796640280287,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:22",
+    "t": 1796640280542,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:23",
+    "t": 1796640280799,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:23",
+    "t": 1796640281053,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:23",
+    "t": 1796640281308,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:23",
+    "t": 1796640281564,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:24",
+    "t": 1796640281820,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:24",
+    "t": 1796640282078,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:24",
+    "t": 1796640282333,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:24",
+    "t": 1796640282588,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:25",
+    "t": 1796640282844,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:25",
+    "t": 1796640283099,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:25",
+    "t": 1796640283354,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:25",
+    "t": 1796640283609,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:26",
+    "t": 1796640283864,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:26",
+    "t": 1796640284121,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:26",
+    "t": 1796640284375,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:26",
+    "t": 1796640284631,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:27",
+    "t": 1796640284884,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:27",
+    "t": 1796640285136,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:27",
+    "t": 1796640285388,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:27",
+    "t": 1796640285642,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:28",
+    "t": 1796640285897,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:28",
+    "t": 1796640286151,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:28",
+    "t": 1796640286407,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:28",
+    "t": 1796640286662,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:29",
+    "t": 1796640286916,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:29",
+    "t": 1796640287171,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:29",
+    "t": 1796640287425,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:29",
+    "t": 1796640287679,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:30",
+    "t": 1796640287934,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:30",
+    "t": 1796640288188,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:30",
+    "t": 1796640288443,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:30",
+    "t": 1796640288698,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:31",
+    "t": 1796640288953,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:31",
+    "t": 1796640289209,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:31",
+    "t": 1796640289463,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:31",
+    "t": 1796640289717,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:32",
+    "t": 1796640289968,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:32",
+    "t": 1796640290221,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:32",
+    "t": 1796640290474,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:32",
+    "t": 1796640290729,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:33",
+    "t": 1796640290982,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:33",
+    "t": 1796640291234,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:33",
+    "t": 1796640291488,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:33",
+    "t": 1796640291744,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:34",
+    "t": 1796640291999,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:34",
+    "t": 1796640292253,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:34",
+    "t": 1796640292509,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:34",
+    "t": 1796640292763,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:35",
+    "t": 1796640293016,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:35",
+    "t": 1796640293271,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:35",
+    "t": 1796640293525,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:35",
+    "t": 1796640293778,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:36",
+    "t": 1796640294034,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:36",
+    "t": 1796640294289,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:36",
+    "t": 1796640294546,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:37",
+    "t": 1796640294802,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:37",
+    "t": 1796640295058,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:37",
+    "t": 1796640295314,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:37",
+    "t": 1796640295569,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:38",
+    "t": 1796640295823,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:38",
+    "t": 1796640296077,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:38",
+    "t": 1796640296331,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:38",
+    "t": 1796640296586,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:39",
+    "t": 1796640296842,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:39",
+    "t": 1796640297097,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:39",
+    "t": 1796640297352,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:39",
+    "t": 1796640297606,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:40",
+    "t": 1796640297862,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:40",
+    "t": 1796640298116,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:40",
+    "t": 1796640298368,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:40",
+    "t": 1796640298620,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:41",
+    "t": 1796640298872,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:41",
+    "t": 1796640299125,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:41",
+    "t": 1796640299380,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:41",
+    "t": 1796640299634,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:42",
+    "t": 1796640299888,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:42",
+    "t": 1796640300144,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:42",
+    "t": 1796640300400,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:42",
+    "t": 1796640300655,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:43",
+    "t": 1796640300911,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:43",
+    "t": 1796640301166,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:43",
+    "t": 1796640301421,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:43",
+    "t": 1796640301674,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:44",
+    "t": 1796640301930,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:44",
+    "t": 1796640302183,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:44",
+    "t": 1796640302437,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:44",
+    "t": 1796640302691,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:45",
+    "t": 1796640302947,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:45",
+    "t": 1796640303202,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:45",
+    "t": 1796640303458,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:45",
+    "t": 1796640303714,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:46",
+    "t": 1796640303968,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:46",
+    "t": 1796640304222,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:46",
+    "t": 1796640304477,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:46",
+    "t": 1796640304731,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:47",
+    "t": 1796640304986,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:47",
+    "t": 1796640305242,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:47",
+    "t": 1796640305497,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:47",
+    "t": 1796640305753,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:48",
+    "t": 1796640306009,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:48",
+    "t": 1796640306264,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:48",
+    "t": 1796640306520,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:48",
+    "t": 1796640306775,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:49",
+    "t": 1796640307029,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:49",
+    "t": 1796640307285,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:49",
+    "t": 1796640307540,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:50",
+    "t": 1796640307796,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:50",
+    "t": 1796640308051,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:50",
+    "t": 1796640308306,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:50",
+    "t": 1796640308560,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:51",
+    "t": 1796640308816,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:51",
+    "t": 1796640309072,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:51",
+    "t": 1796640309327,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:51",
+    "t": 1796640309581,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:52",
+    "t": 1796640309836,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:52",
+    "t": 1796640310094,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:52",
+    "t": 1796640310348,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:52",
+    "t": 1796640310604,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:53",
+    "t": 1796640310860,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:53",
+    "t": 1796640311115,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:53",
+    "t": 1796640311370,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:53",
+    "t": 1796640311624,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:54",
+    "t": 1796640311878,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:54",
+    "t": 1796640312132,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:54",
+    "t": 1796640312387,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:54",
+    "t": 1796640312641,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:55",
+    "t": 1796640312895,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:55",
+    "t": 1796640313150,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:55",
+    "t": 1796640313404,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:55",
+    "t": 1796640313659,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:56",
+    "t": 1796640313915,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:56",
+    "t": 1796640314171,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:56",
+    "t": 1796640314428,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:56",
+    "t": 1796640314682,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:57",
+    "t": 1796640314935,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:57",
+    "t": 1796640315188,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:57",
+    "t": 1796640315443,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:57",
+    "t": 1796640315695,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:58",
+    "t": 1796640315949,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:58",
+    "t": 1796640316204,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:58",
+    "t": 1796640316460,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:58",
+    "t": 1796640316715,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:59",
+    "t": 1796640316970,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:59",
+    "t": 1796640317226,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:59",
+    "t": 1796640317481,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "23:59:59",
+    "t": 1796640317735,
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null,
+    "line": "Project Sync · 00:10"
+  },
+  {
+    "clock": "00:00:00",
+    "t": 1796640317989,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:00",
+    "t": 1796640318244,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:00",
+    "t": 1796640318498,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:00",
+    "t": 1796640318751,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:01",
+    "t": 1796640319006,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:01",
+    "t": 1796640319262,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:01",
+    "t": 1796640319517,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:01",
+    "t": 1796640319769,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:02",
+    "t": 1796640320025,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:02",
+    "t": 1796640320281,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:02",
+    "t": 1796640320537,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:03",
+    "t": 1796640320791,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:03",
+    "t": 1796640321046,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:03",
+    "t": 1796640321300,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:03",
+    "t": 1796640321554,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:04",
+    "t": 1796640321809,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:04",
+    "t": 1796640322064,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:04",
+    "t": 1796640322318,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:04",
+    "t": 1796640322573,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:05",
+    "t": 1796640322829,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  },
+  {
+    "clock": "00:00:05",
+    "t": 1796640323084,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes.",
+    "line": null
+  }
+]

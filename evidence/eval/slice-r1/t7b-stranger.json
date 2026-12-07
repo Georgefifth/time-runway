@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Stranger desktop: own event set up in 1.3 s with no wrong click (budget 30 s, <=1)",
+    "ok": true,
+    "detail": "{\"setup\":1.284,\"saved\":{\"name\":\"Project sync\",\"time\":\"14:30\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796622601345}}"
+  },
+  {
+    "name": "Stranger desktop: the 10-minute warning layout reachable in one more action, total 1.3 s (<2 min)",
+    "ok": true,
+    "detail": "Get ready / Project sync is in 10 minutes. / Finish the sentence, then close the tab. / This is a preview. / Back to the runway"
+  },
+  {
+    "name": "Stranger mobile: own event set up in 1.3 s with no wrong click (budget 30 s, <=1)",
+    "ok": true,
+    "detail": "{\"setup\":1.281,\"saved\":{\"name\":\"Project sync\",\"time\":\"14:30\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796622601317}}"
+  },
+  {
+    "name": "Stranger mobile: the 10-minute warning layout reachable in one more action, total 1.3 s (<2 min)",
+    "ok": true,
+    "detail": "Get ready / Project sync is in 10 minutes. / Finish the sentence, then close the tab. / This is a preview. / Back to the runway"
+  }
+]

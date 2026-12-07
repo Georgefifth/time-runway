@@ -1,0 +1,37 @@
+[
+  {
+    "name": "C29 chime off: zero AudioContexts, zero starts",
+    "ok": true,
+    "detail": "{\"ctx\":0,\"starts\":0,\"count\":\"0\"}"
+  },
+  {
+    "name": "C29 chime on: preview plays nothing",
+    "ok": true,
+    "detail": "{\"runway\":{\"state\":\"runway\",\"starts\":0,\"ctxs\":0},\"inPreview\":{\"starts\":0,\"ctxs\":0,\"count\":\"0\",\"preview\":\"true\"}}"
+  },
+  {
+    "name": "C29 chime on at the cue: 1 AudioContext, 2 starts, <1.5 s total, count 1",
+    "ok": true,
+    "detail": "{\"ctxs\":1,\"starts\":2,\"durations\":[0.28,0.28],\"count\":\"1\",\"state\":\"cue\",\"total\":0.56}"
+  },
+  {
+    "name": "C29 reload keeps chime switch on",
+    "ok": true,
+    "detail": "{\"persisted\":{\"stored\":true,\"box\":null},\"box\":{\"checked\":true,\"lead\":\"10 min\"}}"
+  },
+  {
+    "name": "C32 every request is same-origin",
+    "ok": true,
+    "detail": "[\"https://hack4service-neurohack.vercel.app\"]"
+  },
+  {
+    "name": "C32 with the font file aborted the page renders and the flow completes",
+    "ok": true,
+    "detail": "{\"aborted\":3,\"run\":{\"state\":\"runway\",\"figure\":\"12 min\",\"smallest\":14},\"after\":{\"name\":\"Budget review\",\"smallest\":14},\"errors\":[]}"
+  },
+  {
+    "name": "C32 no text below 14px with the font aborted",
+    "ok": true,
+    "detail": "14/14"
+  }
+]

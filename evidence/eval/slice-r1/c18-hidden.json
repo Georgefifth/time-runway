@@ -1,0 +1,24 @@
+{
+  "log": [
+    {
+      "attempt": "Page.setWebLifecycleState frozen",
+      "result": {
+        "hidden": false,
+        "vis": "visible"
+      }
+    },
+    {
+      "attempt": "second tab bringToFront",
+      "result": {
+        "hidden": false,
+        "vis": "visible"
+      }
+    }
+  ],
+  "final": {
+    "vis": [],
+    "states": [],
+    "state": "runway",
+    "figure": "11 min"
+  }
+}

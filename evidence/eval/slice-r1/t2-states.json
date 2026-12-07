@@ -1,0 +1,92 @@
+[
+  {
+    "name": "C10 lead 15: Your event, no Example, saved line, preview label",
+    "ok": true,
+    "detail": "Your event | Preview the 15-minute cue"
+  },
+  {
+    "name": "C10 lead 15: preview carries saved name + \"15 minutes\" on white, one primary",
+    "ok": true,
+    "detail": "Budget review is in 15 minutes. bg=rgb(255, 255, 255)"
+  },
+  {
+    "name": "C10 lead 10: Your event, no Example, saved line, preview label",
+    "ok": true,
+    "detail": "Your event | Preview the 10-minute cue"
+  },
+  {
+    "name": "C10 lead 10: preview carries saved name + \"10 minutes\" on white, one primary",
+    "ok": true,
+    "detail": "Budget review is in 10 minutes. bg=rgb(255, 255, 255)"
+  },
+  {
+    "name": "C11 reload keeps name/time/lead/repeat, no Example badge, nothing re-entered",
+    "ok": true,
+    "detail": "{\"name\":\"Budget review\",\"time\":\"16:00\",\"badge\":\"Your event\",\"primary\":\"Preview the 15-minute cue\",\"s\":{\"name\":\"Budget review\",\"time\":\"16:00\",\"leadMinutes\":15,\"repeatWeekdays\":true},\"keys\":[\"time-runway/event-v1\"]}"
+  },
+  {
+    "name": "C11 only the one persisted key",
+    "ok": true,
+    "detail": "[\"time-runway/event-v1\"]"
+  },
+  {
+    "name": "C12 now state with 'started 10 minutes ago' and one primary",
+    "ok": true,
+    "detail": "{\"state\":\"now\",\"card\":\"Budget review started 10 minutes ago.\\n\\nBudget review · 14:24\\n\\nSet the next event\",\"primaries\":[\"Set the next event\"]}"
+  },
+  {
+    "name": "C13 passed state with '10:34 has already passed today.' and one primary",
+    "ok": true,
+    "detail": "{\"state\":\"passed\",\"card\":\"10:34 has already passed today.\\n\\nBudget review · 10:34 · the next one is Tomorrow at 10:34\\n\\nUse tomorrow\\nChoose another time\",\"primaries\":[\"Use tomorrow\"]}"
+  },
+  {
+    "name": "C13 Use tomorrow: runway 'Tomorrow · 10:34', figure '20 h' (N h form)",
+    "ok": true,
+    "detail": "Budget review · Tomorrow · 10:34 | 20 h | 2026-12-08"
+  },
+  {
+    "name": "C15 Friday passed state names Monday and 18:00, one primary 'Use the next weekday'",
+    "ok": true,
+    "detail": "{\"state\":\"passed\",\"card\":\"18:00 has already passed today.\\n\\nProject Sync · 18:00 · the next one is Monday at 18:00\\n\\nUse the next weekday\\nChoose another time\",\"primaries\":[\"Use the next weekday\"]}"
+  },
+  {
+    "name": "C15 next weekday runway 'Monday · 18:00' + 2 days 22 h 50 min, target is a Monday",
+    "ok": true,
+    "detail": "Project Sync · Monday · 18:00 | 2 days 22 h 50 min | date=2026-12-14 (Mon Dec 14 2026)"
+  },
+  {
+    "name": "C16 Monday 17:40 runway shows saved Project Sync at 18:00 with 20 min, no re-entry",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"name\":\"Project Sync\",\"line\":\"Project Sync · Today · 18:00\",\"figure\":\"20 min\"}"
+  },
+  {
+    "name": "C16 17:50 the cue fires for the same saved event without re-creating it",
+    "ok": false,
+    "detail": "{\"state\":\"cue\",\"sentence\":\"Project Sync is in 10 minutes.\",\"name\":null,\"saved\":{\"name\":\"Project Sync\",\"time\":\"18:00\",\"leadMinutes\":10,\"repeatWeekdays\":true,\"chime\":false,\"savedAt\":1796987400137,\"date\":\"2026-12-14\"}}"
+  },
+  {
+    "name": "C23 fired cue: Get ready badge, one instruction, one primary I've switched, secondary 5 more minutes, back link",
+    "ok": true,
+    "detail": "{\"badge\":\"Get ready\",\"instructionCount\":1,\"primaries\":1,\"primaryName\":\"I've switched\",\"snooze\":{\"isPrimary\":false,\"minH\":48},\"back\":{\"tag\":\"BUTTON\",\"minH\":44}}"
+  },
+  {
+    "name": "C28 fired cue card #FBF1DE with #8A5510 sentence + instruction",
+    "ok": true,
+    "detail": "{\"bg\":\"rgb(251, 241, 222)\",\"sentence\":\"rgb(138, 85, 16)\",\"instruction\":\"rgb(138, 85, 16)\"}"
+  },
+  {
+    "name": "C28 only the fired cue uses the sand surface",
+    "ok": true,
+    "detail": "{\"example\":\"rgb(255, 255, 255)\",\"preview\":\"rgb(255, 255, 255)\",\"saved\":\"rgb(255, 255, 255)\",\"form\":\"rgb(255, 255, 255)\",\"now\":\"rgb(255, 255, 255)\",\"passed\":\"rgb(255, 255, 255)\",\"now2\":\"rgb(255, 255, 255)\"}"
+  },
+  {
+    "name": "C34 forget: inline confirm then Example runway, storage cleared, focus on Use my own event",
+    "ok": true,
+    "detail": "{\"confirm\":\"Saved in this browser only. \\nYes, forget\\nKeep\",\"badge\":\"Example\",\"figure\":\"12 min\",\"ls\":null,\"focus\":\"Use my own event\"}"
+  },
+  {
+    "name": "C35 keep: storage kept, Your event with saved name, focus back on Forget this event",
+    "ok": true,
+    "detail": "{\"badge\":\"Your event\",\"name\":\"Budget review\",\"ls\":true,\"focus\":\"Forget this event\"}"
+  }
+]

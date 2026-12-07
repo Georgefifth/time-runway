@@ -1,0 +1,22 @@
+[
+  {
+    "name": "C17 across midnight: 21 min at 23:49:30 (checked earlier), 11 min at 23:59:30",
+    "ok": true,
+    "detail": "{\"at115930\":\"11 min\",\"clock\":\"23:59:30\"}"
+  },
+  {
+    "name": "C17 cue at 00:00:00 +-2 s reading 'is in 10 minutes', event instant stays next day's 00:10, no 1440-min sample, no reload",
+    "ok": true,
+    "detail": "{\"cueClock\":\"00:00:00\",\"cue\":\"Project Sync is in 10 minutes.\",\"near1440\":false,\"navs\":0,\"samples\":178,\"lines\":[\"Project Sync · 00:10\"]}"
+  },
+  {
+    "name": "C24 zero live-region changes in the 70 s of runway before the cue",
+    "ok": true,
+    "detail": "{\"before\":[],\"cueAt\":1796640393254}"
+  },
+  {
+    "name": "C24 exactly one mutation within 10 s of the cue, naming the event and the minutes",
+    "ok": true,
+    "detail": "[{\"t\":1796640393254,\"text\":\"Project Sync is in 10 minutes.\"}]"
+  }
+]

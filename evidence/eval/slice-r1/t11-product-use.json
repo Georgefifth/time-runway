@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Product use: my own event ('Budget review', 14:30, 10-min lead) cues at 14:20:00 +-2 s with the sand card, no reload",
+    "ok": true,
+    "detail": "{\"clock\":\"14:20:00\",\"cue\":{\"state\":\"cue\",\"figure\":null,\"sentence\":\"Budget review is in 10 minutes.\",\"cardBg\":\"rgb(251, 241, 222)\"},\"navs\":0}"
+  },
+  {
+    "name": "Product use follow-on: the event saved on Friday cues again on Monday at 14:20 with no re-entry",
+    "ok": true,
+    "detail": "{\"run3\":{\"state\":\"runway\",\"line\":\"Budget review · 14:30\",\"figure\":\"11 min\",\"badge\":\"Your event\"},\"reuse\":{\"state\":\"cue\",\"sentence\":\"Budget review is in 10 minutes.\",\"bg\":\"rgb(251, 241, 222)\",\"saved\":{\"name\":\"Budget review\",\"time\":\"14:30\",\"leadMinutes\":10,\"repeatWeekdays\":true,\"chime\":false,\"savedAt\":1796969400217}}}"
+  }
+]

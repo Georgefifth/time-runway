@@ -1,0 +1,64 @@
+[
+  {
+    "t": 1796640030383,
+    "clock": "Time from 14:19 to 14:30, with the get-ready line 10 minutes before the end",
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null
+  },
+  {
+    "t": 1796640030638,
+    "clock": "Time from 14:19 to 14:30, with the get-ready line 10 minutes before the end",
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null
+  },
+  {
+    "t": 1796640030893,
+    "clock": "Time from 14:19 to 14:30, with the get-ready line 10 minutes before the end",
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null
+  },
+  {
+    "t": 1796640031149,
+    "clock": "Time from 14:19 to 14:30, with the get-ready line 10 minutes before the end",
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null
+  },
+  {
+    "t": 1796640031401,
+    "clock": "Time from 14:19 to 14:30, with the get-ready line 10 minutes before the end",
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null
+  },
+  {
+    "t": 1796640031654,
+    "clock": "Time from 14:19 to 14:30, with the get-ready line 10 minutes before the end",
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null
+  },
+  {
+    "t": 1796640031908,
+    "clock": "Time from 14:19 to 14:30, with the get-ready line 10 minutes before the end",
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null
+  },
+  {
+    "t": 1796640032162,
+    "clock": "Time from 14:19 to 14:30, with the get-ready line 10 minutes before the end",
+    "state": "runway",
+    "figure": "11 min",
+    "sentence": null
+  },
+  {
+    "t": 1796640032414,
+    "state": "cue",
+    "figure": null,
+    "sentence": "Project Sync is in 10 minutes."
+  }
+]

@@ -1,0 +1,7 @@
+[
+  {
+    "name": "Form: every Tab stop inside the time field keeps a visible focus ring",
+    "ok": false,
+    "detail": "[{\"tag\":\"INPUT\",\"id\":\"event-time-input\",\"action\":null,\"name\":\"time\",\"outline\":\"3px none rgb(23, 33, 31)\",\"boxShadow\":\"none\",\"matchesFV\":false}]"
+  }
+]

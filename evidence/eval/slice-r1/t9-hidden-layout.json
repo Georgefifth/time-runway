@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Probe: 62 s on the live runway with no layout movement of the heading, card, band or button",
+    "ok": true,
+    "detail": "{\"moved\":[],\"cls\":0.0019689688288469826}"
+  },
+  {
+    "name": "C18 document.hidden becomes true when a second tab is focused",
+    "ok": false,
+    "detail": "{\"before\":{\"hidden\":false,\"state\":\"runway\"},\"hiddenNow\":{\"hidden\":false,\"vis\":\"visible\"}}"
+  },
+  {
+    "name": "C18 hidden-tab case",
+    "ok": false,
+    "detail": "BLOCKED: document.hidden never became true even headed with a second tab focused: {\"hidden\":false,\"vis\":\"visible\"}"
+  }
+]

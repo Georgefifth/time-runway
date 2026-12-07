@@ -1,0 +1,162 @@
+[
+  {
+    "name": "C22 runway tab order: Preview then Use my own event",
+    "ok": true,
+    "detail": "[{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"preview\",\"text\":\"Preview the 10-minute cue\",\"name\":null},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"open-form\",\"text\":\"Use my own event\",\"name\":null},{\"tag\":\"BODY\",\"id\":null,\"action\":null,\"text\":\"Time Runway\\n\\nSee how long until your nex\",\"name\":null}]"
+  },
+  {
+    "name": "C22 focused control has a visible ring",
+    "ok": true,
+    "detail": "{\"outlineWidth\":\"3px\",\"outlineStyle\":\"solid\",\"shadow\":\"none\"}"
+  },
+  {
+    "name": "C22 Enter on Use my own event opens form and focuses the name field",
+    "ok": true,
+    "detail": "{\"tag\":\"INPUT\",\"id\":\"event-name-input\",\"action\":null,\"text\":\"\",\"name\":\"name\"}"
+  },
+  {
+    "name": "C22 time control is a native input[type=time] reachable by Tab",
+    "ok": true,
+    "detail": "{\"onTime\":{\"tag\":\"INPUT\",\"id\":\"event-time-input\",\"action\":null,\"text\":\"\",\"name\":\"time\"},\"nativeType\":\"time\"}"
+  },
+  {
+    "name": "C22 typed HH:MM is read by the app",
+    "ok": true,
+    "detail": "16:30"
+  },
+  {
+    "name": "C22 form tab order follows the visual order",
+    "ok": false,
+    "detail": "event-time-input>event-time-input>lead>lead>lead>repeat>chime>submit"
+  },
+  {
+    "name": "C22 Space and Enter both activate a lead chip",
+    "ok": true,
+    "detail": "true/true"
+  },
+  {
+    "name": "C22 Shift+Tab moves to the previous visual control",
+    "ok": true,
+    "detail": "{\"tag\":\"INPUT\",\"id\":null,\"action\":null,\"text\":\"\",\"name\":\"chime\"}"
+  },
+  {
+    "name": "C22 60 Tab presses reach every form control (no trap)",
+    "ok": true,
+    "detail": "submit,cancel,event-name-input,event-time-input,lead,repeat,chime"
+  },
+  {
+    "name": "C22 Enter in the name field submits the form",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"name\":\"Budget review\",\"saved\":true}"
+  },
+  {
+    "name": "C22 Space activates primary and back buttons",
+    "ok": true,
+    "detail": "cue/runway"
+  },
+  {
+    "name": "C22 Enter activates the ghost '5 more minutes' button",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"lead\":\"5 min\",\"focus\":\"Budget review is in 5 minutes.\\n\\nTime Runway\\n\\nSee how long until your next event.\\n\\nType the one thing that comes next. Time Runway shows the gap, then gives you a calm cue when it's time to get ready.\\n\\nBudget review\\n·\\n14:30\\n\\nYour event\\n5 min\\nleft until Budget review\\nNow\\n5 min\\n14:25\\n14:30\\nPreview the 5-minute cue\\nUse my own event\\n\\nSaved in this browser only. Forget this event\\n\\nVisual timers came first: TimeSense, Time Timer, Tiimo, Structured, Day Progress Bar and 5 More Minutes. This is one free page for a single event, with no account and nothing sent anywhere.\\n\\nNo account. Nothing leaves this browser.\"}"
+  },
+  {
+    "name": "C26 home at 390x760: primary above the fold, no overflow, >=44px targets, >=14px text",
+    "ok": true,
+    "detail": "{\"primary\":{\"top\":496,\"bottom\":544,\"inFold\":true},\"txt\":\"Preview the 10-minute cue\",\"docOverflow\":0,\"cardOverflow\":0,\"small\":[],\"fonts\":[],\"links\":[{\"text\":\"Use my own event\",\"w\":144,\"h\":44,\"underline\":true}]}"
+  },
+  {
+    "name": "C26 preview at 390x760: primary above the fold, no overflow, >=44px targets, >=14px text",
+    "ok": true,
+    "detail": "{\"primary\":{\"top\":443,\"bottom\":491,\"inFold\":true},\"txt\":\"Back to the runway\",\"docOverflow\":0,\"cardOverflow\":0,\"small\":[],\"fonts\":[],\"links\":[]}"
+  },
+  {
+    "name": "C26 form at 390x760: primary above the fold, no overflow, >=44px targets, >=14px text",
+    "ok": false,
+    "detail": "{\"primary\":{\"top\":630,\"bottom\":678,\"inFold\":true},\"txt\":\"Start the runway\",\"docOverflow\":0,\"cardOverflow\":0,\"small\":[{\"text\":\"repeat\",\"w\":22,\"h\":22,\"inline\":false},{\"text\":\"chime\",\"w\":22,\"h\":22,\"inline\":false}],\"fonts\":[],\"links\":[]}"
+  },
+  {
+    "name": "C26 cue at 390x760: primary above the fold, no overflow, >=44px targets, >=14px text",
+    "ok": true,
+    "detail": "{\"primary\":{\"top\":409,\"bottom\":457,\"inFold\":true},\"txt\":\"I've switched\",\"docOverflow\":0,\"cardOverflow\":0,\"small\":[],\"fonts\":[],\"links\":[{\"text\":\"Back to the runway\",\"w\":151,\"h\":44,\"underline\":true}]}"
+  },
+  {
+    "name": "C26 switched at 390x760: primary above the fold, no overflow, >=44px targets, >=14px text",
+    "ok": true,
+    "detail": "{\"primary\":{\"top\":371,\"bottom\":419,\"inFold\":true},\"txt\":\"Set the next event\",\"docOverflow\":0,\"cardOverflow\":0,\"small\":[],\"fonts\":[],\"links\":[]}"
+  },
+  {
+    "name": "C26 now at 390x760: primary above the fold, no overflow, >=44px targets, >=14px text",
+    "ok": true,
+    "detail": "{\"primary\":{\"top\":371,\"bottom\":419,\"inFold\":true},\"txt\":\"Set the next event\",\"docOverflow\":0,\"cardOverflow\":0,\"small\":[],\"fonts\":[],\"links\":[]}"
+  },
+  {
+    "name": "C26 passed at 390x760: primary above the fold, no overflow, >=44px targets, >=14px text",
+    "ok": true,
+    "detail": "{\"primary\":{\"top\":396,\"bottom\":444,\"inFold\":true},\"txt\":\"Use tomorrow\",\"docOverflow\":0,\"cardOverflow\":0,\"small\":[],\"fonts\":[],\"links\":[]}"
+  },
+  {
+    "name": "C26 saved at 390x760: primary above the fold, no overflow, >=44px targets, >=14px text",
+    "ok": true,
+    "detail": "{\"primary\":{\"top\":516,\"bottom\":564,\"inFold\":true},\"txt\":\"Preview the 10-minute cue\",\"docOverflow\":0,\"cardOverflow\":0,\"small\":[],\"fonts\":[],\"links\":[{\"text\":\"Use my own event\",\"w\":144,\"h\":44,\"underline\":true},{\"text\":\"Forget this event\",\"w\":135,\"h\":44,\"underline\":true}]}"
+  },
+  {
+    "name": "C26 saved-confirm at 390x760: primary above the fold, no overflow, >=44px targets, >=14px text",
+    "ok": true,
+    "detail": "{\"primary\":{\"top\":516,\"bottom\":564,\"inFold\":true},\"txt\":\"Preview the 10-minute cue\",\"docOverflow\":0,\"cardOverflow\":0,\"small\":[],\"fonts\":[],\"links\":[{\"text\":\"Use my own event\",\"w\":144,\"h\":44,\"underline\":true},{\"text\":\"Yes, forget\",\"w\":88,\"h\":44,\"underline\":true},{\"text\":\"Keep\",\"w\":46,\"h\":44,\"underline\":true}]}"
+  },
+  {
+    "name": "C26 every action link is >=24x24 with an underline",
+    "ok": true,
+    "detail": "[{\"state\":\"home\",\"text\":\"Use my own event\",\"w\":144,\"h\":44,\"underline\":true},{\"state\":\"cue\",\"text\":\"Back to the runway\",\"w\":151,\"h\":44,\"underline\":true},{\"state\":\"saved\",\"text\":\"Use my own event\",\"w\":144,\"h\":44,\"underline\":true},{\"state\":\"saved\",\"text\":\"Forget this event\",\"w\":135,\"h\":44,\"underline\":true},{\"state\":\"saved-confirm\",\"text\":\"Use my own event\",\"w\":144,\"h\":44,\"underline\":true},{\"state\":\"saved-confirm\",\"text\":\"Yes, forget\",\"w\":88,\"h\":44,\"underline\":true},{\"state\":\"saved-confirm\",\"text\":\"Keep\",\"w\":46,\"h\":44,\"underline\":true}]"
+  },
+  {
+    "name": "C27 runway-example: all text >=4.5:1, fill >=3:1, band edge >=3:1",
+    "ok": true,
+    "detail": "{\"fails\":[],\"fill\":6.36,\"edge\":5.96,\"bw\":\"1px\",\"n\":18}"
+  },
+  {
+    "name": "C27 runway-example-fill: all text >=4.5:1, fill >=3:1, band edge >=3:1",
+    "ok": true,
+    "detail": "{\"fails\":[],\"fill\":6.36,\"edge\":5.96,\"bw\":\"1px\",\"n\":18}"
+  },
+  {
+    "name": "C27 runway-saved: all text >=4.5:1, fill >=3:1, band edge >=3:1",
+    "ok": true,
+    "detail": "{\"fails\":[],\"fill\":6.36,\"edge\":5.96,\"bw\":\"1px\",\"n\":19}"
+  },
+  {
+    "name": "C27 runway-saved-fill: all text >=4.5:1, fill >=3:1, band edge >=3:1",
+    "ok": true,
+    "detail": "{\"fails\":[],\"fill\":6.36,\"edge\":5.96,\"bw\":\"1px\",\"n\":19}"
+  },
+  {
+    "name": "C27 form: all text >=4.5:1, fill >=3:1, band edge >=3:1",
+    "ok": true,
+    "detail": "{\"fails\":[],\"fill\":null,\"edge\":null,\"bw\":null,\"n\":16}"
+  },
+  {
+    "name": "C27 form-error: all text >=4.5:1, fill >=3:1, band edge >=3:1",
+    "ok": true,
+    "detail": "{\"fails\":[],\"fill\":null,\"edge\":null,\"bw\":null,\"n\":17}"
+  },
+  {
+    "name": "C27 preview-cue: all text >=4.5:1, fill >=3:1, band edge >=3:1",
+    "ok": true,
+    "detail": "{\"fails\":[],\"fill\":null,\"edge\":null,\"bw\":null,\"n\":10}"
+  },
+  {
+    "name": "C27 fired-cue: all text >=4.5:1, fill >=3:1, band edge >=3:1",
+    "ok": true,
+    "detail": "{\"fails\":[],\"fill\":null,\"edge\":null,\"bw\":null,\"n\":11}"
+  },
+  {
+    "name": "C27 now: all text >=4.5:1, fill >=3:1, band edge >=3:1",
+    "ok": true,
+    "detail": "{\"fails\":[],\"fill\":null,\"edge\":null,\"bw\":null,\"n\":8}"
+  },
+  {
+    "name": "C27 passed: all text >=4.5:1, fill >=3:1, band edge >=3:1",
+    "ok": true,
+    "detail": "{\"fails\":[],\"fill\":null,\"edge\":null,\"bw\":null,\"n\":9}"
+  }
+]

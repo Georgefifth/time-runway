@@ -1,0 +1,162 @@
+[
+  {
+    "name": "C17 at 23:49:30 the figure reads 21 min and the event is 00:10 next day",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"figure\":\"21 min\",\"line\":\"Project Sync · 00:10\"}"
+  },
+  {
+    "name": "E1 Example at 23:55: event 12 min after now (00:07), 12 min, 10 min flag, Example badge, sample line",
+    "ok": true,
+    "detail": "{\"load\":{\"state\":\"runway\",\"time\":\"00:07\",\"figure\":\"12 min\",\"flag\":\"10 min\",\"badge\":\"Example\",\"sample\":\"This is a sample. Your own event stays in this browser.\"},\"expectedLabel\":\"00:07\"}"
+  },
+  {
+    "name": "E1 Example at 15:00: event 12 min after now (15:12), 12 min, 10 min flag, Example badge, sample line",
+    "ok": true,
+    "detail": "{\"load\":{\"state\":\"runway\",\"time\":\"15:12\",\"figure\":\"12 min\",\"flag\":\"10 min\",\"badge\":\"Example\",\"sample\":\"This is a sample. Your own event stays in this browser.\"},\"expectedLabel\":\"15:12\"}"
+  },
+  {
+    "name": "E1 Example at 00:05: event 12 min after now (00:17), 12 min, 10 min flag, Example badge, sample line",
+    "ok": true,
+    "detail": "{\"load\":{\"state\":\"runway\",\"time\":\"00:17\",\"figure\":\"12 min\",\"flag\":\"10 min\",\"badge\":\"Example\",\"sample\":\"This is a sample. Your own event stays in this browser.\"},\"expectedLabel\":\"00:17\"}"
+  },
+  {
+    "name": "C31 clean profile: no permission prompt, no install prompt, no account, only one persisted key",
+    "ok": true,
+    "detail": "{\"keys\":[\"time-runway/event-v1\"],\"perm\":0,\"install\":0,\"state\":\"switched\",\"body\":\"Budget review is in 6 minutes.\\n\\nTime Runway\\n\\nSee how long until your next event.\\n\\nType the one thing that comes next. Time Runway shows the gap, then gives you a calm cue when it's time to get ready.\\n\\nNice. You can close this tab.\\n\\nBudget review · 14:13\\n\\nSet the next event\\n\\nVisual timers came first: TimeSense, Time Timer, Tiimo, Structured, Day Progress Bar and 5 More Minutes. This is one free page for a single event, with no account and nothing sent anywhere.\\n\\nNo account. Nothing leaves this browser.\"}"
+  },
+  {
+    "name": "C30 blocked localStorage: form, cue and acknowledgement all render, one 'won't remember' sentence, zero errors, no dialog",
+    "ok": false,
+    "detail": "{\"cue\":{\"state\":\"cue\",\"memo\":0,\"body\":\"Budget review is in 6 minutes.\\n\\nTime Runway\\n\\nSee how long until your next event.\\n\\nType the one thing that comes next. Time Runway shows the gap, then gives you a calm cue when it's time to get ready.\\n\\nGet ready\\n\\nBudget review is in 6 minutes.\\n\\nFinish the sentence, then close the tab.\\n\\nI've switched\\n5 more minutes\\nBack to the runway\\n\\nVisual timers came first: TimeSense, Time Timer, Tiimo, Structured, Day Progress Bar and 5 More Minutes. This is one free page for a single event, with no account and nothing sent anywhere.\\n\\nNo account. Nothing leaves this browser.\"},\"ack\":{\"state\":\"switched\",\"memo\":0,\"errors\":0,\"card\":\"Nice. You can close this tab.\\n\\nBudget review · 14:13\\n\\nSet the next event\"},\"errors\":[]}"
+  },
+  {
+    "name": "C18 hidden tab: document.hidden confirmed true, state correct on the first frame after visibilitychange",
+    "ok": false,
+    "detail": "NOT ESTABLISHED: [{\"attempt\":\"Page.setWebLifecycleState frozen\",\"result\":{\"hidden\":false,\"vis\":\"visible\"}},{\"attempt\":\"second tab bringToFront\",\"result\":{\"hidden\":false,\"vis\":\"visible\"}}]"
+  },
+  {
+    "name": "C9 snooze returns the runway with the lead 5, stored lead 5",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"figure\":\"10 min\",\"caption\":\"left until Project Sync\",\"flag\":\"5 min\",\"stored\":5,\"button\":\"Preview the 5-minute cue\"}"
+  },
+  {
+    "name": "C9 the figure still equals the time to 14:30 within 1 minute",
+    "ok": true,
+    "detail": "10 min at 14:20ish"
+  },
+  {
+    "name": "C6 runway at 14:19:58, cue between 14:20:00 and 14:20:02, no reload",
+    "ok": true,
+    "detail": "{\"firstState\":\"runway\",\"cueClock\":\"14:20:00 GMT+0800 (Malaysia Time)\",\"cue\":\"Project Sync is in 10 minutes.\",\"navs\":0,\"samples\":9}"
+  },
+  {
+    "name": "C17 across midnight: 11 min at 23:59:30, cue at 00:00 +-2 s reading is in 10 minutes, event stays 00:10",
+    "ok": false,
+    "detail": "{\"figureAt115930\":\"11 min\",\"near1440\":false,\"navs\":0,\"n\":60}"
+  },
+  {
+    "name": "C7 real clock: cue within 61 s of the computed lead instant, no reload",
+    "ok": true,
+    "detail": "{\"event\":\"18:46:00\",\"leadInstant\":\"18:41:00\",\"cueObserved\":\"18:41:00\",\"lateMs\":560,\"navs\":0}"
+  },
+  {
+    "name": "C5 at 60 s: now marker, fill end and flag within 6 px of the geometry",
+    "ok": true,
+    "detail": "{\"bandW\":750,\"markerCentre\":62.86,\"expectedMarker\":62.7,\"fillEnd\":62.86,\"flagCentre\":126.91,\"expectedFlag\":125,\"elapsed\":60192.199951171875,\"state\":\"runway\",\"dm\":0.1599999999999966,\"df\":0,\"dg\":1.9099999999999966}"
+  },
+  {
+    "name": "C5 no console errors during the 60 s window",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "C25 reduced motion: transition-duration 0 s on fill, flag and card",
+    "ok": true,
+    "detail": "{\"fill\":\"0s\",\"flag\":\"0s\",\"card\":\"0s\"}"
+  },
+  {
+    "name": "C25 reduced motion: the fill grows over 60 s while the flag stays at 1 - lead/interval",
+    "ok": true,
+    "detail": "{\"fill1\":0,\"fill2\":8.21875,\"flagPct\":\"88.8%\",\"expected\":0.8888888888888888}"
+  },
+  {
+    "name": "C24 exactly one polite live region",
+    "ok": true,
+    "detail": "1"
+  },
+  {
+    "name": "C24 zero live-region changes during the 60 s of runway before the cue",
+    "ok": true,
+    "detail": "[{\"t\":1796640080315,\"text\":\"Project Sync is in 10 minutes.\"}]"
+  },
+  {
+    "name": "C24 exactly one childList change within 10 s of the cue, text has the name and the minutes",
+    "ok": true,
+    "detail": "[{\"t\":1796640080315,\"text\":\"Project Sync is in 10 minutes.\"}]"
+  },
+  {
+    "name": "C24 the runway card text does not contain 'is in'",
+    "ok": true,
+    "detail": "Project Sync\n·\n14:30\n\nYour event\n11 min\nleft until Project Sync\nNow\n10 min\n14:19\n14:30\nPreview the 10-minute cue\nUse my "
+  },
+  {
+    "name": "C9 zero live-region mutations during the 60 s after snoozing",
+    "ok": true,
+    "detail": "{\"live\":0,\"state\":\"runway\"}"
+  },
+  {
+    "name": "C25 reduced motion: the cue is reached on time",
+    "ok": true,
+    "detail": "14:20:00"
+  },
+  {
+    "name": "C9 reload at 14:24:50: cue at 14:25:00 +-2 s reading is in 5 minutes, silent before",
+    "ok": true,
+    "detail": "{\"cueClock\":\"14:25:00\",\"sentence\":\"Project Sync is in 5 minutes.\",\"liveText\":\"Project Sync is in 5 minutes.\"}"
+  },
+  {
+    "name": "C8 acknowledgement state: Nice. You can close this tab., one primary Set the next event",
+    "ok": true,
+    "detail": "{\"state\":\"switched\",\"card\":\"Nice. You can close this tab.\\n\\nBudget review · 18:46\\n\\nSet the next event\",\"primaries\":[\"Set the next event\"]}"
+  },
+  {
+    "name": "C8 61 s after the acknowledgement: zero live-region mutations, cue does not fire again",
+    "ok": true,
+    "detail": "{\"live\":0,\"state\":\"switched\",\"texts\":[]}"
+  },
+  {
+    "name": "C24 zero live-region changes during the 60 s after the acknowledgement",
+    "ok": true,
+    "detail": "{\"before\":1,\"after\":{\"n\":1,\"state\":\"switched\"}}"
+  },
+  {
+    "name": "C14 at the event instant: now within 2 s, 'started just now', one primary, no negative figure",
+    "ok": true,
+    "detail": "{\"nowClock\":\"14:30:00\",\"card\":{\"card\":\"Project Sync started just now.\\n\\nProject Sync · 14:30\\n\\nSet the next event\",\"primaries\":[\"Set the next event\"]},\"primaries\":[\"Set the next event\"],\"n\":41}"
+  },
+  {
+    "name": "C14 the polite live region mutates exactly once for the started milestone",
+    "ok": true,
+    "detail": "[{\"t\":1796640160707,\"text\":\"Project Sync has started.\"}]"
+  },
+  {
+    "name": "E1 after 4 minutes open: still runway, event line again 12 min ahead, figure 12 min",
+    "ok": true,
+    "detail": "{\"after\":{\"state\":\"runway\",\"time\":\"15:16\",\"figure\":\"12 min\",\"badge\":\"Example\"},\"aheadMin\":11.97}"
+  },
+  {
+    "name": "E1 15:00: no cue, now or passed state appeared in 4 minutes",
+    "ok": true,
+    "detail": "runway"
+  },
+  {
+    "name": "E1 23:55: no cue, now or passed state appeared in 4 minutes",
+    "ok": true,
+    "detail": "runway"
+  },
+  {
+    "name": "E1 00:05: no cue, now or passed state appeared in 4 minutes",
+    "ok": true,
+    "detail": "runway"
+  }
+]

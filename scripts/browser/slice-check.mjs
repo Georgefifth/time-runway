@@ -381,6 +381,51 @@ const saved = (over = {}) => ({
   await context.close();
 }
 
+// Desktop form fits 1366x625, switches are 44px, repeat label is honest
+{
+  const { context, page } = await newPage();
+  await page.goto(`${BASE}/?at=2026-12-11T09:00:10`);
+  await page.click('[data-action="open-form"]');
+  await page.waitForTimeout(200);
+  const start = await page.locator('[data-action="submit"]').boundingBox();
+  const cancel = await page.locator('[data-action="cancel"]').boundingBox();
+  check("C33 desktop start in fold", start !== null && start.y + start.height <= 625, JSON.stringify(start));
+  check("C33 desktop cancel in fold", cancel !== null && cancel.y + cancel.height <= 625, JSON.stringify(cancel));
+  const boxes = await page.$$eval('.switch input[type="checkbox"]', (els) => els.map((e) => {
+    const r = e.getBoundingClientRect();
+    return [Math.round(r.width), Math.round(r.height)];
+  }));
+  check("C26 switches 44x44", boxes.every(([w, h]) => w >= 44 && h >= 44), JSON.stringify(boxes));
+  await page.screenshot({ path: `${OUT}/desktop-form.png` });
+  await page.fill("#event-name-input", "Budget review");
+  await page.fill("#event-time-input", "08:55");
+  await page.check('input[name="repeat"]');
+  await page.click('[data-action="submit"]');
+  await page.waitForTimeout(200);
+  const label = await page.textContent('[data-variant="primary"]');
+  check("C20 repeat-on label", label === "Use the next weekday", label ?? "");
+  await page.click('[data-action="use-tomorrow"]');
+  await page.waitForTimeout(300);
+  const tl = await page.textContent(".event-time");
+  check("C20 repeat-on saves next weekday", /^(Monday|Tuesday|Wednesday|Thursday|Friday) · 08:55$/.test(tl ?? ""), tl ?? "");
+  await context.close();
+}
+
+// Now -> Set the next event goes straight to tomorrow without an error
+{
+  const { context, page } = await newPage({ seed: saved({ time: "14:00" }) });
+  await page.goto(`${BASE}/?at=2026-12-07T14:10:00`);
+  await page.waitForTimeout(300);
+  await page.click('[data-action="next"]');
+  await page.waitForTimeout(200);
+  await page.click('[data-action="submit"]');
+  await page.waitForTimeout(300);
+  const state = await page.getAttribute("#app", "data-state");
+  const label = await page.textContent(".event-time");
+  check("Next flow saves next occurrence", state === "runway" && (label ?? "").startsWith("Tomorrow"), `${state} ${label}`);
+  await context.close();
+}
+
 // 29. Chime spies
 {
   const { context, page } = await newPage({ seed: saved({ chime: true }) });

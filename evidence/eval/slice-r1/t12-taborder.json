@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Tab order runway @390: preview > open-form",
+    "ok": true,
+    "detail": "{\"seq\":[{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"preview\",\"text\":\"Preview the 10-minute cue\",\"ring\":true,\"top\":496,\"left\":37},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"open-form\",\"text\":\"Use my own event\",\"ring\":true,\"top\":556,\"left\":123}],\"inVisualOrder\":true,\"rings\":true}"
+  },
+  {
+    "name": "Tab order runway @1366: preview > open-form",
+    "ok": true,
+    "detail": "{\"seq\":[{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"preview\",\"text\":\"Preview the 10-minute cue\",\"ring\":true,\"top\":461,\"left\":308},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"open-form\",\"text\":\"Use my own event\",\"ring\":true,\"top\":463,\"left\":570}],\"inVisualOrder\":true,\"rings\":true}"
+  },
+  {
+    "name": "Tab order saved-runway @390: preview > open-form > forget",
+    "ok": true,
+    "detail": "{\"seq\":[{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"preview\",\"text\":\"Preview the 10-minute cue\",\"ring\":true,\"top\":516,\"left\":37},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"open-form\",\"text\":\"Use my own event\",\"ring\":true,\"top\":576,\"left\":123},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"forget\",\"text\":\"Forget this event\",\"ring\":true,\"top\":632,\"left\":210}],\"inVisualOrder\":true,\"rings\":true}"
+  },
+  {
+    "name": "Tab order saved-runway @1366: preview > open-form > forget",
+    "ok": true,
+    "detail": "{\"seq\":[{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"preview\",\"text\":\"Preview the 10-minute cue\",\"ring\":true,\"top\":461,\"left\":308},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"open-form\",\"text\":\"Use my own event\",\"ring\":true,\"top\":463,\"left\":570},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"forget\",\"text\":\"Forget this event\",\"ring\":true,\"top\":521,\"left\":481}],\"inVisualOrder\":true,\"rings\":true}"
+  },
+  {
+    "name": "Tab order form @390: event-time-input > event-time-input > event-time-input > event-time-input > lead > lead > lead >  >  > submit",
+    "ok": false,
+    "detail": "{\"seq\":[{\"tag\":\"INPUT\",\"id\":\"event-time-input\",\"action\":null,\"text\":\"\",\"ring\":true,\"top\":357,\"left\":37},{\"tag\":\"INPUT\",\"id\":\"event-time-input\",\"action\":null,\"text\":\"\",\"ring\":true,\"top\":357,\"left\":37},{\"tag\":\"INPUT\",\"id\":\"event-time-input\",\"action\":null,\"text\":\"\",\"ring\":true,\"top\":357,\"left\":37},{\"tag\":\"INPUT\",\"id\":\"event-time-input\",\"action\":null,\"text\":\"\",\"ring\":false,\"top\":357,\"left\":37},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"lead\",\"text\":\"5 min\",\"ring\":true,\"top\":442,\"left\":37},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"lead\",\"text\":\"10 min\",\"ring\":true,\"top\":442,\"left\":123},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"lead\",\"text\":\"15 min\",\"ring\":true,\"top\":442,\"left\":209},{\"tag\":\"INPUT\",\"id\":null,\"action\":null,\"text\":\"\",\"ring\":true,\"top\":507,\"left\":41},{\"tag\":\"INPUT\",\"id\":null,\"action\":null,\"text\":\"\",\"ring\":true,\"top\":551,\"left\":41},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"submit\",\"text\":\"Start the runway\",\"ring\":true,\"top\":630,\"left\":37}],\"inVisualOrder\":true,\"rings\":false}"
+  },
+  {
+    "name": "Tab order form @1366: event-time-input > event-time-input > event-time-input > event-time-input > lead > lead > lead >  >  > submit",
+    "ok": false,
+    "detail": "{\"seq\":[{\"tag\":\"INPUT\",\"id\":\"event-time-input\",\"action\":null,\"text\":\"\",\"ring\":true,\"top\":319,\"left\":308},{\"tag\":\"INPUT\",\"id\":\"event-time-input\",\"action\":null,\"text\":\"\",\"ring\":true,\"top\":319,\"left\":308},{\"tag\":\"INPUT\",\"id\":\"event-time-input\",\"action\":null,\"text\":\"\",\"ring\":true,\"top\":319,\"left\":308},{\"tag\":\"INPUT\",\"id\":\"event-time-input\",\"action\":null,\"text\":\"\",\"ring\":false,\"top\":319,\"left\":308},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"lead\",\"text\":\"5 min\",\"ring\":true,\"top\":406,\"left\":308},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"lead\",\"text\":\"10 min\",\"ring\":true,\"top\":406,\"left\":394},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"lead\",\"text\":\"15 min\",\"ring\":true,\"top\":406,\"left\":480},{\"tag\":\"INPUT\",\"id\":null,\"action\":null,\"text\":\"\",\"ring\":true,\"top\":473,\"left\":312},{\"tag\":\"INPUT\",\"id\":null,\"action\":null,\"text\":\"\",\"ring\":true,\"top\":517,\"left\":312},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"submit\",\"text\":\"Start the runway\",\"ring\":true,\"top\":577,\"left\":308}],\"inVisualOrder\":true,\"rings\":false}"
+  },
+  {
+    "name": "Tab order preview @390: back",
+    "ok": true,
+    "detail": "{\"seq\":[{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"back\",\"text\":\"Back to the runway\",\"ring\":true,\"top\":443,\"left\":37}],\"inVisualOrder\":true,\"rings\":true}"
+  },
+  {
+    "name": "Tab order preview @1366: back",
+    "ok": true,
+    "detail": "{\"seq\":[{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"back\",\"text\":\"Back to the runway\",\"ring\":true,\"top\":376,\"left\":308}],\"inVisualOrder\":true,\"rings\":true}"
+  },
+  {
+    "name": "Tab order cue @390: ack > snooze > back",
+    "ok": true,
+    "detail": "{\"seq\":[{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"ack\",\"text\":\"I've switched\",\"ring\":true,\"top\":409,\"left\":37},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"snooze\",\"text\":\"5 more minutes\",\"ring\":true,\"top\":469,\"left\":37},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"back\",\"text\":\"Back to the runway\",\"ring\":true,\"top\":529,\"left\":120}],\"inVisualOrder\":true,\"rings\":true}"
+  },
+  {
+    "name": "Tab order cue @1366: ack > snooze > back",
+    "ok": true,
+    "detail": "{\"seq\":[{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"ack\",\"text\":\"I've switched\",\"ring\":true,\"top\":342,\"left\":308},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"snooze\",\"text\":\"5 more minutes\",\"ring\":true,\"top\":342,\"left\":469},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"back\",\"text\":\"Back to the runway\",\"ring\":true,\"top\":344,\"left\":649}],\"inVisualOrder\":true,\"rings\":true}"
+  },
+  {
+    "name": "Tab order now @390: next",
+    "ok": true,
+    "detail": "{\"seq\":[{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"next\",\"text\":\"Set the next event\",\"ring\":true,\"top\":371,\"left\":37}],\"inVisualOrder\":true,\"rings\":true}"
+  },
+  {
+    "name": "Tab order now @1366: next",
+    "ok": true,
+    "detail": "{\"seq\":[{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"next\",\"text\":\"Set the next event\",\"ring\":true,\"top\":346,\"left\":308}],\"inVisualOrder\":true,\"rings\":true}"
+  },
+  {
+    "name": "Tab order passed @390: use-tomorrow > open-form",
+    "ok": true,
+    "detail": "{\"seq\":[{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"use-tomorrow\",\"text\":\"Use tomorrow\",\"ring\":true,\"top\":396,\"left\":37},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"open-form\",\"text\":\"Choose another time\",\"ring\":true,\"top\":456,\"left\":37}],\"inVisualOrder\":true,\"rings\":true}"
+  },
+  {
+    "name": "Tab order passed @1366: use-tomorrow > open-form",
+    "ok": true,
+    "detail": "{\"seq\":[{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"use-tomorrow\",\"text\":\"Use tomorrow\",\"ring\":true,\"top\":305,\"left\":308},{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"open-form\",\"text\":\"Choose another time\",\"ring\":true,\"top\":305,\"left\":474}],\"inVisualOrder\":true,\"rings\":true}"
+  },
+  {
+    "name": "Tab order switched @390: next",
+    "ok": true,
+    "detail": "{\"seq\":[{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"next\",\"text\":\"Set the next event\",\"ring\":true,\"top\":371,\"left\":37}],\"inVisualOrder\":true,\"rings\":true}"
+  },
+  {
+    "name": "Tab order switched @1366: next",
+    "ok": true,
+    "detail": "{\"seq\":[{\"tag\":\"BUTTON\",\"id\":null,\"action\":\"next\",\"text\":\"Set the next event\",\"ring\":true,\"top\":305,\"left\":308}],\"inVisualOrder\":true,\"rings\":true}"
+  }
+]

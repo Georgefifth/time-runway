@@ -1,0 +1,16 @@
+{
+  "desktop": {
+    "url": "http://localhost:5188",
+    "innerText": "Time Runway\n\nSee how long until your next event.\n\nType the one thing that comes next. Time Runway shows the gap, then gives you a calm cue when it's time to get ready.\n\nStandup\n·\n18:48\n\nExample\n12 min\nleft until Standup\nNow\n10 min\n18:36\n18:48\nPreview the 10-minute cue\nUse my own event\n\nThis is a sample. Your own event stays in this browser.\n\nVisual timers came first: TimeSense, Time Timer, Tiimo, Structured, Day Progress Bar and 5 More Minutes. This is one free page for a single event, with no account and nothing sent anywhere.\n\nNo account. Nothing leaves this browser.",
+    "fonts": "loaded",
+    "appState": "runway",
+    "errors": []
+  },
+  "mobile": {
+    "url": "http://localhost:5188",
+    "innerText": "Time Runway\n\nSee how long until your next event.\n\nType the one thing that comes next. Time Runway shows the gap, then gives you a calm cue when it's time to get ready.\n\nStandup\n·\n18:48\n\nExample\n12 min\nleft until Standup\nNow\n10 min\n18:36\n18:48\nPreview the 10-minute cue\nUse my own event\n\nThis is a sample. Your own event stays in this browser.\n\nVisual timers came first: TimeSense, Time Timer, Tiimo, Structured, Day Progress Bar and 5 More Minutes. This is one free page for a single event, with no account and nothing sent anywhere.\n\nNo account. Nothing leaves this browser.",
+    "fonts": "loaded",
+    "appState": "runway",
+    "errors": []
+  }
+}

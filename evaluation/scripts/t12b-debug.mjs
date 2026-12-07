@@ -1,0 +1,16 @@
+import { browser, open, iso } from "./lib.mjs";
+const b = await browser();
+const seed = { name: "Budget review", time: "16:00", leadMinutes: 10, repeatWeekdays: false, chime: false, savedAt: Date.now() };
+const { page, ctx } = await open(b, { at: iso(2026, 12, 7, 15, 0, 0), seed });
+await page.click('[data-action="preview"]');
+await page.waitForTimeout(200);
+console.log("after click:", await page.evaluate(() => ({ tag: document.activeElement.tagName, action: document.activeElement.getAttribute('data-action') })));
+await page.evaluate(() => { document.activeElement?.blur?.(); });
+console.log("after blur:", await page.evaluate(() => ({ tag: document.activeElement.tagName, id: document.activeElement.id })));
+await page.keyboard.press("Tab");
+console.log("after tab1:", await page.evaluate(() => ({ tag: document.activeElement.tagName, action: document.activeElement.getAttribute?.('data-action'), text: document.activeElement.innerText?.slice(0,20) })));
+await page.keyboard.press("Tab");
+console.log("after tab2:", await page.evaluate(() => ({ tag: document.activeElement.tagName, action: document.activeElement.getAttribute?.('data-action'), text: document.activeElement.innerText?.slice(0,20) })));
+console.log("focusables:", await page.evaluate(() => [...document.querySelectorAll('button, a[href], input, [tabindex]')].map(e => e.tagName + ":" + (e.getAttribute('data-action')||e.id||e.textContent.trim().slice(0,20)))));
+await ctx.close();
+await b.close();

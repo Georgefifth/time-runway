@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Probe: Now -> Set the next event offers the next occurrence without an error round-trip",
+    "ok": false,
+    "detail": "{\"form\":{\"state\":\"form\",\"name\":\"Budget review\",\"time\":\"14:24\",\"primary\":\"Start the runway\"},\"after\":{\"state\":\"form\",\"error\":\"14:24 has already passed today.\",\"primary\":\"Use the next weekday\"}}"
+  },
+  {
+    "name": "Probe: from Now the prefilled time is in the past and submits to an error + second button",
+    "ok": true,
+    "detail": "{\"form\":{\"time\":\"14:24\",\"primary\":\"Start the runway\"},\"after\":{\"state\":\"form\",\"error\":\"14:24 has already passed today.\",\"primary\":\"Use tomorrow\"}}"
+  },
+  {
+    "name": "Probe: Passed -> Choose another time prefills the passed time too",
+    "ok": true,
+    "detail": "{\"state\":\"form\",\"time\":\"10:34\",\"primary\":\"Start the runway\"}"
+  }
+]

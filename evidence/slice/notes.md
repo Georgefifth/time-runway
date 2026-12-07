@@ -52,6 +52,26 @@ Screenshots (live URL, real browser):
   "passable"); its actionable points (mobile figure row, competing secondary button, card padding, badge weight)
   were applied. The second round timed out at 180 s with no output and was not retried, to conserve credits.
 
+## Round-1 review fixes (2026-12-07)
+
+The independent slice review found four contract failures and two design gaps; all were fixed and re-verified:
+
+- **C33** — the form was 19 px too tall at 1366x625. It now uses a two-column name/time row and an inline switch row;
+  "Start the runway" and "Cancel" both sit fully inside 1366x625 (bottom 522) and 390x760 (bottom 738).
+- **C20** — with "Repeat on weekdays" on, the past-time primary said "Use tomorrow" but saved the next weekday.
+  The label now derives from the form's own repeat flag and reads "Use the next weekday".
+- **C26** — the two checkbox inputs were 22x22. They are now 44x44 with a custom check mark, still labelled.
+- **C22** — the fourth Tab stop inside the native time control lost its focus ring. The field now carries a `:focus`
+  outline, so the ring stays while any internal segment has focus.
+- **Design** — the Now, Passed and Switched cards were a short sentence in the left half of an 880 px card; they
+  now pair the sentence with the scheduled time as a large mono figure on the right (the cue card too). The form
+  gained a two-column field row, the switches are designed rather than native, and the wordmark is a teal tile
+  mark rather than a bare glyph.
+- **"Set the next event"** on Now/Switched used to prefill the time that had just passed and submit into an error;
+  it now opens the form already aimed at the next occurrence, so one press saves tomorrow (or Monday).
+
+`scripts/browser/slice-check.mjs` now covers all of the above and passes 99/99 on the live URL.
+
 ## Three honest weaknesses
 
 1. **Adoption is unproven.** The idea's kill criterion is three time-blind adults; no test has been run. The page

@@ -1,0 +1,56 @@
+{
+  "entered": {
+    "state": "runway",
+    "card": "Budget review / · / 14:30 / Your event / 20 min / left until Budget review / Now / 10 min / 14:10 / 14:30 / Preview the 10-minute cue / Use my own event / Saved in this browser only. Forget this event",
+    "saved": {
+      "name": "Budget review",
+      "time": "14:30",
+      "leadMinutes": 10,
+      "repeatWeekdays": true,
+      "chime": false,
+      "savedAt": 1796969400217
+    }
+  },
+  "cue": {
+    "samples": 9,
+    "first": {
+      "state": "runway",
+      "figure": "11 min",
+      "sentence": null,
+      "cardBg": "rgb(255, 255, 255)"
+    },
+    "cue": {
+      "state": "cue",
+      "figure": null,
+      "sentence": "Budget review is in 10 minutes.",
+      "cardBg": "rgb(251, 241, 222)"
+    },
+    "clockWhenCueSampled": "14:20:00",
+    "navs": 0
+  },
+  "ack": {
+    "state": "switched",
+    "card": "Nice. You can close this tab."
+  },
+  "reuse": {
+    "run3": {
+      "state": "runway",
+      "line": "Budget review · 14:30",
+      "figure": "11 min",
+      "badge": "Your event"
+    },
+    "reuse": {
+      "state": "cue",
+      "sentence": "Budget review is in 10 minutes.",
+      "bg": "rgb(251, 241, 222)",
+      "saved": {
+        "name": "Budget review",
+        "time": "14:30",
+        "leadMinutes": 10,
+        "repeatWeekdays": true,
+        "chime": false,
+        "savedAt": 1796969400217
+      }
+    }
+  }
+}

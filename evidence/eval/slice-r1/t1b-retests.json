@@ -1,0 +1,22 @@
+[
+  {
+    "name": "C3 focus after Back (2 frames)",
+    "ok": true,
+    "detail": "{\"focusOnPreviewOpen\":{\"tag\":\"BUTTON\",\"text\":\"Back to the runway\",\"action\":\"back\"},\"focusAfterBack\":{\"tag\":\"BUTTON\",\"text\":\"Preview the 10-minute cue\",\"action\":\"preview\"}}"
+  },
+  {
+    "name": "C19 focus returns to name field after error (2 frames)",
+    "ok": true,
+    "detail": "{\"id\":\"event-name-input\",\"tag\":\"INPUT\"}"
+  },
+  {
+    "name": "C33 1366 form primary fully above 625 (retest)",
+    "ok": false,
+    "detail": "{\"start\":{\"top\":596,\"bottom\":644,\"h\":48},\"cancel\":{\"top\":596,\"bottom\":644,\"h\":48},\"card\":{\"top\":178,\"bottom\":669,\"h\":491},\"scrollY\":0,\"docH\":838,\"vh\":625}"
+  },
+  {
+    "name": "C20 repeat on: primary label matches the weekday action",
+    "ok": false,
+    "detail": "label=\"Use tomorrow\" then action produced {\"line\":\"Budget review · Monday · 08:55\",\"date\":\"2026-12-14\",\"state\":\"runway\"}"
+  }
+]

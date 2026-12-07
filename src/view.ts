@@ -18,6 +18,7 @@ export interface Model {
   stored: boolean;
   figure: string;
   caption: string;
+  clockTime: string;
   band: BandModel;
   cueSentence: string;
   instruction: string;
@@ -39,6 +40,8 @@ export interface FormDraft {
   lead: number;
   repeat: boolean;
   chime: boolean;
+  /** Set when the form was opened to offer the next occurrence of a saved event. */
+  date?: string;
 }
 
 export interface FormError {
@@ -142,19 +145,21 @@ function form(model: Model): string {
   const primaryLabel = pastError ? model.nextLabel : "Start the runway";
   return `
     <form class="card form-card" data-card novalidate aria-label="Your next event">
-      <div class="field">
-        <label for="event-name-input">Event name</label>
-        <input id="event-name-input" name="name" type="text" maxlength="120" autocomplete="off"
-          aria-describedby="${nameError ? "name-error" : ""}" ${nameError ? 'aria-invalid="true"' : ""}
-          value="${escapeHtml(f.name)}" placeholder="Project Sync">
-        ${nameError ? `<p class="field-error" id="name-error">${escapeHtml(nameError)}</p>` : ""}
-      </div>
-      <div class="field">
-        <label for="event-time-input">Time it starts</label>
-        <input id="event-time-input" name="time" type="time" required
-          aria-describedby="${timeError ? "time-error" : ""}" ${timeError ? 'aria-invalid="true"' : ""}
-          value="${escapeHtml(f.time)}">
-        ${timeError ? `<p class="field-error" id="time-error">${escapeHtml(timeError)}</p>` : ""}
+      <div class="form-grid">
+        <div class="field">
+          <label for="event-name-input">Event name</label>
+          <input id="event-name-input" name="name" type="text" maxlength="120" autocomplete="off"
+            aria-describedby="${nameError ? "name-error" : ""}" ${nameError ? 'aria-invalid="true"' : ""}
+            value="${escapeHtml(f.name)}" placeholder="Project Sync">
+          ${nameError ? `<p class="field-error" id="name-error">${escapeHtml(nameError)}</p>` : ""}
+        </div>
+        <div class="field">
+          <label for="event-time-input">Time it starts</label>
+          <input id="event-time-input" name="time" type="time" required
+            aria-describedby="${timeError ? "time-error" : ""}" ${timeError ? 'aria-invalid="true"' : ""}
+            value="${escapeHtml(f.time)}">
+          ${timeError ? `<p class="field-error" id="time-error">${escapeHtml(timeError)}</p>` : ""}
+        </div>
       </div>
       <div class="field">
         <span class="field-label" id="lead-label">Get ready before</span>
@@ -183,20 +188,30 @@ function cue(model: Model): string {
   return `
     <section class="card cue-card${preview ? " cue-preview" : ""}" data-card aria-labelledby="cue-sentence">
       <div class="card-top"><span class="badge cue-badge">Get ready</span></div>
-      <p class="cue-sentence" id="cue-sentence">${escapeHtml(model.cueSentence)}</p>
-      <p class="cue-instruction" data-role="instruction">${escapeHtml(model.instruction)}</p>
-      ${preview ? `<p class="preview-note">This is a preview.</p>` : ""}
-      <div class="actions">${controls}</div>
+      <div class="moment-grid">
+        <div>
+          <p class="cue-sentence" id="cue-sentence">${escapeHtml(model.cueSentence)}</p>
+          <p class="cue-instruction" data-role="instruction">${escapeHtml(model.instruction)}</p>
+          ${preview ? `<p class="preview-note">This is a preview.</p>` : ""}
+          <div class="actions">${controls}</div>
+        </div>
+        <p class="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label">${preview ? "starts at" : "today"}</span></p>
+      </div>
     </section>`;
 }
 
 function nowView(model: Model): string {
   return `
     <section class="card moment-card" data-card aria-labelledby="now-sentence">
-      <p class="moment-sentence" id="now-sentence">${escapeHtml(model.nowSentence)}</p>
-      <p class="moment-sub">${escapeHtml(model.name)} · ${escapeHtml(model.timeLabel)}</p>
-      <div class="actions">
-        <button type="button" class="btn btn-primary" data-variant="primary" data-action="next">Set the next event</button>
+      <div class="moment-grid">
+        <div>
+          <p class="moment-sentence" id="now-sentence">${escapeHtml(model.nowSentence)}</p>
+          <p class="moment-sub">${escapeHtml(model.name)} · ${escapeHtml(model.timeLabel)}</p>
+          <div class="actions">
+            <button type="button" class="btn btn-primary" data-variant="primary" data-action="next">Set the next event</button>
+          </div>
+        </div>
+        <p class="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label">was scheduled</span></p>
       </div>
     </section>`;
 }
@@ -204,11 +219,16 @@ function nowView(model: Model): string {
 function passed(model: Model): string {
   return `
     <section class="card moment-card" data-card aria-labelledby="passed-sentence">
-      <p class="moment-sentence" id="passed-sentence">${escapeHtml(model.passedSentence)}</p>
-      <p class="moment-sub">${escapeHtml(model.name)} · ${escapeHtml(model.aheadLabel)}</p>
-      <div class="actions">
-        <button type="button" class="btn btn-primary" data-variant="primary" data-action="use-tomorrow">${model.nextLabel}</button>
-        <button type="button" class="btn btn-ghost" data-action="open-form">Choose another time</button>
+      <div class="moment-grid">
+        <div>
+          <p class="moment-sentence" id="passed-sentence">${escapeHtml(model.passedSentence)}</p>
+          <p class="moment-sub">${escapeHtml(model.name)} · ${escapeHtml(model.aheadLabel)}</p>
+          <div class="actions">
+            <button type="button" class="btn btn-primary" data-variant="primary" data-action="use-tomorrow">${model.nextLabel}</button>
+            <button type="button" class="btn btn-ghost" data-action="open-form">Choose another time</button>
+          </div>
+        </div>
+        <p class="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label">was scheduled</span></p>
       </div>
     </section>`;
 }
@@ -216,10 +236,15 @@ function passed(model: Model): string {
 function switched(model: Model): string {
   return `
     <section class="card moment-card" data-card aria-labelledby="switched-sentence">
-      <p class="moment-sentence" id="switched-sentence">Nice. You can close this tab.</p>
-      <p class="moment-sub">${escapeHtml(model.name)} · ${escapeHtml(model.timeLabel)}</p>
-      <div class="actions">
-        <button type="button" class="btn btn-primary" data-variant="primary" data-action="next">Set the next event</button>
+      <div class="moment-grid">
+        <div>
+          <p class="moment-sentence" id="switched-sentence">Nice. You can close this tab.</p>
+          <p class="moment-sub">${escapeHtml(model.name)} · ${escapeHtml(model.timeLabel)}</p>
+          <div class="actions">
+            <button type="button" class="btn btn-primary" data-variant="primary" data-action="next">Set the next event</button>
+          </div>
+        </div>
+        <p class="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label">scheduled</span></p>
       </div>
     </section>`;
 }
@@ -239,7 +264,7 @@ export function renderApp(model: Model): string {
               : switched(model);
   return `
     <header class="page-header">
-      <p class="brand">${iconClock()}<span>Time Runway</span></p>
+      <p class="brand"><span class="brand-mark">${iconClock()}</span><span>Time Runway</span></p>
     </header>
     <main class="page-main">
       <h1 class="page-title">See how long until your next event.</h1>

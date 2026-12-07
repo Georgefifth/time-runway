@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Copy: subline is exactly the pinned 24-word sentence",
+    "ok": true,
+    "detail": "\"Type the one thing that comes next. Time Runway shows the gap, then gives you a calm cue when it's time to get ready.\""
+  },
+  {
+    "name": "Copy: sample line is exactly the pinned sentence",
+    "ok": true,
+    "detail": "\"This is a sample. Your own event stays in this browser.\""
+  },
+  {
+    "name": "Copy: caption is exactly 'left until Standup'",
+    "ok": true,
+    "detail": "left until Standup"
+  },
+  {
+    "name": "Copy: cue badge is 'Get ready' and the acknowledgement is 'Nice. You can close this tab.'",
+    "ok": true,
+    "detail": "{\"badge\":\"Get ready\",\"ack\":\"Nice. You can close this tab.\"}"
+  }
+]

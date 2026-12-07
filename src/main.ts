@@ -189,13 +189,16 @@ function model(): Model {
     stored: !state.isExample,
     figure: formatRemaining(Math.max(0, left)),
     caption: `left until ${name}`,
+    clockTime: formatClock(state.target),
     band: { start: state.startedAt, target: state.target, nowPct, flagPct, lead: state.lead },
     cueSentence: cueSentence(),
     instruction: "Finish the sentence, then close the tab.",
     preview: state.preview,
     nowSentence: `${name} ${startedAgo(Math.max(0, -left))}.`,
     passedSentence: `${saved?.time ?? ""} has already passed today.`,
-    nextLabel: saved?.repeatWeekdays ? "Use the next weekday" : "Use tomorrow",
+    nextLabel: (state.mode === "form" ? state.form?.repeat : saved?.repeatWeekdays)
+      ? "Use the next weekday"
+      : "Use tomorrow",
     nextAction: `Preview the ${state.lead}-minute cue`,
     aheadLabel: `${saved?.time ?? ""} · the next one is ${dayLabel(nextTarget, now())} at ${saved?.time ?? ""}`,
     confirmForget: state.confirmForget,
@@ -284,13 +287,14 @@ app.addEventListener("keydown", (event) => {
   next?.click();
 });
 
-function openForm(prefill: boolean): void {
+function openForm(prefill: boolean, date?: string): void {
   state.form = {
     name: prefill ? (state.saved?.name ?? "") : "",
     time: prefill ? (state.saved?.time ?? "") : "",
     lead: prefill ? (state.saved?.leadMinutes ?? 10) : 10,
     repeat: prefill ? (state.saved?.repeatWeekdays ?? false) : false,
     chime: prefill ? (state.saved?.chime ?? false) : false,
+    ...(date ? { date } : {}),
   };
   state.error = null;
   state.mode = "form";
@@ -311,7 +315,7 @@ function submitForm(): void {
     render("#event-time-input");
     return;
   }
-  const instant = resolveEvent(draft.time, now(), draft.repeat, null);
+  const instant = resolveEvent(draft.time, now(), draft.repeat, draft.date ?? null);
   if (instant <= now()) {
     state.error = {
       field: "time",
@@ -333,7 +337,7 @@ function saveEvent(draft: FormDraft, date?: string): void {
     chime: draft.chime,
     savedAt: now(),
   };
-  if (date) event.date = date;
+  if (date ?? draft.date) event.date = date ?? draft.date;
   state.saved = event;
   storage.write(event);
   state.isExample = false;
@@ -430,9 +434,15 @@ app.addEventListener("click", (event) => {
       setMode(phaseKind(), false);
       focus('[data-action="open-form"]');
       break;
-    case "next":
-      openForm(Boolean(state.saved));
+    case "next": {
+      if (!state.saved) {
+        openForm(false);
+        break;
+      }
+      const nextDate = dateKey(nextOccurrence(state.saved.time, now(), state.saved.repeatWeekdays));
+      openForm(true, nextDate);
       break;
+    }
     case "use-tomorrow":
       useNextDay();
       break;

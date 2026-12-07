@@ -1,5 +1,5 @@
 {
-  "total": 93,
+  "total": 99,
   "failed": 0,
   "results": [
     {
@@ -25,7 +25,7 @@
     {
       "name": "C1 primary fully in 1366x625",
       "ok": true,
-      "detail": "{\"x\":308,\"y\":460.765625,\"width\":250,\"height\":48}"
+      "detail": "{\"x\":308,\"y\":465.96875,\"width\":250,\"height\":48}"
     },
     {
       "name": "C2 preview sentence",
@@ -100,7 +100,7 @@
     {
       "name": "C4 figure agrees",
       "ok": true,
-      "detail": "38 min vs ~38"
+      "detail": "39 min vs ~39"
     },
     {
       "name": "C4 no badge",
@@ -120,7 +120,7 @@
     {
       "name": "C11 storage shape",
       "ok": true,
-      "detail": "{\"name\":\"Design review\",\"time\":\"19:10\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796639548914}"
+      "detail": "{\"name\":\"Design review\",\"time\":\"19:35\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796640964291}"
     },
     {
       "name": "C6 cue on the test clock",
@@ -335,7 +335,7 @@
     {
       "name": "C26 mobile runway primary above fold",
       "ok": true,
-      "detail": "{\"x\":37,\"y\":495.859375,\"width\":316,\"height\":48}"
+      "detail": "{\"x\":37,\"y\":501.0625,\"width\":316,\"height\":48}"
     },
     {
       "name": "C26 mobile runway no overflow",
@@ -345,12 +345,12 @@
     {
       "name": "C26 mobile form primary above fold",
       "ok": true,
-      "detail": "{\"x\":37,\"y\":630.125,\"width\":316,\"height\":48}"
+      "detail": "{\"x\":37,\"y\":639.328125,\"width\":316,\"height\":48}"
     },
     {
       "name": "C33 mobile cancel above fold",
       "ok": true,
-      "detail": "{\"x\":37,\"y\":690.125,\"width\":316,\"height\":48}"
+      "detail": "{\"x\":37,\"y\":699.328125,\"width\":316,\"height\":48}"
     },
     {
       "name": "C26 mobile form no overflow",
@@ -360,7 +360,7 @@
     {
       "name": "C26 mobile cue primary above fold",
       "ok": true,
-      "detail": "{\"x\":37,\"y\":408.90625,\"width\":316,\"height\":48}"
+      "detail": "{\"x\":37,\"y\":414.109375,\"width\":316,\"height\":48}"
     },
     {
       "name": "C26 mobile cue no overflow",
@@ -370,7 +370,7 @@
     {
       "name": "C26 mobile passed primary above fold",
       "ok": true,
-      "detail": "{\"x\":37,\"y\":396.15625,\"width\":316,\"height\":48}"
+      "detail": "{\"x\":37,\"y\":401.359375,\"width\":316,\"height\":48}"
     },
     {
       "name": "C26 mobile passed no overflow",
@@ -380,7 +380,7 @@
     {
       "name": "C20 long name one line",
       "ok": true,
-      "detail": "{\"x\":37,\"y\":243.375,\"width\":211,\"height\":26.390625}"
+      "detail": "{\"x\":37,\"y\":248.578125,\"width\":211,\"height\":26.390625}"
     },
     {
       "name": "C20 long name title",
@@ -406,6 +406,36 @@
       "name": "C15 long format figure",
       "ok": true,
       "detail": ""
+    },
+    {
+      "name": "C33 desktop start in fold",
+      "ok": true,
+      "detail": "{\"x\":308,\"y\":473.546875,\"width\":174,\"height\":48}"
+    },
+    {
+      "name": "C33 desktop cancel in fold",
+      "ok": true,
+      "detail": "{\"x\":494,\"y\":473.546875,\"width\":101,\"height\":48}"
+    },
+    {
+      "name": "C26 switches 44x44",
+      "ok": true,
+      "detail": "[[44,44],[44,44]]"
+    },
+    {
+      "name": "C20 repeat-on label",
+      "ok": true,
+      "detail": "Use the next weekday"
+    },
+    {
+      "name": "C20 repeat-on saves next weekday",
+      "ok": true,
+      "detail": "Monday · 08:55"
+    },
+    {
+      "name": "Next flow saves next occurrence",
+      "ok": true,
+      "detail": "runway Tomorrow · 14:00"
     },
     {
       "name": "C29 chime two tones",

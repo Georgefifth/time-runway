@@ -1,0 +1,207 @@
+[
+  {
+    "name": "C1 h1 + pinned 24-word subline",
+    "ok": true,
+    "detail": "24 words"
+  },
+  {
+    "name": "C1 Example badge + Standup · 14:19",
+    "ok": true,
+    "detail": "Example / Standup · 14:19"
+  },
+  {
+    "name": "C1 figure 12 min + caption left until Standup",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "C1 Now label + lead flag 10 min",
+    "ok": true,
+    "detail": "Now/10 min"
+  },
+  {
+    "name": "C1 sample line + Preview button",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "C1 everything in first viewport at 1366x625",
+    "ok": true,
+    "detail": "{\"h1\":{\"top\":57,\"bottom\":98,\"inFold\":true},\"sub\":{\"top\":110,\"bottom\":162,\"inFold\":true},\"card\":{\"top\":178,\"bottom\":567,\"inFold\":true},\"primary\":{\"top\":461,\"bottom\":509,\"inFold\":true},\"band\":{\"top\":359,\"bottom\":415,\"inFold\":true},\"sample\":{\"top\":521,\"bottom\":542,\"inFold\":true},\"badge\":{\"top\":206,\"bottom\":234,\"inFold\":true},\"event\":{\"top\":203,\"bottom\":237,\"inFold\":true},\"caption\":{\"top\":285,\"bottom\":310,\"inFold\":true},\"flag\":{\"top\":360,\"bottom\":414,\"inFold\":true},\"now\":{\"top\":353,\"bottom\":421,\"inFold\":true}}"
+  },
+  {
+    "name": "C1 renders within 3 s",
+    "ok": true,
+    "detail": "20 ms after goto; load 182 ms"
+  },
+  {
+    "name": "C1 no layout shift for 1 s after",
+    "ok": true,
+    "detail": "CLS=[0.001813033747848288,0.00015593508099869452]; moved="
+  },
+  {
+    "name": "C1 no console errors",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "C2 preview shown within 2 s",
+    "ok": true,
+    "detail": "65 ms, data-cue-preview=true"
+  },
+  {
+    "name": "C2 preview sentence + This is a preview.",
+    "ok": true,
+    "detail": "Standup is in 10 minutes."
+  },
+  {
+    "name": "C2 exactly one instruction <=120 chars ending in one full stop",
+    "ok": true,
+    "detail": "40 chars: Finish the sentence, then close the tab."
+  },
+  {
+    "name": "C2 exactly one primary named Back to the runway",
+    "ok": true,
+    "detail": "Back to the runway"
+  },
+  {
+    "name": "C2 no I've switched in preview",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "C2 innerText stable at +1.5 s and +3.0 s",
+    "ok": true,
+    "detail": "118 vs 118"
+  },
+  {
+    "name": "C3 back returns Example runway with unchanged clock",
+    "ok": true,
+    "detail": "14:19 vs 14:19"
+  },
+  {
+    "name": "C3 figure equals ceiling of remaining (12 min)",
+    "ok": true,
+    "detail": "12 min"
+  },
+  {
+    "name": "C3 focus is Preview the 10-minute cue",
+    "ok": false,
+    "detail": "Time Runway\n\nSee how long until your next event.\n\nType the one thing that comes next. Time Runway shows the gap, then gives you a calm cue when it's time to get ready.\n\nStandup\n·\n14:19\n\nExample\n12 min\nleft until Standup\nNow\n10 min\n14:07\n14:19\nPreview the 10-minute cue\nUse my own event\n\nThis is a sample. Your own event stays in this browser.\n\nVisual timers came first: TimeSense, Time Timer, Tiimo, Structured, Day Progress Bar and 5 More Minutes. This is one free page for a single event, with no account and nothing sent anywhere.\n\nNo account. Nothing leaves this browser."
+  },
+  {
+    "name": "C4 own event name + HH:MM on card",
+    "ok": true,
+    "detail": "Budget review / 19:10 (typing 19:10)"
+  },
+  {
+    "name": "C4 no Example badge, shows Your event + saved line",
+    "ok": true,
+    "detail": "Your event / Saved in this browser only. Forget this event"
+  },
+  {
+    "name": "C4 figure within 1 min of (event - Date.now())/60000",
+    "ok": true,
+    "detail": "shown 33, expected 32.86"
+  },
+  {
+    "name": "C4 setup time for evaluator's own event",
+    "ok": true,
+    "detail": "159 ms from open-form to runway"
+  },
+  {
+    "name": "C33 1366: name, time, three chips (10 selected), Start, Cancel all in first viewport",
+    "ok": false,
+    "detail": "{\"name\":{\"top\":231,\"bottom\":279,\"inFold\":true,\"w\":340,\"h\":48},\"time\":{\"top\":319,\"bottom\":367,\"inFold\":true,\"w\":340,\"h\":48},\"chips\":[[\"5 min\",\"false\",true],[\"10 min\",\"true\",true],[\"15 min\",\"false\",true]],\"start\":{\"top\":596,\"bottom\":644,\"inFold\":false,\"w\":174,\"h\":48},\"cancel\":{\"top\":596,\"bottom\":644,\"inFold\":false,\"w\":101,\"h\":48}}"
+  },
+  {
+    "name": "C33 1366: click to running runway under 30 s",
+    "ok": true,
+    "detail": "284 ms"
+  },
+  {
+    "name": "C33 390: name, time, three chips (10 selected), Start, Cancel all in first viewport",
+    "ok": true,
+    "detail": "{\"name\":{\"top\":271,\"bottom\":319,\"inFold\":true,\"w\":316,\"h\":48},\"time\":{\"top\":357,\"bottom\":405,\"inFold\":true,\"w\":316,\"h\":48},\"chips\":[[\"5 min\",\"false\",true],[\"10 min\",\"true\",true],[\"15 min\",\"false\",true]],\"start\":{\"top\":630,\"bottom\":678,\"inFold\":true,\"w\":316,\"h\":48},\"cancel\":{\"top\":690,\"bottom\":738,\"inFold\":true,\"w\":316,\"h\":48}}"
+  },
+  {
+    "name": "C33 390: click to running runway under 30 s",
+    "ok": true,
+    "detail": "274 ms"
+  },
+  {
+    "name": "C19 empty name: message, aria-invalid, describedby, focus",
+    "ok": false,
+    "detail": "{\"msg\":\"Give your event a name.\",\"ad\":\"name-error\",\"inv\":\"true\",\"focus\":\"\",\"button\":\"Start the runway\",\"ls\":null}"
+  },
+  {
+    "name": "C19 empty time: message + aria wiring + focus, nothing saved",
+    "ok": false,
+    "detail": "{\"msg\":\"Choose the time it starts.\",\"ad\":\"time-error\",\"inv\":\"true\",\"focus\":\"\",\"ls\":null,\"nameKept\":\"Budget review\"}"
+  },
+  {
+    "name": "C19 no console errors",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "C20 past time: message linked, nothing saved, Use tomorrow primary",
+    "ok": true,
+    "detail": "{\"msg\":\"08:55 has already passed today.\",\"ad\":\"time-error\",\"btn\":\"Use tomorrow\",\"name\":\"Budget review\",\"time\":\"08:55\",\"ls\":null,\"state\":\"form\"}"
+  },
+  {
+    "name": "C20 typed name and time kept",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "C20 Use tomorrow saves one day later and shows Tomorrow · 08:55",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"line\":\"Budget review · Tomorrow · 08:55\",\"figure\":\"23 h 55 min\",\"saved\":{\"name\":\"Budget review\",\"time\":\"08:55\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796605210179,\"date\":\"2026-12-08\"}}"
+  },
+  {
+    "name": "C20 repeat on: primary reads Use the next weekday",
+    "ok": false,
+    "detail": "Use tomorrow"
+  },
+  {
+    "name": "C20d 00:10 at 23:49 accepted as next day, figure 21 min",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"figure\":\"21 min\",\"line\":\"Budget review · 00:10\",\"err\":null}"
+  },
+  {
+    "name": "C21 80-char name on one line at 390, no overflow, full string in title",
+    "ok": true,
+    "detail": "{\"scrollW\":390,\"clientW\":390,\"cardScroll\":348,\"cardClient\":348,\"h\":26,\"lh\":26,\"title\":\"WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\",\"text\":\"WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\",\"titleLen\":80}"
+  },
+  {
+    "name": "C21 120-char name on one line at 390, no overflow, full string in title",
+    "ok": true,
+    "detail": "{\"scrollW\":390,\"clientW\":390,\"cardScroll\":348,\"cardClient\":348,\"h\":26,\"lh\":26,\"title\":\"WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\",\"text\":\"WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\",\"titleLen\":120}"
+  },
+  {
+    "name": "E2 chosen lead chip shows in flag and stored value",
+    "ok": true,
+    "detail": "[[\"5 min\",\"false\"],[\"10 min\",\"false\"],[\"15 min\",\"true\"]] flag=15 min stored=15"
+  },
+  {
+    "name": "E2 primary preview button follows the lead",
+    "ok": true,
+    "detail": "Preview the 15-minute cue"
+  },
+  {
+    "name": "E2b lead 15 on a 3-minute event: cue at once, sentence uses remaining",
+    "ok": true,
+    "detail": "{\"sentence\":\"Budget review is in 3 minutes.\",\"primary\":\"I've switched\",\"figure\":null,\"saved\":{\"name\":\"Budget review\",\"time\":\"14:13\",\"leadMinutes\":15,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796623800168}}"
+  },
+  {
+    "name": "E3 immediate cue from a 3-minute event, no runway sample, no negative figure",
+    "ok": true,
+    "detail": "[{\"s\":\"cue\",\"f\":null},{\"s\":\"cue\",\"f\":null},{\"s\":\"cue\",\"f\":null},{\"s\":\"cue\",\"f\":null},{\"s\":\"cue\",\"f\":null},{\"s\":\"cue\",\"f\":null},{\"s\":\"cue\",\"f\":null},{\"s\":\"cue\",\"f\":null}] {\"sentence\":\"Budget review is in 3 minutes.\",\"primaries\":[\"I've switched\"]}"
+  },
+  {
+    "name": "E4 script-tag name renders as literal text, round-trips, no execution",
+    "ok": true,
+    "detail": "{\"shown\":\"<script>alert(1)</script> \\\"quoted\\\"\",\"title\":\"<script>alert(1)</script> \\\"quoted\\\"\",\"stored\":\"<script>alert(1)</script> \\\"quoted\\\"\",\"scripts\":0,\"caption\":\"left until <script>alert(1)</script> \\\"quoted\\\"\",\"dialogs\":0,\"errors\":[]}"
+  }
+]
