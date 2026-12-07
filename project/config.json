@@ -27,7 +27,10 @@
     "fireworks/firerouter"
   ],
   "mobbin_tiebreaker": "fireworks/auto",
-  "quality_commands": [],
+  "quality_commands": [
+    "npx tsc --noEmit",
+    "npm run lint"
+  ],
   "fix_commands": {
     "js": [],
     "rust": []
@@ -35,7 +38,7 @@
   "app_dir": ".",
   "install": "npm install",
   "build": "npm run build",
-  "test": "",
+  "test": "npm test",
   "start": "npm run dev",
   "local_url": "http://localhost:5188",
   "live_url": "",

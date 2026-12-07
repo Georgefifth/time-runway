@@ -1,0 +1,84 @@
+/* Time Runway design tokens — canonical source.
+   Copied into src/styles/tokens.css by the app. One scale, one accent, one cue state. */
+
+:root {
+  /* Ground and surfaces */
+  --bg-canvas: #f2f1eb;      /* warm stone paper, page only */
+  --bg-surface: #ffffff;     /* the product card */
+  --bg-sunken: #f7f6f1;      /* runway track before the now marker */
+  --bg-cue: #fbf1de;         /* get-ready card and lead flag only */
+
+  /* Ink */
+  --text-primary: #17211f;
+  --text-muted: #5b6662;     /* 4.9:1 on white, 14px+ only */
+  --text-on-accent: #ffffff;
+
+  /* Lines */
+  --border-subtle: #dddace;  /* hairlines, ticks, input borders */
+  --border-strong: #b9b6a8;
+
+  /* Accent: primary action, now marker, elapsed interval. One job. */
+  --accent-primary: #0f6b63;
+  --accent-hover: #0b5a53;
+  --accent-soft: #dcebe6;
+
+  /* Cue state: amber appears only when it is time to get ready. */
+  --cue-ink: #8a5510;
+  --cue-line: #e6c68f;
+
+  /* Semantic */
+  --error: #a33b2b;
+  --error-soft: #f8e7e3;
+  --focus-ring: #0f6b63;
+
+  /* Type */
+  --font-display: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", Georgia, serif;
+  --font-body: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", Georgia, serif;
+  --font-data: "Atkinson Hyperlegible Mono", "Atkinson Hyperlegible Next", ui-monospace, monospace;
+
+  --text-xs: 0.875rem;  /* 14px labels, minimum size in the product */
+  --text-sm: 1rem;      /* 16px secondary */
+  --text-md: 1.0625rem; /* 17px body */
+  --text-lg: 1.375rem;  /* 22px section heading */
+  --text-xl: 1.75rem;   /* 28px event name */
+  --text-2xl: 2.125rem; /* 34px get-ready sentence */
+  --text-display: 4rem; /* 64px remaining interval */
+  --leading-body: 1.55;
+
+  /* Space: 4px scale only */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 14px;   /* inputs, chips, small controls */
+  --radius-lg: 24px;   /* the product card */
+  --radius-pill: 999px;
+
+  /* Elevation: three levels, soft and warm, never a glow */
+  --shadow-1: 0 1px 2px rgba(23, 33, 31, 0.06);
+  --shadow-2: 0 8px 24px rgba(23, 33, 31, 0.08);
+  --shadow-3: 0 18px 48px rgba(23, 33, 31, 0.1);
+
+  /* Motion: explains state changes only */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.3, 1);
+  --dur-quick: 150ms;
+  --dur-state: 240ms;
+
+  /* Layout */
+  --measure: 880px;
+  --tap-min: 44px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-quick: 0ms;
+    --dur-state: 0ms;
+  }
+}
