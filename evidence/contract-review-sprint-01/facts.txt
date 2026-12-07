@@ -1,0 +1,122 @@
+# Facts checked for the sprint-01 contract review (all read-only)
+
+## 1. Gate 4 requires every file in contracts/ to have no unticked box
+def gate4():
+    g = Gate(4, "Build-out")
+    contracts = [f for f in sorted(os.listdir(p("contracts"))) if f.endswith(".md")] if os.path.isdir(p("contracts")) else []
+    g.check(len(contracts) >= 1, "contracts/ has at least one contract")
+    evs = evaluations()
+    for c in contracts:
+        stem = c[:-3]
+        mine = [e for e in evs if e["contract"] == stem]
+        if g.check(bool(mine), f"contract '{stem}' has an evaluation", "not evaluated yet"):
+            eval_passes(g, mine[-1], f"contract '{stem}'")
+        txt = read(p("contracts", c))
+        open_boxes = re.findall(r"^\s*- \[ \] .+", txt, re.M)
+        g.check(not open_boxes, f"contract '{stem}' has no unchecked items", f"{len(open_boxes)} open: {open_boxes[:2]}")
+
+### Current unticked boxes in contracts/
+contracts/slice.md:36:- [ ] Given the page open and visible with `?at=` 20 seconds before a lead instant, when the page is hidden for 90 seconds by focusing a second tab (`document.hidden === true` confirmed), then focused again, the `data-state` on the first animation frame after `visibilitychange` matches the real current time, an attribute observer on `#app` records at most 1 `data-state` change after `visibilitychange`, and 50 ms sampling for 1 second never shows a figure that disagrees with `Date.now()` by more than 1 minute.
+contracts/sprint-01.md:17:- [ ] Given a fired cue for a saved event "Project Sync" at 14:30 with the 10-minute lead and the evaluator's `?at=` clock, when "I've switched" is activated, then the Switched card contains the sentence "Nice. You can close this tab.", the event name, and exactly one `HH:MM` occurrence in the whole card (the clock block reading "14:30" with the label "was scheduled"), with no sub-line that repeats the clock; the same holds at 1366x625 and at 390x760.
+contracts/sprint-01.md:18:- [ ] Given the Now and Passed cards in the same run, then each card still contains at most the clock the round-3 report accepted (Now: one clock block and no clock in its sub-line; Passed: the "HH:MM has already passed today." sentence plus one clock block), and no card prints the same time twice in a row.
+contracts/sprint-01.md:19:- [ ] Given the form open at 1366x625 and at 390x760, when it renders, then each switch's `input[type=checkbox]` still has a `getBoundingClientRect()` of at least 44x44 CSS px, while the drawn box inside it (border and fill, or the checked tick) is between 16 and 22 px on each side; clicking the label text toggles the switch, Space toggles it when focused, and the focused switch shows a visible ring that differs from its unfocused state.
+contracts/sprint-01.md:20:- [ ] Given the form open at both viewports, when it renders, then a visible hint reads "Your browser may show this field as AM/PM; the runway prints 24-hour time." (or a wording that names both formats), is associated with the time input through `aria-describedby` (merged with any error id, never replacing it), and keeps a computed contrast of at least 4.5:1 against its background.
+contracts/sprint-01.md:21:- [ ] Given the time field already validates (empty and past cases), when the hint is added, then the field is still a native `input[type=time]`, the past-time error still names the typed time, and neither the hint nor the error pushes the form's Start and Cancel buttons below 760 px at 390x760 in either error state.
+contracts/sprint-01.md:22:- [ ] Given the repository root, when `README.md` is read, then it states in plain words: what the product is and who it is for; the instant demo path that needs no account, no setup and no data of the visitor (open the live URL, press "Preview the 10-minute cue", press "Back to the runway", result in under 10 seconds); the three-command local run (`npm install`, `npm run dev`, open `http://localhost:5188`) with the strict port; the technology list (Vite, TypeScript, no framework, no backend, browser `localStorage`, Web Audio, Vercel static hosting); what is real (the clock, the cue and the chime are computed from the device clock; the sample is labelled Example) and what is simulated (nothing); prior-art credit to TimeSense, Time Timer, Tiimo, Structured, Day Progress Bar and 5 More Minutes, claiming no first; and one honest sentence that the background-tab case was not observed in headless Chromium, with the partial check that was done instead.
+contracts/sprint-01.md:23:- [ ] Given the repository root, when `python3 scripts/audit_claims.py` runs from the root, then it exits 0, every number and named technology in `README.md` has a row in `project/claims.md`, and every ledger row's evidence resolves (command exits 0, file exists, URL returns 200).
+contracts/sprint-01.md:24:- [ ] Given the live URL in `project/config.json`, when `node scripts/browser/probe.mjs <live_url> --out evidence/probe` runs, then it reports PROBE OK with zero console errors, zero failed requests, no text under 14 px and no horizontal overflow at 1440x900, 1366x625 and 390x844.
+contracts/sprint-01.md:25:- [ ] Given the runway, form, cue, Now, Passed and Switched states at 390x760, then no state has horizontal overflow, every primary action is fully above 760 px, every button, chip, switch and input has a hit area of at least 44x44 CSS px, and every text element keeps at least 4.5:1 contrast.
+contracts/sprint-01.md:26:- [ ] Given a clean profile with the bundled Example, when the visitor presses "Preview the 10-minute cue" and then "Back to the runway", then the preview shows "Standup is in 10 minutes." with "This is a preview." and one primary action, the return shows the Example badge and "12 min", and the whole round trip takes two clicks and under 10 seconds.
+contracts/sprint-01.md:27:- [ ] Given a saved event with the 10-minute lead and `?at=` at 14:19:58, when the page is sampled every 250 ms, then the card becomes the fired cue at 14:20:00 ± 2 s without a reload, the cue reads "Project Sync is in 10 minutes.", and the polite live region records exactly one mutation for the cue (slice contract C6, C14 and C24 regression).
+contracts/sprint-01.md:28:- [ ] Given the form with the name empty and with a past time, when each is submitted, then the same two messages as the slice contract appear ("Give your event a name." / "HH:MM has already passed today."), the field carries `aria-invalid="true"` and `aria-describedby`, focus returns to the field, and nothing is saved (slice contract C19 and C20 regression).
+contracts/sprint-01.md:29:- [ ] Given the whole flow with the network log recorded, then every request is same-origin (no third-party origin), the only persisted key is `localStorage["time-runway/event-v1"]`, and the chime still constructs exactly one AudioContext with two starts only when the switch is on (slice contract C29, C31 and C32 regression).
+contracts/sprint-01.md:30:- [ ] Given the deployed URL and a fresh clone of the repository at the reviewed commit, when the evaluator completes the instant demo path, then the page shown at the live URL is the same build as the local `dist/` (the evaluator records the deployed asset names it fetched and the local `npm run build` output).
+contracts/sprint-01.md:34:- [ ] Given a 120-character name and a name containing `<script>alert(1)</script>`, when the event is saved and rendered at 390x760, then the name stays on one line without overflow, renders literally as text with no script node and no dialog, and the title attribute carries the full string.
+contracts/sprint-01.md:35:- [ ] Given `prefers-reduced-motion: reduce`, when the runway and the cue render, then the band fill, flag and card have 0 s transitions and the cue still fires on time.
+contracts/sprint-01.md:36:- [ ] Given the form with the time hint visible and the viewport at 390x760, when the name error and the past-time error are shown in turn, then the hint never overlaps the error message, both remain legible at 4.5:1, and the Start/Cancel row stays inside the viewport.
+
+## 2. probe.mjs severities: PROBE OK is not 'no text under 14px, no overflow'
+  if (m.overflowX) add(vp.mobile ? "FAIL" : "WARN", "overflow-x", `${tag}: horizontal overflow (content ${m.scrollWidth}px wide)`);
+  if (m.small12Share > 0.05) add("FAIL", "tiny-text", `${tag}: ${(m.small12Share * 100).toFixed(0)}% of text is under 12px`);
+  else if (m.small14Share > 0.4) add("WARN", "small-text", `${tag}: ${(m.small14Share * 100).toFixed(0)}% of text is under 14px`);
+### 1366x625 is the 'laptop' viewport; its overflow is a WARN, not a FAIL:
+const VIEWPORTS = [
+  { name: "desktop", width: 1440, height: 900, mobile: false },
+  // a common Windows laptop: 1366x768 minus browser chrome
+  { name: "laptop", width: 1366, height: 625, mobile: false },
+  { name: "mobile", width: 390, height: 844, mobile: true },
+];
+
+## 3. audit_claims.py checks numbers only through its NUM pattern, and technologies through repo evidence (not ledger rows)
+NUM = re.compile(
+    r"(?<![\w.#/-])(\d[\d,]*(?:\.\d+)?)(?:(%|ms\b|fps\b|MB\b|GB\b|x\b)|[- ]?"
+    r"((?:seeds?|tests?|test cases?|cases?|benchmarks?|samples?|datasets?|rows|users?|countries|languages|checks?|scenarios?|records?)\b))",
+    re.I,
+)
+    # 1. technology claims
+    seen = set()
+    for rel, i, line, in_future in public_lines():
+        if in_future or FUTURE.search(line):
+            continue
+        for name, (rx, cs, ev) in T.items():
+            if (name, rel) in seen:
+                continue
+            if re.search(rx, line, 0 if cs else re.I):
+                if not has_evidence(ev, files, manifest_text, code_text, deps):
+                    seen.add((name, rel))
+                    problems.append(f"{rel}:{i}: claims '{name}' but no dependency, import, config or API call for it exists in the repo")
+                elif VERBOSE:
+                    print(f"ok   {name} ({rel}:{i})")
+
+    # 2. number claims must be in the ledger
+    led = re.sub(r"\s+", "", ledger.lower())
+    flagged = set()
+    for rel, i, line, in_future in public_lines():
+        if in_future:
+            continue
+        for m in NUM.finditer(line):
+            token = re.sub(r"\s+", "", (m.group(1) + (m.group(2) or m.group(3) or "")).lower())
+            if token not in led and (rel, token) not in flagged:
+                flagged.add((rel, token))
+                problems.append(f"{rel}:{i}: number claim '{m.group(0).strip()}' is not in project/claims.md")
+
+
+## 4. repository has no remote and config.repo_url is empty
+git remote -v -> ''
+44:  "repo_url": ""
+
+## 5. Round-3 accepted moment cards print HH:MM this many times (Passed = 2)
+now-1366             occurrences=1  text='Project Sync started 10 minutes ago. | Project Sync | Set the next event | 14:20 | was scheduled'
+passed-1366          occurrences=2  text='10:34 has already passed today. | Project Sync | Use tomorrow | Choose another time | 10:34 | tomorrow'
+passed-weekday-1366  occurrences=2  text='18:00 has already passed today. | Project Sync | Use the next weekday | Choose another time | 18:00 | next Monday'
+switched-1366        occurrences=2  text='Nice. You can close this tab. | Project Sync · 14:30 | Set the next event | 14:30 | was scheduled'
+
+## 6. The switch/focus/hint implementation the contract's nouns must describe
+src/styles/app.css:2:*::before,
+src/styles/app.css:3:*::after {
+src/styles/app.css:456:.moment-clock {
+src/styles/app.css:467:.cue-card .moment-clock {
+src/styles/app.css:471:.moment-clock-label {
+src/styles/app.css:481:.cue-card .moment-clock-label {
+src/styles/app.css:573:.switch input[type="checkbox"] {
+src/styles/app.css:586:.switch input[type="checkbox"]::before {
+src/styles/app.css:599:.switch input[type="checkbox"]::after {
+src/styles/app.css:612:.switch input[type="checkbox"]:checked::before {
+src/styles/app.css:617:.switch input[type="checkbox"]:checked::after {
+src/styles/app.css:621:.switch input[type="checkbox"]:focus-visible {
+src/styles/app.css:625:.switch input[type="checkbox"]:focus-visible::before {
+src/styles/app.css:629:.field-hint {
+src/styles/app.css:665::focus-visible {
+src/styles/app.css:716:  .moment-clock {
+src/view.ts:160:            aria-describedby="${timeError ? "time-error " : ""}time-hint" ${timeError ? 'aria-invalid="true"' : ""}
+src/view.ts:162:          <p class="field-hint" id="time-hint">Shows AM/PM; the runway prints 24-hour time.</p>
+src/view.ts:200:        <p class="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label">${escapeHtml(model.clockLabel)}</span></p>
+src/view.ts:216:        <p class="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label">was scheduled</span></p>
+src/view.ts:233:        <p class="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label">${escapeHtml(model.clockLabel)}</span></p>
+src/view.ts:249:        <p class="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label">was scheduled</span></p>
+
+## 7. Shipped hint text (would pass check 4's 'or a wording that names both formats')
+            aria-describedby="${timeError ? "time-error " : ""}time-hint" ${timeError ? 'aria-invalid="true"' : ""}
+            value="${escapeHtml(f.time)}">
+          <p class="field-hint" id="time-hint">Shows AM/PM; the runway prints 24-hour time.</p>
+          ${timeError ? `<p class="field-error" id="time-error">${escapeHtml(timeError)}</p>` : ""}

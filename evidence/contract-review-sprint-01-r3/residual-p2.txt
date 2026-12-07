@@ -1,0 +1,23 @@
+# round-2 P2s: still present in the revised contract
+
+P2-C5 (unmeasurable clause in check 19, line 43):
+the `data-state` read on the first animation frame after `visibilitychange` matches `Date.now()`
+
+P2-C6 (check 3(d), line 27):
+the focused input paints a focus indicator that is absent or different when unfocused, measured on whichever element carries it (the input's `outline` or the `::before` `box-shadow`)
+
+P2-C7 (check 18, line 42):
+a clean checkout of the sprint's deploy commit (`git archive HEAD` unpacked into a temporary directory
+
+P2-C8 (check 17, line 41) - is the Keep branch named anywhere in the contract?
+0
+
+# the app's focus ring really is :focus-visible on ::before, so the method matters
+.switch input[type="checkbox"]:focus-visible {
+  outline: none;
+}
+
+.switch input[type="checkbox"]:focus-visible::before {
+  box-shadow: 0 0 0 3px var(--focus-ring), 0 0 0 5px var(--bg-surface);
+}
+

@@ -1,0 +1,9 @@
+# Contrast of the switch colours against the white card (evaluator computation, WCAG 2.x formula)
+--border-strong (unchecked box border)       #b9b6a8  2.03:1 on #ffffff
+--accent-primary (checked border, tick)      #0f6b63  6.36:1 on #ffffff
+--accent-soft (checked fill)                 #dcebe6  1.23:1 on #ffffff
+--border-subtle                              #dddace  1.40:1 on #ffffff
+--text-muted (hint text)                     #5b6662  5.96:1 on #ffffff
+
+# WCAG 1.4.11 non-text contrast floor for a control boundary: 3.00:1
+# #b9b6a8 -> 2.03:1 FAILS; a border at #8a8a8a computes 3.45:1

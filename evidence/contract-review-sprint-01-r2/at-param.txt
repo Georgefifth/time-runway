@@ -1,0 +1,26 @@
+# Is ?at=<time-only> a valid test clock? (Node/V8, the same date parser Chromium uses)
+
+new Date("14:20:05") -> INVALID DATE
+new Date("14:40:00") -> INVALID DATE
+new Date("15:45:00") -> INVALID DATE
+new Date("14:19:58") -> INVALID DATE
+new Date("14:24:50") -> INVALID DATE
+new Date("19:10:00") -> INVALID DATE
+new Date("09:00:00") -> INVALID DATE
+new Date("2026-12-07T14:20:05") -> valid Mon Dec 07 2026 14:20:05 GMT+0800 (Malaysia Time)
+new Date("2026-12-11T19:10:00") -> valid Fri Dec 11 2026 19:10:00 GMT+0800 (Malaysia Time)
+
+# src/main.ts:30-35 (the app silently keeps the real clock when ?at is unparseable)
+const params = new URLSearchParams(window.location.search);
+let testOffset = 0;
+{
+  const atParam = params.get("at");
+  const parsed = atParam ? new Date(atParam).getTime() : Number.NaN;
+  // The test clock starts at that instant and then advances with the real clock.
+  if (!Number.isNaN(parsed)) testOffset = parsed - Date.now();
+
+# the ?at values named by contracts/sprint-01.md
+  23:- [ ] Given a saved event "Project Sync" at 14:30 with the 10-minute lead seeded before load by the slice preamble rule, and `?at=14:20:05`, when "I've switched" is activated, then the Switched card's `innerText` contains the sentence "Nice. You can close this tab." and the event name, and contains exactly **one** `HH:MM` occurrence — the `[data-role="moment-clock"]` reading "14:30" with its `[data-clock-label]` "was scheduled"; the event-name line carries no clock. The same counts hold at 1366x625 and at 390x760.
+  24:- [ ] Given the Now card (the same saved event at `?at=14:40:00`), the Passed card with repeat off (`?at=15:45:00`), and the Passed card with repeat on (a saved 18:00 event, Friday `?at=19:10:00`), then the number of `HH:MM` occurrences in each card's `innerText` is exactly: Now **1** (the clock block, label "was scheduled", and no clock in the event-name line); Passed with repeat off **1** (only the sentence "14:30 has already passed today.", no separate clock block, because the button already names "tomorrow"); Passed with repeat on **2** (the sentence, plus the clock block whose label names the day, "next Monday", so the second occurrence adds information rather than repeating the same expectation); and each card contains at most one `[data-role="moment-clock"]`.
+  35:- [ ] Given a saved event "Project Sync" at 14:30 with the 10-minute lead, seeded before load, and `?at=14:19:58`, when the page is sampled every 250 ms, then the card becomes the fired cue at 14:20:00 ± 2 s without a reload, the cue reads "Project Sync is in 10 minutes.", and the polite live region records exactly one mutation for the cue (slice C6, C14 and C24 regression).
+  38:- [ ] Given a fired cue for "Project Sync" at 14:30 with `?at=14:20:05`, when "5 more minutes" is activated and the page is then reloaded at `?at=14:24:50`, then the runway returns with the flag reading "5 min" and the stored lead 5, and the cue reappears at 14:25:00 ± 2 s reading "Project Sync is in 5 minutes", with zero live-region mutations in the 10 seconds before it (slice C9 regression).

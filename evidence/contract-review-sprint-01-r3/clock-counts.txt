@@ -1,0 +1,41 @@
+# check 2: the Passed card omits the clock block when repeat is off
+
+function passed(model: Model): string {
+  const showClock = model.nextLabel === "Use the next weekday";
+  return `
+    <section class="card moment-card" data-card aria-labelledby="passed-sentence">
+      <div class="moment-grid">
+        <div>
+          <p class="moment-sentence" id="passed-sentence">${escapeHtml(model.passedSentence)}</p>
+          <p class="moment-sub">${escapeHtml(model.name)}</p>
+          <div class="actions">
+            <button type="button" class="btn btn-primary" data-variant="primary" data-action="use-tomorrow">${model.nextLabel}</button>
+            <button type="button" class="btn btn-ghost" data-action="open-form">Choose another time</button>
+          </div>
+        </div>
+        ${
+          showClock
+            ? `<p class="moment-clock" data-role="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label" data-clock-label>${escapeHtml(model.clockLabel)}</span></p>`
+            : ""
+        }
+      </div>
+    </section>`;
+
+# clockLabel for each state (main.ts:183-195)
+    ? nextOccurrence(saved.time, now(), saved.repeatWeekdays)
+    : now();
+  const clockTarget = state.mode === "passed" ? nextTarget : state.target;
+  const clockLabel =
+    state.mode === "passed"
+      ? saved?.repeatWeekdays
+        ? `next ${weekdayName(nextTarget)}`
+        : "tomorrow"
+      : state.mode === "cue"
+        ? state.preview
+          ? "starts at"
+          : "today"
+        : "was scheduled";
+
+# moment-clock markup carried by Now / Switched (labels)
+        <p class="moment-clock" data-role="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label" data-clock-label>was scheduled</span></p>
+        <p class="moment-clock" data-role="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label" data-clock-label>was scheduled</span></p>

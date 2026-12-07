@@ -1,0 +1,18 @@
+# The form's primary button per state (src/view.ts)
+  const primaryLabel = pastError ? model.nextLabel : "Start the runway";
+      <div class="actions">
+        <button type="submit" class="btn btn-primary" data-variant="primary" data-action="${pastError ? "use-tomorrow" : "submit"}">${primaryLabel}</button>
+        <button type="button" class="btn btn-ghost" data-action="cancel">Cancel</button>
+      </div>
+
+# main.ts nextLabel (what pastError uses)
+    passedSentence: `${saved?.time ?? ""} has already passed today.`,
+    nextLabel: (state.mode === "form" ? state.form?.repeat : saved?.repeatWeekdays)
+      ? "Use the next weekday"
+      : "Use tomorrow",
+
+# contracts/sprint-01.md:27 names 'Start the runway' in the past-time error state
+- [ ] Given the form open at 1366x625 with the hint visible, in the plain state, the empty-name error state and the past-time error state, then "Start the runway" and "Cancel" are each fully inside the first viewport (slice C33 regression; this was slice round 1's first P1), and at 390x760 the same two buttons stay inside 760 px in both error states.
+
+# slice C33 (the fold regression this guards) is the plain form only
+- [x] Given a first-time visitor, when they activate "Use my own event", then the name field, time field, exactly three lead chips reading "5 min", "10 min" and "15 min" with 10 selected by default, "Start the runway" and "Cancel" are all inside the first viewport at 1366x625 and at 390x760, and from that click to a running runway with the evaluator's own event takes at most 30 seconds and at most 1 wrong click, recorded in the report.

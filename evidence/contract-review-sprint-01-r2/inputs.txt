@@ -1,0 +1,33 @@
+# inputs (contract review sprint-01 round 2)
+2026-12-07T19:43:54+08:00
+HEAD 2925534ac97fdb02a2f43ee1ea13d075e3413447 stage 3: approve vertical slice and advance to stage 4
+--- git status
+ M evaluation/bugs.md
+ M evidence/explore/latest.json
+ M project/claims.md
+ M scripts/browser/slice-check.mjs
+ M src/styles/app.css
+ M src/view.ts
+?? README.md
+?? contracts/sprint-01.md
+?? evaluation/contract-review-sprint-01.md
+?? evidence/contract-review-sprint-01-r2/
+?? evidence/contract-review-sprint-01/
+?? evidence/sprint-01/
+?? scripts/browser/evidence/
+--- sha256 + lines
+31d8dc03a9fa575b  53  contracts/sprint-01.md
+786c887356397602  67  contracts/slice.md
+9aa60e3673801096  70  design/ux-contract.md
+022d49d2632b84d3  59  design/direction.md
+b1aeac911fd44cac  84  project/spec.md
+3adb5715ec308954  19  project/brief.md
+c9dd316cdaa47015  45  project/config.json
+34f308da3c43b403  93  README.md
+450c8cbb662d862a  20  project/claims.md
+2b9005552263a116  522  src/main.ts
+a946b67d58d64d72  283  src/view.ts
+58c7323dd563aaf5  791  src/styles/app.css
+865cf8ab9bbca3fb  748  scripts/gate.py
+244b9eeb993307dc  281  scripts/audit_claims.py
+284bf8af49976512  233  scripts/browser/probe.mjs

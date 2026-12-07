@@ -573,35 +573,63 @@ input[type="time"]:focus-within {
 .switch input[type="checkbox"] {
   appearance: none;
   -webkit-appearance: none;
+  position: relative;
   flex: none;
   width: 44px;
   height: 44px;
   margin: 0;
-  display: grid;
-  place-content: center;
-  border: 1px solid var(--border-strong);
-  border-radius: 12px;
-  background: var(--bg-surface);
+  border: 0;
+  background: transparent;
   cursor: pointer;
 }
 
 .switch input[type="checkbox"]::before {
   content: "";
-  width: 16px;
-  height: 16px;
-  transform: scale(0);
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  transform: translate(-50%, -50%);
+  border: 1px solid var(--text-muted);
+  border-radius: 5px;
+  background: var(--bg-surface);
+}
+
+.switch input[type="checkbox"]::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  transform: translate(-50%, -50%) scale(0);
   transition: transform var(--dur-quick) var(--ease-out);
-  box-shadow: inset 1em 1em var(--accent-primary);
+  background: var(--accent-primary);
   clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
 }
 
-.switch input[type="checkbox"]:checked {
+.switch input[type="checkbox"]:checked::before {
   border-color: var(--accent-primary);
   background: var(--accent-soft);
 }
 
-.switch input[type="checkbox"]:checked::before {
-  transform: scale(1);
+.switch input[type="checkbox"]:checked::after {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.switch input[type="checkbox"]:focus-visible {
+  outline: none;
+}
+
+.switch input[type="checkbox"]:focus-visible::before {
+  box-shadow: 0 0 0 3px var(--focus-ring), 0 0 0 5px var(--bg-surface);
+}
+
+.field-hint {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  font-size: var(--text-xs);
 }
 
 .field-error {
@@ -643,6 +671,11 @@ input[type="time"]:focus-within {
 /* ---------------------------------------------------------------- mobile */
 
 @media (max-width: 640px) {
+  .field-hint {
+    margin-top: 4px;
+    line-height: 1.35;
+  }
+
   .page-header,
   .page-main,
   .page-footer {
@@ -664,7 +697,11 @@ input[type="time"]:focus-within {
   }
 
   .field {
-    margin-bottom: 10px;
+    margin-bottom: 6px;
+  }
+
+  .switch-row {
+    margin: 0 0 var(--space-2);
   }
 
   .event-name {

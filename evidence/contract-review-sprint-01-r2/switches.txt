@@ -1,0 +1,73 @@
+# the drawn box is the input's ::before (src/styles/app.css)
+.switch input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  position: relative;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.switch input[type="checkbox"]::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  transform: translate(-50%, -50%);
+  border: 1px solid var(--text-muted);
+  border-radius: 5px;
+  background: var(--bg-surface);
+}
+
+.switch input[type="checkbox"]::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  transform: translate(-50%, -50%) scale(0);
+  transition: transform var(--dur-quick) var(--ease-out);
+  background: var(--accent-primary);
+  clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+}
+
+.switch input[type="checkbox"]:checked::before {
+  border-color: var(--accent-primary);
+  background: var(--accent-soft);
+}
+
+.switch input[type="checkbox"]:checked::after {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.switch input[type="checkbox"]:focus-visible {
+  outline: none;
+}
+
+.switch input[type="checkbox"]:focus-visible::before {
+  box-shadow: 0 0 0 3px var(--focus-ring), 0 0 0 5px var(--bg-surface);
+}
+
+.field-hint {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+
+# box-sizing is border-box for pseudo-elements (app.css 1-5), so getComputedStyle(input,'::before').width returns the 20px border-box
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+# the focus indicator lives on ::before via :focus-visible, NOT on the input's outline
+  .switch input:focus-visible { outline: none } -> .switch input:focus-visible::before { box-shadow: ... }
+
+# non-text contrast (see contrast.txt): unchecked border #5B6662 = 5.96:1 on white; checked border/tick #0F6B63 = 6.36:1 on white, 5.17:1 on the #DCEBE6 fill

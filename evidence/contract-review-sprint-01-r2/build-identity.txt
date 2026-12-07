@@ -1,0 +1,42 @@
+# sprint-01 check line 40: build identity
+- [ ] Given the deployed URL and a clean checkout of the sprint's deploy commit (`git archive HEAD` unpacked into a temporary directory, built with `n
+pm ci && npm run build`), when the evaluator fetches the `<script src>` and `<link rel=stylesheet>` assets the live page names, then the deployed asse
+t filenames equal the local `dist/assets/` filenames and the sha256 of each fetched file equals the sha256 of the matching local file; the evaluator r
+ecords the deploy commit sha, both file lists and both hashes. `repo_url` is empty in this sprint: the public source link is a Stage 7 artifact and is
+ not claimed here.
+
+# repo_url is empty and there is no git remote
+44:  "repo_url": ""
+(no output above = no remotes)
+
+# tracked build inputs exist in HEAD, so git archive HEAD + npm ci is executable
+index.html
+package-lock.json
+package.json
+src/main.ts
+src/store.ts
+src/styles/app.css
+src/styles/tokens.css
+src/time.test.ts
+src/time.ts
+src/view.ts
+tsconfig.json
+vercel.json
+vite.config.ts
+
+# working tree is dirty today, so 'git archive HEAD' would build a different tree than the deployed sprint build
+ M project/claims.md
+ M src/styles/app.css
+ M src/view.ts
+?? README.md
+
+# gate5 already owns the fresh-clone test on HEAD (so sprint-01 should not duplicate it)
+585:        fc = json.loads(read(p("evidence", "fresh-clone.json"), "{}") or "{}")
+586-    except json.JSONDecodeError:
+587-        pass
+588-    head = run("git rev-parse HEAD")[1].strip()
+589:    g.check(fc.get("status") == "ok", "fresh-clone test passed", "run scripts/fresh_clone_test.sh")
+590:    g.check(fc.get("commit") == head and bool(head), "fresh-clone test ran on the current commit", f"tested {fc.get('commit', 'none')[:8]}, HEAD is {head[:8]}")
+591-    if config().get("processes_user_input"):
+592-        fx = read(p("evaluation", "fixtures.md"))
+593-        n = len(re.findall(r"^\s*(?:[-*]|\d+\.)\s*\*?\*?case", fx, re.M | re.I))

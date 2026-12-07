@@ -1,0 +1,18 @@
+# gate 4 scans every contracts/*.md for open boxes
+    for c in contracts:
+        stem = c[:-3]
+        mine = [e for e in evs if e["contract"] == stem]
+        if g.check(bool(mine), f"contract '{stem}' has an evaluation", "not evaluated yet"):
+            eval_passes(g, mine[-1], f"contract '{stem}'")
+        txt = read(p("contracts", c))
+        open_boxes = re.findall(r"^\s*- \[ \] .+", txt, re.M)
+        g.check(not open_boxes, f"contract '{stem}' has no unchecked items", f"{len(open_boxes)} open: {open_boxes[:2]}")
+
+# the box the contract names: contracts/slice.md line 36
+- [ ] Given the page open and visible with `?at=` 20 seconds before a lead instant, when the page is hidden for 90 seconds by focusing a second tab (`document.hidden === true` confirmed), then focused
+
+# open boxes today
+contracts/slice.md       1 open
+contracts/sprint-01.md   22 open
+
+# the sprint's PASS carrier must be a product evaluation with contract 'sprint-01'

@@ -1,0 +1,12 @@
+# every ?at= value in contracts/sprint-01.md, and whether new Date() accepts it
+INVALID  
+VALID    2026-12-07T09:00:00  -> Mon Dec 07 2026 09:00:00
+VALID    2026-12-07T14:19:58  -> Mon Dec 07 2026 14:19:58
+VALID    2026-12-07T14:20:05  -> Mon Dec 07 2026 14:20:05
+VALID    2026-12-07T14:24:50  -> Mon Dec 07 2026 14:24:50
+VALID    2026-12-07T14:40:00  -> Mon Dec 07 2026 14:40:00
+VALID    2026-12-07T15:45:00  -> Mon Dec 07 2026 15:45:00
+VALID    2026-12-11T19:10:00  -> Fri Dec 11 2026 19:10:00
+
+# time-only values left anywhere in the file (must be none):
+  none

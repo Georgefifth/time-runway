@@ -1,0 +1,11 @@
+# Reviewed inputs (contract review sprint-01)
+# generated 2026-12-07T11:41:07Z
+# git HEAD: 2925534ac97fdb02a2f43ee1ea13d075e3413447
+
+contracts/sprint-01.md       6c243cb93bf4c22c47648460b07c2de3a9b03fb986af0f8129ba74ab9fa4c8a3  42 lines
+contracts/slice.md           786c887356397602e1ddb8cb8ab9794ebe1babdf67ee442529bfbb9cba9424b6  67 lines
+design/ux-contract.md        9aa60e3673801096f1cdda083b9357d042d0f8b83b56444a7e6c88ea70f1513c  70 lines
+design/direction.md          022d49d2632b84d33c3437ec2946d7021d7e0b920015eb90b4549dccedbec9d0  59 lines
+project/spec.md              b1aeac911fd44cac7d53ace029660390d495c1e52d8a02ecdcb2c4ee62c17e42  84 lines
+project/brief.md             3adb5715ec3089547b71ccd36ea4dd7d94d2ed1918e9618983b4b470652e8ca3  19 lines
+project/config.json          c9dd316cdaa470152f6cdb6bd3221430714fedede8ac66b1df0b42f275811727  45 lines

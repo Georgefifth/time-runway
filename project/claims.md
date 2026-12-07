@@ -8,3 +8,13 @@ Kind is one of: `cmd` (command that must exit 0), `file` (path that must exist),
 
 | Claim (exactly as written in public copy) | Evidence | Kind |
 |---|---|---|
+| Live at https://hack4service-neurohack.vercel.app | https://hack4service-neurohack.vercel.app | url |
+| Runs locally on http://localhost:5188 with a strict port | vite.config.ts | file |
+| Static single-page app built with Vite and TypeScript, no UI framework | npm run build | cmd |
+| Unit tests cover the clock maths and time formatting | npm test | cmd |
+| TypeScript strict-mode type check passes | npm run typecheck | cmd |
+| The page makes zero third-party requests at runtime and bundles its fonts | evidence/eval/slice-r3/network.json | file |
+| The clock, cue and chime are computed from the device clock, and the bundled sample is labelled "Example" | src/main.ts | file |
+| The background-tab case was not observed in headless Chromium; the throttled-recovery path was checked instead | evidence/slice/notes.md | file |
+| The deployed build passes the browser probe with no console errors and no mobile overflow | evidence/probe/latest.json | file |
+| MIT license at the repository root | LICENSE | file |

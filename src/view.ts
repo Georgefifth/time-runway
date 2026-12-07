@@ -157,8 +157,9 @@ function form(model: Model): string {
         <div class="field">
           <label for="event-time-input">Time it starts</label>
           <input id="event-time-input" name="time" type="time" required
-            aria-describedby="${timeError ? "time-error" : ""}" ${timeError ? 'aria-invalid="true"' : ""}
+            aria-describedby="${timeError ? "time-error " : ""}time-hint" ${timeError ? 'aria-invalid="true"' : ""}
             value="${escapeHtml(f.time)}">
+          <p class="field-hint" id="time-hint">Your browser may show this field as AM/PM; the runway prints 24-hour time.</p>
           ${timeError ? `<p class="field-error" id="time-error">${escapeHtml(timeError)}</p>` : ""}
         </div>
       </div>
@@ -196,7 +197,7 @@ function cue(model: Model): string {
           ${preview ? `<p class="preview-note">This is a preview.</p>` : ""}
           <div class="actions">${controls}</div>
         </div>
-        <p class="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label">${escapeHtml(model.clockLabel)}</span></p>
+        <p class="moment-clock" data-role="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label" data-clock-label>${escapeHtml(model.clockLabel)}</span></p>
       </div>
     </section>`;
 }
@@ -212,12 +213,13 @@ function nowView(model: Model): string {
             <button type="button" class="btn btn-primary" data-variant="primary" data-action="next">Set the next event</button>
           </div>
         </div>
-        <p class="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label">was scheduled</span></p>
+        <p class="moment-clock" data-role="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label" data-clock-label>was scheduled</span></p>
       </div>
     </section>`;
 }
 
 function passed(model: Model): string {
+  const showClock = model.nextLabel === "Use the next weekday";
   return `
     <section class="card moment-card" data-card aria-labelledby="passed-sentence">
       <div class="moment-grid">
@@ -229,7 +231,11 @@ function passed(model: Model): string {
             <button type="button" class="btn btn-ghost" data-action="open-form">Choose another time</button>
           </div>
         </div>
-        <p class="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label">${escapeHtml(model.clockLabel)}</span></p>
+        ${
+          showClock
+            ? `<p class="moment-clock" data-role="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label" data-clock-label>${escapeHtml(model.clockLabel)}</span></p>`
+            : ""
+        }
       </div>
     </section>`;
 }
@@ -240,12 +246,12 @@ function switched(model: Model): string {
       <div class="moment-grid">
         <div>
           <p class="moment-sentence" id="switched-sentence">Nice. You can close this tab.</p>
-          <p class="moment-sub">${escapeHtml(model.name)} · ${escapeHtml(model.timeLabel)}</p>
+          <p class="moment-sub">${escapeHtml(model.name)}</p>
           <div class="actions">
             <button type="button" class="btn btn-primary" data-variant="primary" data-action="next">Set the next event</button>
           </div>
         </div>
-        <p class="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label">was scheduled</span></p>
+        <p class="moment-clock" data-role="moment-clock" aria-hidden="true">${escapeHtml(model.clockTime)}<span class="moment-clock-label" data-clock-label>was scheduled</span></p>
       </div>
     </section>`;
 }

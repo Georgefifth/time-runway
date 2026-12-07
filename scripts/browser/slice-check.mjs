@@ -260,7 +260,7 @@ const saved = (over = {}) => ({
   const err = await page.textContent("#time-error");
   check("C20 past error", err === "08:55 has already passed today.", err ?? "");
   check("C20 aria invalid", (await page.getAttribute("#event-time-input", "aria-invalid")) === "true");
-  check("C20 describedby", (await page.getAttribute("#event-time-input", "aria-describedby")) === "time-error");
+  check("C20 describedby", ((await page.getAttribute("#event-time-input", "aria-describedby")) || "").split(/\s+/).includes("time-error"));
   check("C20 primary use tomorrow", (await page.textContent('[data-variant="primary"]')) === "Use tomorrow");
   check("C20 name kept", (await page.inputValue("#event-name-input")) === "Project Sync");
   check("C20 nothing saved", (await page.evaluate((k) => localStorage.getItem(k), KEY)) === null);

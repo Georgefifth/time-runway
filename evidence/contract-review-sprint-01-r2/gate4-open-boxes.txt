@@ -1,0 +1,30 @@
+# scripts/gate.py gate4(): every file in contracts/ must have zero '- [ ]' lines
+556-    for c in contracts:
+557-        stem = c[:-3]
+558-        mine = [e for e in evs if e["contract"] == stem]
+559-        if g.check(bool(mine), f"contract '{stem}' has an evaluation", "not evaluated yet"):
+560-            eval_passes(g, mine[-1], f"contract '{stem}'")
+561-        txt = read(p("contracts", c))
+562:        open_boxes = re.findall(r"^\s*- \[ \] .+", txt, re.M)
+563:        g.check(not open_boxes, f"contract '{stem}' has no unchecked items", f"{len(open_boxes)} open: {open_boxes[:2]}")
+564-    code_quality(g)
+565-    probe_live(g)
+
+# open boxes per contract file (today)
+contracts/slice.md       1 open
+contracts/sprint-01.md   22 open
+
+# gate4 also requires an evaluation of contract 'sprint-01' that PASSes MIN_SCORES={function,clarity,truth>=4; design,originality,craft>=3} with p0=p1=0
+MIN_SCORES = {"function": 4, "clarity": 4, "truth": 4, "design": 3, "originality": 3, "craft": 3}
+
+
+def eval_passes(g, ev, label):
+    ok = ev["verdict"] == "PASS"
+    g.check(ok, f"{label}: evaluator verdict is PASS", f"{ev['file']} says '{ev['verdict'] or 'missing'}'")
+    low = {k: ev["scores"].get(k, 0) for k, v in MIN_SCORES.items() if ev["scores"].get(k, 0) < v}
+    g.check(not low, f"{label}: scores meet thresholds {MIN_SCORES}", f"below threshold: {low}")
+    g.check(ev["p0"] == 0 and ev["p1"] == 0, f"{label}: zero open P0/P1 bugs", f"p0={ev['p0']} p1={ev['p1']}")
+    g.check(len(ev["evidence"]) >= 3, f"{label}: report cites at least 3 existing evidence files", f"found {len(ev['evidence'])}")
+
+# the sprint's own line 52 fallback
+- The C18 background-tab precondition is not re-specified here. It is closed by the observation line above. If no browser with a display can be reached during this sprint, that is a human decision to record in `STATE.md` and `evaluation/bugs.md` (the README keeps its "Honest limits" sentence); the builder may not tick or delete the slice line quietly.
