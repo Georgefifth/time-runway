@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Time Runway — submission thumbnail</title>
+<style>
+  @font-face { font-family: "Atkinson Next"; src: url("../../demo/remotion/public/fonts/atkinson-400.woff2") format("woff2"); font-weight: 400; }
+  @font-face { font-family: "Atkinson Next"; src: url("../../demo/remotion/public/fonts/atkinson-700.woff2") format("woff2"); font-weight: 700; }
+  @font-face { font-family: "Atkinson Mono"; src: url("../../demo/remotion/public/fonts/atkinson-mono-500.woff2") format("woff2"); font-weight: 500; }
+
+  :root {
+    --bg-canvas: #f2f1eb;
+    --bg-surface: #ffffff;
+    --bg-sunken: #f7f6f1;
+    --bg-cue: #fbf1de;
+    --text-primary: #17211f;
+    --text-muted: #5b6662;
+    --border-subtle: #dddace;
+    --border-strong: #b9b6a8;
+    --accent-primary: #0f6b63;
+    --accent-soft: #dcebe6;
+    --cue-ink: #8a5510;
+    --cue-line: #e6c68f;
+    --shadow-3: 0 18px 48px rgba(23, 33, 31, 0.10);
+    --radius-lg: 24px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1800px; height: 1200px; }
+  body {
+    background: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: "Atkinson Next", Georgia, serif;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 88px;
+    padding: 120px 112px;
+    overflow: hidden;
+  }
+
+  .brand { display: flex; align-items: center; gap: 18px; margin-bottom: 64px; }
+  .brand-mark {
+    width: 64px; height: 64px; border-radius: 50%;
+    background: var(--accent-primary); color: #fff;
+    display: grid; place-items: center;
+  }
+  .brand-name { font-weight: 700; font-size: 40px; letter-spacing: -0.01em; }
+
+  h1 { font-size: 92px; line-height: 1.02; letter-spacing: -0.025em; font-weight: 700; max-width: 13ch; }
+  .promise { margin-top: 40px; font-size: 34px; line-height: 1.35; color: var(--text-muted); max-width: 24ch; }
+  .ethics { margin-top: 56px; font-size: 25px; color: var(--text-muted); font-family: "Atkinson Mono", monospace; letter-spacing: 0.01em; }
+
+  .card {
+    background: var(--bg-surface);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-3);
+    padding: 64px 64px 56px;
+    width: 100%;
+  }
+  .event-line { display: flex; align-items: baseline; gap: 12px; font-size: 34px; font-weight: 700; }
+  .event-line .time { font-family: "Atkinson Mono", monospace; font-weight: 500; color: var(--text-muted); font-size: 26px; }
+  .figure { margin-top: 20px; display: block; }
+  .figure .big { display: block; font-family: "Atkinson Mono", monospace; font-weight: 500; font-size: 112px; letter-spacing: -0.03em; line-height: 1; white-space: nowrap; }
+  .figure .caption { display: block; margin-top: 12px; font-size: 26px; color: var(--text-muted); }
+
+  .band-wrap { margin-top: 76px; }
+  .band {
+    position: relative; height: 44px; border-radius: 10px;
+    background: var(--bg-sunken);
+    border: 1px solid var(--border-strong);
+    overflow: visible;
+  }
+  .band-fill { position: absolute; inset: 0; width: 34%; border-radius: 9px 0 0 9px; background: var(--accent-soft); }
+  .now-marker { position: absolute; top: -10px; bottom: -10px; left: 34%; width: 3px; background: var(--text-primary); }
+  .now-pill {
+    position: absolute; top: 50%; left: 0; transform: translate(-30%, -50%);
+    background: #fff; border: 1px solid var(--border-strong);
+    font-family: "Atkinson Mono", monospace; font-size: 20px;
+    padding: 6px 14px; border-radius: 8px;
+  }
+  .lead-flag { position: absolute; left: 74%; top: -58px; border-left: 3px dashed var(--cue-line); height: 60px; }
+  .flag-pill {
+    position: absolute; left: -38px; top: -44px;
+    background: var(--bg-cue); color: var(--cue-ink);
+    border: 1px solid var(--cue-line);
+    font-family: "Atkinson Mono", monospace; font-size: 20px;
+    padding: 6px 14px; border-radius: 8px; white-space: nowrap;
+  }
+  .band-times { margin-top: 16px; display: flex; justify-content: space-between; font-family: "Atkinson Mono", monospace; font-size: 20px; color: var(--text-muted); }
+
+  .cue-note {
+    margin-top: 40px; border-radius: 16px; background: var(--bg-cue);
+    color: var(--cue-ink); border: 1px solid var(--cue-line);
+    padding: 24px 28px; font-size: 25px; font-weight: 700;
+  }
+  .cue-note span { display: block; margin-top: 6px; font-weight: 400; font-size: 21px; }
+</style>
+</head>
+<body>
+  <div>
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path>
+        </svg>
+      </div>
+      <span class="brand-name">Time Runway</span>
+    </div>
+    <h1>See how long until your next event.</h1>
+    <p class="promise">One calm cue to get ready. No account, no calendar access.</p>
+    <p class="ethics">No account. Nothing leaves this browser.</p>
+  </div>
+
+  <div class="card" aria-hidden="true">
+    <div class="event-line"><span>Standup</span><span class="time">· 10:00</span></div>
+    <div class="figure"><span class="big">12 min</span><span class="caption">left until Standup</span></div>
+    <div class="band-wrap">
+      <div class="band">
+        <div class="band-fill"></div>
+        <div class="now-marker"><span class="now-pill">Now</span></div>
+        <div class="lead-flag"><span class="flag-pill">10 min</span></div>
+      </div>
+      <div class="band-times"><span>09:48</span><span>10:00</span></div>
+    </div>
+    <div class="cue-note">Standup is in 10 minutes.<span>Finish the sentence, then close the tab.</span></div>
+  </div>
+</body>
+</html>

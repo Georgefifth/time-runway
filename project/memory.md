@@ -26,3 +26,13 @@ Durable facts a fresh session needs. Read at session start. Keep it short and cu
 - `python3 scripts/gate.py 0`
 - `python3 scripts/gate.py 1`
 - `opencode --standalone run --model fireworks/nexus --auto --archived "<review prompt>"` (independent idea review; it writes `evaluation/idea-cross-check.md`)
+- `node scripts/browser/submission-shots.mjs` (captures the six gallery images from the live app into `submission/assets/`)
+- `node /tmp/opencode/render-thumb.mjs`-style render of `submission/assets-src/thumbnail.html` → `submission/assets/thumbnail.png` (1800x1200)
+
+## Stage 7 facts
+- Public repo: `https://github.com/Georgefifth/time-runway` (`Georgefifth/time-runway` was free; pushed master, `origin` set). `project/config.json` `repo_url` points at it. `gh repo view` on a missing repo prints a GraphQL error; check before creating.
+- Secret scan: zero `.env`/keys/tokens in the working tree and in all 33 commits before the public push (only env-var names and secret-detection regexes matched).
+- `scripts/browser/submission-shots.mjs` must `await` every screenshot before closing its context; the first version pushed promises and crashed with "Target page closed".
+- Thumbnail is generated HTML→PNG (`submission/assets-src/thumbnail.html`), not a crop; fonts come from `demo/remotion/public/fonts/`.
+- `scripts/audit_claims.py` skips `scripts/`, so a technology whose only manifest lives in `scripts/browser/package.json` (Playwright) cannot be named in public copy. Public copy says "automated browser probes in `scripts/browser/`" instead.
+- Gate 7 exits 10 while `submission/fields.md` contains exactly one `TODO(human)` (the YouTube URL) and `human_submitted: no`. Both are human-only; never set `human_submitted: yes`.

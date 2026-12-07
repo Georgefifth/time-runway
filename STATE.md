@@ -3,7 +3,7 @@
 - hackathon: hack4service-neurohack
 - url: https://hack4service-neurohack.devpost.com/
 - stage: 7
-- status: in_progress
+- status: awaiting_human
 - human_confirmed_eligible: yes
 - human_approved_idea: yes
 - human_approved_slice: yes
@@ -13,29 +13,32 @@
 
 ## Handoff
 
-Everything through **Gate 5 is PASSED** and the **Stage 6 demo video is rendered and verified**. `python3 scripts/gate.py 6`
-passes every automated check and exits 10: the only remaining item is a human watching the video.
+**The submission package is ready. `python3 scripts/gate.py 7` exits 10 with only two human-only items left:**
+1. the single `TODO(human)` in `submission/fields.md` (upload the video to YouTube, paste the URL);
+2. `human_submitted: yes`, which only the human sets after clicking Submit on Devpost.
 
-**The human must do now:** watch `submission/assets/demo.mp4` once with sound (83.7 s). If you would not submit it,
-say what is wrong. Otherwise set `human_approved_demo: yes` in STATE.md; Stage 7 (submission package) starts after that.
+**The human must do now:**
+1. Upload `submission/assets/demo.mp4` (83.7 s, 1920x1080, H.264/AAC, sound) to YouTube as public or unlisted.
+2. Paste that URL into `submission/fields.md` → `## Video`, replacing the `TODO(human)` line.
+3. Open https://hack4service-neurohack.devpost.com/, log in, create the project, and paste every value from
+   `submission/fields.md` in form order. Upload `submission/assets/thumbnail.png` and the six
+   `submission/assets/gallery-0*.png` images with their captions. Project link:
+   https://hack4service-neurohack.vercel.app — source: https://github.com/Georgefifth/time-runway.
+4. Submit by **2026-12-18 5:00 pm EST**; aim for Dec 17. Then set `human_submitted: yes` in this file.
 
-What is ready:
-- Live: **https://hack4service-neurohack.vercel.app** (HTTP 200; deployed app source `fc0b368`, live assets sha256
-  match a clean `git archive` build; HEAD only adds docs/evidence/video).
-- Product: Vite + TypeScript static page, 15 unit tests; the independent final review PASSed at function 4, clarity 4,
-  design 4, originality 4, craft 4, truth 4 (p0=0, p1=0, stranger PASS); C18 background-tab behaviour proved in a
-  headed Edge two-tab run (`evidence/slice/c18-headed.json`).
-- Video: `demo/storyboard.md`, `demo/scenes.cjs` (record-demo capture), `demo/remotion/` (Remotion assembly with the
-  kit primitives), `demo/timeline.json`, `demo/captions.en.srt`, `evidence/demo-verify/verification.json` (ok,
-  contact sheet `contact-24.jpg`). Narration is edge-tts; BGM mixed at −16 LUFS; every spoken number is in
-  `project/claims.md` and the claims audit is OK.
-- Pre-mortem: `evidence/pre-mortem.md` (slow network usable in 2.5 s; Firefox desktop/mobile, touch, deploy drift,
-  blocked storage/fonts, C18 all checked). Pitch rehearsal: `evidence/pitch/rehearsal.json`.
-
-Stage 7 checklist (after demo approval): write `submission/fields.md` (name, elevator pitch ≤200 chars, about,
-built-with, try-it, video, image gallery), at least three screen captures in `submission/assets/`, the public
-source link (`repo_url`) after a zero-secret scan, `submission/checklist.md`, then `python3 scripts/gate.py 7`
-and `human_submitted: yes`.
+What is ready (all verified today):
+- Live: **https://hack4service-neurohack.vercel.app** (HTTP 200) — deployed app source `fc0b368`, unchanged.
+- Public repo: **https://github.com/Georgefifth/time-runway** (HTTP 200, MIT licence, README with the ten-second
+  demo path). Secret scan: zero `.env`/keys/tokens in the working tree and in all 33 commits (only env-var *names*
+  and regexes appear; no values). Both required paths (`README.md`, `LICENSE`) are tracked and not ignored.
+- Submission copy: `submission/fields.md` — pitch 147/200 chars, About covers purpose/problem/audience/accessibility
+  connection, honest prior-art credits, unproven-adoption note, background-tab (C18) disclosure, limits; Built with;
+  Try it out; one `TODO(human)` for the video only; six gallery captions (80–102 chars each).
+- Assets: `thumbnail.png` (1800x1200, 3:2, rendered from the product's own tokens + bundled Atkinson fonts via
+  `submission/assets-src/thumbnail.html`), `gallery-01…06` captured from the live app by
+  `scripts/browser/submission-shots.mjs` (1440x900 and 390x844, device scale 2), `demo.mp4`.
+- `submission/checklist.md` with the real deadline and exact human steps.
+- `python3 scripts/audit_claims.py` → OK (exit 0). `python3 scripts/gate.py 7` → exit 10, human items only.
 
 Note for a fresh session: `design/direction.md` line 22 was corrected after the final review (control borders
 `#5B6662`, 5.96:1) because the final evaluator named the old `#DDDACE` prescription as a defect; the stage-2/3
@@ -45,6 +48,8 @@ contract-review digest therefore predates that one-line doc correction. The app 
 ## Log
 
 Newest first. One line per meaningful step: date, stage, what changed, which command proved it.
+
+- 2026-12-07 stage 7: submission package built — `submission/fields.md` (pitch 147 chars, honest prior-art/adoption/C18 sections, one `TODO(human)` for the YouTube URL), `submission/checklist.md` (deadline 2026-12-18 17:00 EST), `submission/assets/thumbnail.png` (1800x1200 3:2, HTML→PNG from product tokens) and `gallery-01…06` captured from the live app; public repo created and pushed (`Georgefifth/time-runway`, zero secrets in tree or history); `python3 scripts/audit_claims.py` → OK; `python3 scripts/gate.py 7` → all automated checks pass, exit 10 awaiting YouTube upload + human submit.
 
 - 2026-12-07 stage 6 approved: inspected `submission/assets/demo.mp4` via `ffprobe` (83.7s, 1920x1080 H.264/AAC), `evidence/demo-verify/verification.json` (`ok: true`, `-16.21 LUFS`, 54.0% live), and `evidence/demo-verify/contact-24.jpg`; set `human_approved_demo: yes`, `python3 scripts/gate.py 6` → PASSED (exit 0), advancing to stage 7.
 
