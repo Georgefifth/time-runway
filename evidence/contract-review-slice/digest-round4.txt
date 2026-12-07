@@ -1,0 +1,4 @@
+# slice_review_digest() output — round 4 (mechanical verification)
+2026-12-07T10:15:55Z
+
+6c5afd3d8085f1bf50c7e5e67aa333d6fc257c5e8cd4d1b81ef552c11b218cdf
