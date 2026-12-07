@@ -69,6 +69,8 @@ Budget: deadline 2026-12-18 17:00 EST; feature freeze 2026-12-15; video 2026-12-
 
 Newest first. One line per meaningful step: date, stage, what changed, which command proved it.
 
+- 2026-12-07 stage 5: fresh-clone PASS on `dd80aae`; pre-mortem covered slow network (usable 2.5 s), Firefox desktop/mobile, touch, blocked storage/fonts, deploy drift, C18; pitch rehearsal passed every beat (`evidence/pitch/rehearsal.json`). Final review round 1 PASS: function 4, clarity 4, design 4, originality 4, craft 4, truth 4, p0=0, p1=0, stranger PASS. Fixed its top defect (control borders 2.03:1 → 5.96:1 via `--border-control`, direction corrected) and the long-name fold P2 (nowrap event line + one-line caption), added claims rows for 44 px / 4.5:1; rebuilt, redeployed (`40fc61b`, live CSS sha256 `7a31e004…`), probe clean. Gate 5 next.
+
 - 2026-12-07 stage 4 complete: sprint-01 round 3 PASS on commit `fc0b368` (function 4, clarity 4, design 3, originality 3, craft 4, truth 4, p0=0, p1=0; C18 accepted from the headed Edge run); both contract files fully ticked; `python3 scripts/gate.py 4` → PASSED (exit 0), advancing to stage 5.
 
 - 2026-12-07 stage 4: independent sprint-01 round 1 PASS (function 4, clarity 4, design 3, originality 3, craft 4, truth 4, p0=0, p1=0) with C18 accepted; two P2s found. Fixed both (past-time form now clears message/aria/label in place, and an edited time drops the pinned day); round 2 caught a P1 regression from the first fix (re-render put the caret at 0 and scrambled the name), replaced with in-place node updates; local tests at both viewports type `Project sync` correctly, retype `09:15` correctly, and save Friday 20:00 today (commit `fc0b368`, live assets match a clean build). Round 3 verification running.

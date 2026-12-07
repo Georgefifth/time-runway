@@ -1,13 +1,13 @@
 {
-  "commit": "fc0b3687c0ea7a95c604a738054e1ac59570f0f9",
+  "commit": "40fc61bfb84e0774f0e50d5ad0952aa353fc393e",
   "live_url": "https://hack4service-neurohack.vercel.app",
   "live_assets": {
-    "assets/index-CXzgXTt2.js": "0e3c6976fc982f2eff5da435993b081f1a766e1091dcc6e7a3c86b5e80747b6f",
-    "assets/index-DgTfm_Lj.css": "891d4f207278d1fa67c5d0b1abcb80a6672831cf939b13f744e404aeaa47de36"
+    "assets/index-DkwzNoyQ.js": "0e3c6976fc982f2eff5da435993b081f1a766e1091dcc6e7a3c86b5e80747b6f",
+    "assets/index-Gde8qcbM.css": "7a31e00417bd6d80b709ee5ed8418cfc4dd6adb91810b37238a129bed1c37c7f"
   },
   "clean_checkout_assets": {
-    "assets/index-CXzgXTt2.js": "0e3c6976fc982f2eff5da435993b081f1a766e1091dcc6e7a3c86b5e80747b6f",
-    "assets/index-DgTfm_Lj.css": "891d4f207278d1fa67c5d0b1abcb80a6672831cf939b13f744e404aeaa47de36"
+    "assets/index-DkwzNoyQ.js": "0e3c6976fc982f2eff5da435993b081f1a766e1091dcc6e7a3c86b5e80747b6f",
+    "assets/index-Gde8qcbM.css": "7a31e00417bd6d80b709ee5ed8418cfc4dd6adb91810b37238a129bed1c37c7f"
   },
   "match": true,
   "method": "git archive HEAD; npm ci; npm run build; compare asset filenames and sha256 with live"
