@@ -1,0 +1,60 @@
+{
+  "log": [
+    {
+      "t": 0.3,
+      "n": "open",
+      "d": "See how long until your next event."
+    },
+    {
+      "t": 5.3,
+      "n": "5 s look",
+      "d": ""
+    },
+    {
+      "t": 5.3,
+      "n": "tab1",
+      "d": "BUTTON Preview the 10-minute cue"
+    },
+    {
+      "t": 5.3,
+      "n": "tab2",
+      "d": "BUTTON Use my own event"
+    },
+    {
+      "t": 5.6,
+      "n": "enter -> form",
+      "d": "form focus=event-name-input"
+    },
+    {
+      "t": 5.6,
+      "n": "typed name",
+      "d": ""
+    },
+    {
+      "t": 5.6,
+      "n": "tab -> ",
+      "d": "INPUT event-time-input"
+    },
+    {
+      "t": 5.6,
+      "n": "typed time",
+      "d": "14:30"
+    },
+    {
+      "t": 5.6,
+      "n": "tabbed to start",
+      "d": "[\"INPUT 14:30\",\"BUTTON 5 min\",\"BUTTON 10 min\",\"BUTTON 15 min\",\"INPUT on\",\"INPUT on\",\"BUTTON Start the runway\"]"
+    },
+    {
+      "t": 5.9,
+      "n": "runway",
+      "d": "runway | Project sync · 14:30 Your event 40 min left until Project sync Now 10 min 13:50 14:30 Prev"
+    },
+    {
+      "t": 6.3,
+      "n": "cue",
+      "d": "cue | Project sync is in 10 minutes."
+    }
+  ],
+  "errs": []
+}

@@ -1,0 +1,41 @@
+{
+  "edited": {
+    "state": "form",
+    "timeError": null,
+    "nameError": null,
+    "nameValue": "Project Sync",
+    "nameCaret": 0,
+    "nameInvalid": null,
+    "nameDescribedby": "",
+    "timeValue": "10:15",
+    "timeInvalid": null,
+    "timeDescribedby": "time-hint",
+    "hintPresent": true,
+    "primary": {
+      "text": "Start the runway",
+      "action": "submit",
+      "top": 665,
+      "bottom": 713
+    },
+    "repeat": false,
+    "focus": "event-time-input",
+    "stored": null,
+    "innerH": 760
+  },
+  "after": {
+    "state": "runway",
+    "eventLine": "Project Sync · 10:15",
+    "timeError": null,
+    "stored": {
+      "name": "Project Sync",
+      "time": "10:15",
+      "leadMinutes": 10,
+      "repeatWeekdays": false,
+      "chime": false,
+      "savedAt": 1796605200960
+    }
+  },
+  "visible": "10:15",
+  "agrees": true,
+  "errors": []
+}

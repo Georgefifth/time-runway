@@ -1,0 +1,82 @@
+[
+  {
+    "name": "R3-1a name typed after empty-name error 1366x625",
+    "ok": true,
+    "detail": "{\"values\":\"P|Pr|Pro|Proj|Proje|Projec|Project|Project |Project s|Project sy|Project syn|Project sync\",\"finalValue\":\"Project sync\",\"caret\":12,\"nameErr\":null,\"nameInvalid\":null,\"nameDb\":null,\"timeDb\":\"time-hint\",\"run\":{\"state\":\"runway\",\"eventLine\":\"Project sync · 09:15\",\"figure\":\"15 min\",\"stored\":{\"name\":\"Project sync\",\"time\":\"09:15\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796605201297}},\"errors\":[]}"
+  },
+  {
+    "name": "R3-1b name typed after past-time error 1366x625",
+    "ok": true,
+    "detail": "{\"finalValue\":\"Standup room 4\",\"caret\":14,\"trace\":\"S|St|Sta|Stan|Stand|Standu|Standup|Standup |Standup r|Standup ro|Standup roo|Standup room|Standup room |Standup room 4\",\"timeErr\":null,\"timeInvalid\":null,\"timeDb\":\"time-hint\",\"primary\":{\"text\":\"Start the runway\",\"action\":\"submit\",\"top\":523,\"bottom\":571},\"again\":{\"e\":\"08:55 has already passed today.\",\"name\":\"Standup room 4\",\"primary\":{\"text\":\"Use tomorrow\",\"action\":\"use-tomorrow\",\"top\":551,\"bottom\":599}},\"run\":{\"state\":\"runway\",\"eventLine\":\"Standup room 4 · Tomorrow · 08:55\",\"figure\":\"23 h 55 min\",\"stored\":{\"name\":\"Standup room 4\",\"time\":\"08:55\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796605201719,\"date\":\"2026-12-08\"}},\"errors\":[]}"
+  },
+  {
+    "name": "R3-2a time edit 0915 after past error 1366x625",
+    "ok": true,
+    "detail": "{\"edited\":{\"value\":\"09:15\",\"err\":null,\"invalid\":null,\"db\":\"time-hint\",\"primary\":{\"text\":\"Start the runway\",\"action\":\"submit\",\"top\":523,\"bottom\":571}},\"run\":{\"state\":\"runway\",\"eventLine\":\"Project Sync · 09:15\",\"figure\":\"15 min\",\"stored\":{\"name\":\"Project Sync\",\"time\":\"09:15\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796605200987}},\"errors\":[]}"
+  },
+  {
+    "name": "R3-2b typed 1015: field and saved value agree 1366x625",
+    "ok": true,
+    "detail": "{\"visible\":\"10:15\",\"after\":{\"state\":\"runway\",\"eventLine\":\"Project Sync · 10:15\",\"timeError\":null,\"stored\":{\"name\":\"Project Sync\",\"time\":\"10:15\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796605200941}},\"errors\":[]}"
+  },
+  {
+    "name": "R3-3a repeat toggle during past error + re-submit 1366x625",
+    "ok": true,
+    "detail": "{\"A\":{\"e\":\"08:55 has already passed today.\",\"p\":{\"text\":\"Use tomorrow\",\"action\":\"use-tomorrow\",\"top\":551,\"bottom\":599}},\"B\":{\"e\":null,\"inv\":null,\"db\":\"time-hint\",\"p\":{\"text\":\"Start the runway\",\"action\":\"submit\",\"top\":523,\"bottom\":571},\"repeat\":true},\"C\":{\"e\":\"08:55 has already passed today.\",\"p\":{\"text\":\"Use the next weekday\",\"action\":\"use-tomorrow\",\"top\":551,\"bottom\":599}},\"D\":{\"state\":\"runway\",\"eventLine\":\"Project Sync · Tomorrow · 08:55\",\"figure\":\"23 h 55 min\",\"stored\":{\"name\":\"Project Sync\",\"time\":\"08:55\",\"leadMinutes\":10,\"repeatWeekdays\":true,\"chime\":false,\"savedAt\":1796605201232,\"date\":\"2026-12-08\"}},\"errors\":[]}"
+  },
+  {
+    "name": "R3-3b Choose another time + 20:00 saves today 1366x625",
+    "ok": true,
+    "detail": "{\"before\":{\"state\":\"passed\",\"card\":\"18:00 has already passed today. | Project Sync | Use tomorrow | Choose another time\"},\"form\":{\"state\":\"form\",\"name\":\"Project Sync\",\"time\":\"18:00\"},\"after\":{\"state\":\"runway\",\"eventLine\":\"Project Sync · 20:00\",\"figure\":\"50 min\",\"stored\":{\"name\":\"Project Sync\",\"time\":\"20:00\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796987400662}},\"errors\":[]}"
+  },
+  {
+    "name": "R3-3c unchanged prefill keeps the pinned day 1366x625",
+    "ok": true,
+    "detail": "{\"after\":{\"state\":\"runway\",\"eventLine\":\"Project Sync · Tomorrow · 18:00\",\"figure\":\"22 h 50 min\",\"stored\":{\"name\":\"Project Sync\",\"time\":\"18:00\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796987400495,\"date\":\"2026-12-12\"}},\"errors\":[]}"
+  },
+  {
+    "name": "R3-4 happy path 1366x625",
+    "ok": true,
+    "detail": "{\"run\":{\"state\":\"runway\",\"eventLine\":\"Project sync · 09:15\",\"figure\":\"15 min\",\"stored\":{\"name\":\"Project sync\",\"time\":\"09:15\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796605200324}},\"state\":{\"badge\":\"Your event\",\"primary\":\"Preview the 10-minute cue\",\"flag\":\"10 min\",\"note\":\"Saved in this browser only. Forget this event\"},\"ms\":359,\"errors\":[]}"
+  },
+  {
+    "name": "R3-1a name typed after empty-name error 390x760",
+    "ok": true,
+    "detail": "{\"values\":\"P|Pr|Pro|Proj|Proje|Projec|Project|Project |Project s|Project sy|Project syn|Project sync\",\"finalValue\":\"Project sync\",\"caret\":12,\"nameErr\":null,\"nameInvalid\":null,\"nameDb\":null,\"timeDb\":\"time-hint\",\"run\":{\"state\":\"runway\",\"eventLine\":\"Project sync · 09:15\",\"figure\":\"15 min\",\"stored\":{\"name\":\"Project sync\",\"time\":\"09:15\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796605201273}},\"errors\":[]}"
+  },
+  {
+    "name": "R3-1b name typed after past-time error 390x760",
+    "ok": true,
+    "detail": "{\"finalValue\":\"Standup room 4\",\"caret\":14,\"trace\":\"S|St|Sta|Stan|Stand|Standu|Standup|Standup |Standup r|Standup ro|Standup roo|Standup room|Standup room |Standup room 4\",\"timeErr\":null,\"timeInvalid\":null,\"timeDb\":\"time-hint\",\"primary\":{\"text\":\"Start the runway\",\"action\":\"submit\",\"top\":665,\"bottom\":713},\"again\":{\"e\":\"08:55 has already passed today.\",\"name\":\"Standup room 4\",\"primary\":{\"text\":\"Use tomorrow\",\"action\":\"use-tomorrow\",\"top\":693,\"bottom\":741}},\"run\":{\"state\":\"runway\",\"eventLine\":\"Standup room 4 · Tomorrow · 08:55\",\"figure\":\"23 h 55 min\",\"stored\":{\"name\":\"Standup room 4\",\"time\":\"08:55\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796605201679,\"date\":\"2026-12-08\"}},\"errors\":[]}"
+  },
+  {
+    "name": "R3-2a time edit 0915 after past error 390x760",
+    "ok": true,
+    "detail": "{\"edited\":{\"value\":\"09:15\",\"err\":null,\"invalid\":null,\"db\":\"time-hint\",\"primary\":{\"text\":\"Start the runway\",\"action\":\"submit\",\"top\":665,\"bottom\":713}},\"run\":{\"state\":\"runway\",\"eventLine\":\"Project Sync · 09:15\",\"figure\":\"15 min\",\"stored\":{\"name\":\"Project Sync\",\"time\":\"09:15\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796605201080}},\"errors\":[]}"
+  },
+  {
+    "name": "R3-2b typed 1015: field and saved value agree 390x760",
+    "ok": true,
+    "detail": "{\"visible\":\"10:15\",\"after\":{\"state\":\"runway\",\"eventLine\":\"Project Sync · 10:15\",\"timeError\":null,\"stored\":{\"name\":\"Project Sync\",\"time\":\"10:15\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796605200960}},\"errors\":[]}"
+  },
+  {
+    "name": "R3-3a repeat toggle during past error + re-submit 390x760",
+    "ok": true,
+    "detail": "{\"A\":{\"e\":\"08:55 has already passed today.\",\"p\":{\"text\":\"Use tomorrow\",\"action\":\"use-tomorrow\",\"top\":693,\"bottom\":741}},\"B\":{\"e\":null,\"inv\":null,\"db\":\"time-hint\",\"p\":{\"text\":\"Start the runway\",\"action\":\"submit\",\"top\":665,\"bottom\":713},\"repeat\":true},\"C\":{\"e\":\"08:55 has already passed today.\",\"p\":{\"text\":\"Use the next weekday\",\"action\":\"use-tomorrow\",\"top\":693,\"bottom\":744}},\"D\":{\"state\":\"runway\",\"eventLine\":\"Project Sync · Tomorrow · 08:55\",\"figure\":\"23 h 55 min\",\"stored\":{\"name\":\"Project Sync\",\"time\":\"08:55\",\"leadMinutes\":10,\"repeatWeekdays\":true,\"chime\":false,\"savedAt\":1796605201245,\"date\":\"2026-12-08\"}},\"errors\":[]}"
+  },
+  {
+    "name": "R3-3b Choose another time + 20:00 saves today 390x760",
+    "ok": true,
+    "detail": "{\"before\":{\"state\":\"passed\",\"card\":\"18:00 has already passed today. | Project Sync | Use tomorrow | Choose another time\"},\"form\":{\"state\":\"form\",\"name\":\"Project Sync\",\"time\":\"18:00\"},\"after\":{\"state\":\"runway\",\"eventLine\":\"Project Sync · 20:00\",\"figure\":\"50 min\",\"stored\":{\"name\":\"Project Sync\",\"time\":\"20:00\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796987400624}},\"errors\":[]}"
+  },
+  {
+    "name": "R3-3c unchanged prefill keeps the pinned day 390x760",
+    "ok": true,
+    "detail": "{\"after\":{\"state\":\"runway\",\"eventLine\":\"Project Sync · Tomorrow · 18:00\",\"figure\":\"22 h 50 min\",\"stored\":{\"name\":\"Project Sync\",\"time\":\"18:00\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796987400488,\"date\":\"2026-12-12\"}},\"errors\":[]}"
+  },
+  {
+    "name": "R3-4 happy path 390x760",
+    "ok": true,
+    "detail": "{\"run\":{\"state\":\"runway\",\"eventLine\":\"Project sync · 09:15\",\"figure\":\"15 min\",\"stored\":{\"name\":\"Project sync\",\"time\":\"09:15\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796605200317}},\"state\":{\"badge\":\"Your event\",\"primary\":\"Preview the 10-minute cue\",\"flag\":\"10 min\",\"note\":\"Saved in this browser only. Forget this event\"},\"ms\":359,\"errors\":[]}"
+  }
+]

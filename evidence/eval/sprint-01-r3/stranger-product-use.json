@@ -1,0 +1,180 @@
+{
+  "1366x625": {
+    "keyboardOnly": false,
+    "steps": [
+      {
+        "t": 0.3,
+        "name": "landing",
+        "detail": "Time Runway | See how long until your next event. | Type the one thing that comes next. Time Runway shows the gap, then gives you a calm cue when it's time to get ready. | Standup | · | 14:02 | Example | 12 min | left until Standup | Now | 10 min | 13:50 | 14:"
+      },
+      {
+        "t": 5.3,
+        "name": "5 s look",
+        "detail": ""
+      },
+      {
+        "t": 5.6,
+        "name": "preview",
+        "detail": "Get ready | Standup is in 10 minutes. | Finish the sentence, then close the tab. | This is a preview. | Back to the runway | 14:02 | starts at"
+      },
+      {
+        "t": 5.8,
+        "name": "back",
+        "detail": ""
+      },
+      {
+        "t": 6.1,
+        "name": "form",
+        "detail": "{\"state\":\"form\",\"focus\":\"event-name-input\"}"
+      },
+      {
+        "t": 6.2,
+        "name": "typed",
+        "detail": "{\"name\":\"Project sync\",\"time\":\"14:30\"}"
+      },
+      {
+        "t": 6.6,
+        "name": "runway",
+        "detail": "{\"state\":\"runway\",\"card\":\"Project sync | · | 14:30 | Your event | 40 min | left until Project sync | Now | 10 min | 13:50 | 14:30 | Preview the 10\",\"stored\":{\"name\":\"Project sync\",\"time\":\"14:30\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796622606192}}"
+      },
+      {
+        "t": 7,
+        "name": "warning arrived",
+        "detail": "{\"state\":\"cue\",\"sentence\":\"Project sync is in 10 minutes.\",\"card\":\"Get ready | Project sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:30 | today\",\"primary\":[\"I've switched\"]}"
+      },
+      {
+        "t": 7.4,
+        "name": "acknowledged",
+        "detail": "{\"state\":\"switched\",\"card\":\"Nice. You can close this tab. | Project sync | Set the next event | 14:30 | was scheduled\",\"primary\":[\"Set the next event\"]}"
+      }
+    ],
+    "formOpen": {
+      "state": "form",
+      "focus": "event-name-input"
+    },
+    "runway": {
+      "state": "runway",
+      "card": "Project sync | · | 14:30 | Your event | 40 min | left until Project sync | Now | 10 min | 13:50 | 14:30 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event",
+      "stored": {
+        "name": "Project sync",
+        "time": "14:30",
+        "leadMinutes": 10,
+        "repeatWeekdays": false,
+        "chime": false,
+        "savedAt": 1796622606192
+      }
+    },
+    "cue": {
+      "state": "cue",
+      "sentence": "Project sync is in 10 minutes.",
+      "card": "Get ready | Project sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:30 | today",
+      "primary": [
+        "I've switched"
+      ]
+    },
+    "ack": {
+      "state": "switched",
+      "card": "Nice. You can close this tab. | Project sync | Set the next event | 14:30 | was scheduled",
+      "primary": [
+        "Set the next event"
+      ]
+    },
+    "errors": []
+  },
+  "390x760": {
+    "keyboardOnly": true,
+    "steps": [
+      {
+        "t": 0.3,
+        "name": "landing",
+        "detail": "Time Runway | See how long until your next event. | Type the one thing that comes next. Time Runway shows the gap, then gives you a calm cue when it's time to get ready. | Standup | · | 14:02 | Example | 12 min | left until Standup | Now | 10 min | 13:50 | 14:"
+      },
+      {
+        "t": 5.3,
+        "name": "5 s look",
+        "detail": ""
+      },
+      {
+        "t": 5.3,
+        "name": "tab",
+        "detail": "BUTTON Preview the 10-minute cue"
+      },
+      {
+        "t": 5.3,
+        "name": "tab",
+        "detail": "BUTTON Use my own event"
+      },
+      {
+        "t": 5.3,
+        "name": "tab",
+        "detail": "BODY Time Runway\n\nSee how long until your nex"
+      },
+      {
+        "t": 5.6,
+        "name": "form",
+        "detail": "{\"state\":\"runway\",\"focus\":\"\"}"
+      },
+      {
+        "t": 5.8,
+        "name": "form via tabs",
+        "detail": "form"
+      },
+      {
+        "t": 5.9,
+        "name": "typed",
+        "detail": "{\"name\":\"Project sync\",\"time\":\"14:30\"}"
+      },
+      {
+        "t": 6.2,
+        "name": "runway",
+        "detail": "{\"state\":\"runway\",\"card\":\"Project sync | · | 14:30 | Your event | 40 min | left until Project sync | Now | 10 min | 13:50 | 14:30 | Preview the 10\",\"stored\":{\"name\":\"Project sync\",\"time\":\"14:30\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796622605813}}"
+      },
+      {
+        "t": 6.7,
+        "name": "warning arrived",
+        "detail": "{\"state\":\"cue\",\"sentence\":\"Project sync is in 10 minutes.\",\"card\":\"Get ready | Project sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:30 | today\",\"primary\":[\"I've switched\"]}"
+      },
+      {
+        "t": 7,
+        "name": "acknowledged",
+        "detail": "{\"state\":\"switched\",\"card\":\"Nice. You can close this tab. | Project sync | Set the next event | 14:30 | was scheduled\",\"primary\":[\"Set the next event\"]}"
+      }
+    ],
+    "formOpen": {
+      "state": "runway",
+      "focus": ""
+    },
+    "runway": {
+      "state": "runway",
+      "card": "Project sync | · | 14:30 | Your event | 40 min | left until Project sync | Now | 10 min | 13:50 | 14:30 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event",
+      "stored": {
+        "name": "Project sync",
+        "time": "14:30",
+        "leadMinutes": 10,
+        "repeatWeekdays": false,
+        "chime": false,
+        "savedAt": 1796622605813
+      }
+    },
+    "cue": {
+      "state": "cue",
+      "sentence": "Project sync is in 10 minutes.",
+      "card": "Get ready | Project sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:30 | today",
+      "primary": [
+        "I've switched"
+      ]
+    },
+    "ack": {
+      "state": "switched",
+      "card": "Nice. You can close this tab. | Project sync | Set the next event | 14:30 | was scheduled",
+      "primary": [
+        "Set the next event"
+      ]
+    },
+    "errors": []
+  },
+  "clockLeak": {
+    "body": false,
+    "html": false
+  }
+}

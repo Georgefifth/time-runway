@@ -1,0 +1,102 @@
+{
+  "1366x625": {
+    "emptyTime": {
+      "timeErr": "Choose the time it starts.",
+      "nameErr": null,
+      "timeInvalid": "true",
+      "timeDb": "time-error time-hint",
+      "nameInvalid": null,
+      "nameDb": "",
+      "hint": true,
+      "primary": "Start the runway",
+      "action": "submit",
+      "timeValue": "",
+      "nameValue": "Project sync",
+      "focus": "event-time-input"
+    },
+    "after1": {
+      "timeErr": "Choose the time it starts.",
+      "nameErr": null,
+      "timeInvalid": "true",
+      "timeDb": "time-error time-hint",
+      "nameInvalid": null,
+      "nameDb": "",
+      "hint": true,
+      "primary": "Start the runway",
+      "action": "submit",
+      "timeValue": "",
+      "nameValue": "Project sync",
+      "focus": "event-time-input"
+    },
+    "typed": {
+      "timeErr": "Choose the time it starts.",
+      "nameErr": null,
+      "timeInvalid": "true",
+      "timeDb": "time-error time-hint",
+      "nameInvalid": null,
+      "nameDb": "",
+      "hint": true,
+      "primary": "Start the runway",
+      "action": "submit",
+      "timeValue": "",
+      "nameValue": "Project sync",
+      "focus": "event-time-input"
+    },
+    "run": {
+      "state": "form",
+      "eventLine": null,
+      "stored": null
+    },
+    "errs": []
+  },
+  "390x760": {
+    "emptyTime": {
+      "timeErr": "Choose the time it starts.",
+      "nameErr": null,
+      "timeInvalid": "true",
+      "timeDb": "time-error time-hint",
+      "nameInvalid": null,
+      "nameDb": "",
+      "hint": true,
+      "primary": "Start the runway",
+      "action": "submit",
+      "timeValue": "",
+      "nameValue": "Project sync",
+      "focus": "event-time-input"
+    },
+    "after1": {
+      "timeErr": "Choose the time it starts.",
+      "nameErr": null,
+      "timeInvalid": "true",
+      "timeDb": "time-error time-hint",
+      "nameInvalid": null,
+      "nameDb": "",
+      "hint": true,
+      "primary": "Start the runway",
+      "action": "submit",
+      "timeValue": "",
+      "nameValue": "Project sync",
+      "focus": "event-time-input"
+    },
+    "typed": {
+      "timeErr": "Choose the time it starts.",
+      "nameErr": null,
+      "timeInvalid": "true",
+      "timeDb": "time-error time-hint",
+      "nameInvalid": null,
+      "nameDb": "",
+      "hint": true,
+      "primary": "Start the runway",
+      "action": "submit",
+      "timeValue": "",
+      "nameValue": "Project sync",
+      "focus": "event-time-input"
+    },
+    "run": {
+      "state": "form",
+      "eventLine": null,
+      "stored": null
+    },
+    "errs": []
+  }
+}

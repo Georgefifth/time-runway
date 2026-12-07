@@ -1,0 +1,17 @@
+{
+  "after": {
+    "state": "runway",
+    "eventLine": "Project Sync · Tomorrow · 18:00",
+    "figure": "22 h 50 min",
+    "stored": {
+      "name": "Project Sync",
+      "time": "18:00",
+      "leadMinutes": 10,
+      "repeatWeekdays": false,
+      "chime": false,
+      "savedAt": 1796987400488,
+      "date": "2026-12-12"
+    }
+  },
+  "errors": []
+}

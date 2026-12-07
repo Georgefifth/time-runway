@@ -1,0 +1,144 @@
+{
+  "past": {
+    "state": "form",
+    "timeError": "08:55 has already passed today.",
+    "nameError": null,
+    "nameValue": "Project Sync",
+    "nameCaret": 0,
+    "nameInvalid": null,
+    "nameDescribedby": "",
+    "timeValue": "08:55",
+    "timeInvalid": "true",
+    "timeDescribedby": "time-error time-hint",
+    "hintPresent": true,
+    "primary": {
+      "text": "Use tomorrow",
+      "action": "use-tomorrow",
+      "top": 551,
+      "bottom": 599
+    },
+    "repeat": false,
+    "focus": "event-time-input",
+    "stored": null,
+    "innerH": 625
+  },
+  "trace": [
+    {
+      "value": "S",
+      "caret": 1
+    },
+    {
+      "value": "St",
+      "caret": 2
+    },
+    {
+      "value": "Sta",
+      "caret": 3
+    },
+    {
+      "value": "Stan",
+      "caret": 4
+    },
+    {
+      "value": "Stand",
+      "caret": 5
+    },
+    {
+      "value": "Standu",
+      "caret": 6
+    },
+    {
+      "value": "Standup",
+      "caret": 7
+    },
+    {
+      "value": "Standup ",
+      "caret": 8
+    },
+    {
+      "value": "Standup r",
+      "caret": 9
+    },
+    {
+      "value": "Standup ro",
+      "caret": 10
+    },
+    {
+      "value": "Standup roo",
+      "caret": 11
+    },
+    {
+      "value": "Standup room",
+      "caret": 12
+    },
+    {
+      "value": "Standup room ",
+      "caret": 13
+    },
+    {
+      "value": "Standup room 4",
+      "caret": 14
+    }
+  ],
+  "typed": {
+    "state": "form",
+    "timeError": null,
+    "nameError": null,
+    "nameValue": "Standup room 4",
+    "nameCaret": 14,
+    "nameInvalid": null,
+    "nameDescribedby": "",
+    "timeValue": "08:55",
+    "timeInvalid": null,
+    "timeDescribedby": "time-hint",
+    "hintPresent": true,
+    "primary": {
+      "text": "Start the runway",
+      "action": "submit",
+      "top": 523,
+      "bottom": 571
+    },
+    "repeat": false,
+    "focus": "event-name-input",
+    "stored": null,
+    "innerH": 625
+  },
+  "again": {
+    "state": "form",
+    "timeError": "08:55 has already passed today.",
+    "nameError": null,
+    "nameValue": "Standup room 4",
+    "nameCaret": 0,
+    "nameInvalid": null,
+    "nameDescribedby": "",
+    "timeValue": "08:55",
+    "timeInvalid": "true",
+    "timeDescribedby": "time-error time-hint",
+    "hintPresent": true,
+    "primary": {
+      "text": "Use tomorrow",
+      "action": "use-tomorrow",
+      "top": 551,
+      "bottom": 599
+    },
+    "repeat": false,
+    "focus": "event-time-input",
+    "stored": null,
+    "innerH": 625
+  },
+  "run": {
+    "state": "runway",
+    "eventLine": "Standup room 4 · Tomorrow · 08:55",
+    "figure": "23 h 55 min",
+    "stored": {
+      "name": "Standup room 4",
+      "time": "08:55",
+      "leadMinutes": 10,
+      "repeatWeekdays": false,
+      "chime": false,
+      "savedAt": 1796605201719,
+      "date": "2026-12-08"
+    }
+  },
+  "errors": []
+}

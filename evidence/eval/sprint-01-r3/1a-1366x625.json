@@ -1,0 +1,112 @@
+{
+  "empty": {
+    "state": "form",
+    "timeError": null,
+    "nameError": "Give your event a name.",
+    "nameValue": "",
+    "nameCaret": 0,
+    "nameInvalid": "true",
+    "nameDescribedby": "name-error",
+    "timeValue": "",
+    "timeInvalid": null,
+    "timeDescribedby": "time-hint",
+    "hintPresent": true,
+    "primary": {
+      "text": "Start the runway",
+      "action": "submit",
+      "top": 523,
+      "bottom": 571
+    },
+    "repeat": false,
+    "focus": "event-name-input",
+    "stored": null,
+    "innerH": 625
+  },
+  "trace": [
+    {
+      "value": "P",
+      "caret": 1
+    },
+    {
+      "value": "Pr",
+      "caret": 2
+    },
+    {
+      "value": "Pro",
+      "caret": 3
+    },
+    {
+      "value": "Proj",
+      "caret": 4
+    },
+    {
+      "value": "Proje",
+      "caret": 5
+    },
+    {
+      "value": "Projec",
+      "caret": 6
+    },
+    {
+      "value": "Project",
+      "caret": 7
+    },
+    {
+      "value": "Project ",
+      "caret": 8
+    },
+    {
+      "value": "Project s",
+      "caret": 9
+    },
+    {
+      "value": "Project sy",
+      "caret": 10
+    },
+    {
+      "value": "Project syn",
+      "caret": 11
+    },
+    {
+      "value": "Project sync",
+      "caret": 12
+    }
+  ],
+  "typed": {
+    "state": "form",
+    "timeError": null,
+    "nameError": null,
+    "nameValue": "Project sync",
+    "nameCaret": 12,
+    "nameInvalid": null,
+    "nameDescribedby": null,
+    "timeValue": "",
+    "timeInvalid": null,
+    "timeDescribedby": "time-hint",
+    "hintPresent": true,
+    "primary": {
+      "text": "Start the runway",
+      "action": "submit",
+      "top": 523,
+      "bottom": 571
+    },
+    "repeat": false,
+    "focus": "event-name-input",
+    "stored": null,
+    "innerH": 625
+  },
+  "run": {
+    "state": "runway",
+    "eventLine": "Project sync · 09:15",
+    "figure": "15 min",
+    "stored": {
+      "name": "Project sync",
+      "time": "09:15",
+      "leadMinutes": 10,
+      "repeatWeekdays": false,
+      "chime": false,
+      "savedAt": 1796605201297
+    }
+  },
+  "errors": []
+}

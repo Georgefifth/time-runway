@@ -1,12 +1,12 @@
 {
-  "commit": "f8ddf78b0a49f0214e4306cfc3da217021b7dd01",
+  "commit": "fc0b3687c0ea7a95c604a738054e1ac59570f0f9",
   "live_url": "https://hack4service-neurohack.vercel.app",
   "live_assets": {
-    "assets/index-BTPFcES0.js": "125c501d3d19d8534eed214481f2a99ba2c2be200a92a898f2cd92480edc2202",
+    "assets/index-CXzgXTt2.js": "0e3c6976fc982f2eff5da435993b081f1a766e1091dcc6e7a3c86b5e80747b6f",
     "assets/index-DgTfm_Lj.css": "891d4f207278d1fa67c5d0b1abcb80a6672831cf939b13f744e404aeaa47de36"
   },
   "clean_checkout_assets": {
-    "assets/index-BTPFcES0.js": "125c501d3d19d8534eed214481f2a99ba2c2be200a92a898f2cd92480edc2202",
+    "assets/index-CXzgXTt2.js": "0e3c6976fc982f2eff5da435993b081f1a766e1091dcc6e7a3c86b5e80747b6f",
     "assets/index-DgTfm_Lj.css": "891d4f207278d1fa67c5d0b1abcb80a6672831cf939b13f744e404aeaa47de36"
   },
   "match": true,

@@ -1,0 +1,30 @@
+{
+  "commit": "fc0b3687c0ea7a95c604a738054e1ac59570f0f9",
+  "live_url": "https://hack4service-neurohack.vercel.app",
+  "live_assets": {
+    "index-CXzgXTt2.js": {
+      "sha256": "0e3c6976fc982f2eff5da435993b081f1a766e1091dcc6e7a3c86b5e80747b6f",
+      "bytes": 21925
+    },
+    "index-DgTfm_Lj.css": {
+      "sha256": "891d4f207278d1fa67c5d0b1abcb80a6672831cf939b13f744e404aeaa47de36",
+      "bytes": 15409
+    }
+  },
+  "clean_checkout_assets": {
+    "index-CXzgXTt2.js": {
+      "sha256": "0e3c6976fc982f2eff5da435993b081f1a766e1091dcc6e7a3c86b5e80747b6f",
+      "bytes": 21925
+    },
+    "index-DgTfm_Lj.css": {
+      "sha256": "891d4f207278d1fa67c5d0b1abcb80a6672831cf939b13f744e404aeaa47de36",
+      "bytes": 15409
+    }
+  },
+  "match": true,
+  "source_delta_since_round_1": {
+    "range": "9730604..fc0b368",
+    "src_diffstat": "src/main.ts | 24 ++++++++++++++++++++++--\n 1 file changed, 22 insertions(+), 2 deletions(-)"
+  },
+  "method": "git archive HEAD | tar -x into /tmp/opencode/s1-r3; npm ci; npm run build; compare asset names and sha256 with the assets the live page names"
+}

@@ -1,0 +1,23 @@
+{
+  "run": {
+    "state": "runway",
+    "eventLine": "Project sync · 09:15",
+    "figure": "15 min",
+    "stored": {
+      "name": "Project sync",
+      "time": "09:15",
+      "leadMinutes": 10,
+      "repeatWeekdays": false,
+      "chime": false,
+      "savedAt": 1796605200324
+    }
+  },
+  "state": {
+    "badge": "Your event",
+    "primary": "Preview the 10-minute cue",
+    "flag": "10 min",
+    "note": "Saved in this browser only. Forget this event"
+  },
+  "ms": 359,
+  "errors": []
+}

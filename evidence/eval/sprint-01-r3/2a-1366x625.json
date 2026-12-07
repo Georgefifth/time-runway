@@ -1,0 +1,62 @@
+{
+  "past": {
+    "state": "form",
+    "timeError": "08:55 has already passed today.",
+    "nameError": null,
+    "nameValue": "Project Sync",
+    "nameCaret": 0,
+    "nameInvalid": null,
+    "nameDescribedby": "",
+    "timeValue": "08:55",
+    "timeInvalid": "true",
+    "timeDescribedby": "time-error time-hint",
+    "hintPresent": true,
+    "primary": {
+      "text": "Use tomorrow",
+      "action": "use-tomorrow",
+      "top": 551,
+      "bottom": 599
+    },
+    "repeat": false,
+    "focus": "event-time-input",
+    "stored": null,
+    "innerH": 625
+  },
+  "edited": {
+    "state": "form",
+    "timeError": null,
+    "nameError": null,
+    "nameValue": "Project Sync",
+    "nameCaret": 0,
+    "nameInvalid": null,
+    "nameDescribedby": "",
+    "timeValue": "09:15",
+    "timeInvalid": null,
+    "timeDescribedby": "time-hint",
+    "hintPresent": true,
+    "primary": {
+      "text": "Start the runway",
+      "action": "submit",
+      "top": 523,
+      "bottom": 571
+    },
+    "repeat": false,
+    "focus": "event-time-input",
+    "stored": null,
+    "innerH": 625
+  },
+  "run": {
+    "state": "runway",
+    "eventLine": "Project Sync · 09:15",
+    "figure": "15 min",
+    "stored": {
+      "name": "Project Sync",
+      "time": "09:15",
+      "leadMinutes": 10,
+      "repeatWeekdays": false,
+      "chime": false,
+      "savedAt": 1796605200987
+    }
+  },
+  "errors": []
+}
