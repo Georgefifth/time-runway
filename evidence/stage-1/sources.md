@@ -294,9 +294,10 @@ back, so this round does not claim deaf evidence.
   specialized words or usage. Certain disabilities make it difficult to understand figurative language
   or specialized usage. Providing mechanisms that help clarify these situations is vital for these
   audiences."
-- What it establishes: idioms are explicitly inside a published accessibility success criterion
-  (Level AAA); the missing piece is a *mechanism*, and most real messages do not provide one. This is
-  a standard, not a user report; it supports the framing, not the demand.
+- What it establishes: idioms are explicitly inside a published accessibility success criterion. The
+  criterion is Level AAA and its examples and techniques are author-side (glossary, `dfn`, description
+  lists), so it names the mechanism most messages never provide; it does not by itself endorse a
+  reader-side tool. This is a standard, not a user report; it supports the framing, not the demand.
 
 ### R4. W3C COGA "Making Content Usable", 4.4.4 Use Literal Language
 - URL: https://www.w3.org/TR/coga-usable/
@@ -311,9 +312,14 @@ back, so this round does not claim deaf evidence.
 - Verbatim (persona scenario): "Figures of speech where someone has written something that is not
   literal make her wish that the writer would use easy to understand language as it is hard to
   understand concepts such as, 'the wheels of justice turn slowly'."
+- Verbatim (4.4.12 Explain Implied Content): "Provide definitions or explanations for implied or
+  ambiguous information such: body gestures, emotions, jokes, sarcasm, metaphors and simile, and facial
+  expressions. These definitions and explanations should be provided in text close to the implied
+  content or in the markup."
 - What it establishes: a pop-up definition beside the non-literal text is an endorsed remediation, and
-  the consequence named is being unable to do the task, not mere confusion. It also confirms the fix is
-  normally the *author's* job, which is why a reader-side mechanism is the useful complement.
+  the consequence named is being unable to do the task, not mere confusion. 4.4.12 is the closer hook
+  for a reader-side pop-up because it asks for the explanation *close to the implied content*. It also
+  confirms the fix is normally the *author's* job, which is why a reader-side mechanism complements it.
 
 ### R5. Read-along TTS: "not lose me halfway down the page" (direction checked, not advanced)
 - URL: https://reddit.com/r/Dyslexia/comments/1xv4kqn/free_tts_for_dyslexia_i_mostly_just_need_it_to/
@@ -405,6 +411,46 @@ back, so this round does not claim deaf evidence.
 - Why it did not advance: the thread is about reading speed under magnification; the fixes are
   magnification and text-to-speech, both built in. It adds no mechanism that R5 does not already cover.
 
+### R13. Autistic adults already hand messages to a text-in tool to read meaning
+- URL: https://reddit.com/r/autism/comments/1vn1jvf/does_anyone_here_use_chatgpt_to_help_understand/
+- Date: 2026-08-13. r/autism, score 0; the post was filtered by AutoModerator ("Research - Need
+  Participants") and its three comments are the bot, the author answering their own post, and one
+  "are you fr". Treat this as one person's report, not a population habit.
+- Verbatim (post): "ive found myself using chatgpt quite a lot to prepare for conversations, interpret what
+  someone might mean, figure out what i might be missing and sometimes debrief afterwards."
+- Verbatim (post): "one of the obvious problems is that chatgpt already does a lot of it. it can also be
+  way too agreeable and sometimes reinforce your interpretation rather than actually challenge it."
+- Better-shaped self-reports found in the independent review:
+  https://reddit.com/r/autism/comments/1x29y1c/ (2026-10-10, "KI to handle implicit meanings at
+  workspace": "i started to discripe situations with relevant informations and the vibe of their voice to
+  KI like google bot or chatgpt to check these Situations and and get clues about what they actually
+  wanted to comunicate") and https://reddit.com/r/autism/comments/1xpc1pb/ (2026-11-06, "chatgpt is
+  telling me that she wants me to stop messaging her", where the reply thread treats the AI reading as
+  confidently wrong). Adjacent: https://reddit.com/r/autism/comments/1y93a6w/ (2026-11-30) on using it to
+  rewrite your own emails "in a way that is not open to misinterpretation".
+- What it establishes: at least three autistic adults describe handing messages or situations to a
+  text-in tool to interpret implied meaning, and one names the incumbent's weakness (too agreeable,
+  reinforces the first reading). It shows the behavior and the gap; it does not show a preference for
+  this tool, and it is not prevalence.
+- Limit: three self-selected posts, no tool use observed, no idiom-specific case in these three; R1 and
+  R2 carry the idiom-specific evidence.
+
+### R14. Peer-reviewed review: a studied idiom list does not transfer
+- URL: https://doi.org/10.3390/bs15111556 (Behav Sci 2025, 15(11), 1556; PMID 41301358; PMCID
+  PMC12649625)
+- Date: 2025. Scoping review of seven intervention studies of figurative language in autism (five
+  metaphor, one idiom, one sarcasm), participants aged 5-18.
+- Verbatim (abstract, verified on the publisher page and the Europe PMC record): "by contrast, the idiom
+  program yielded item-specific learning with minimal near-term transfer"; "Reported variability across
+  individuals was substantial".
+- What it establishes: learning a fixed list of idioms does not carry to the next idiom, which is the
+  rationale for help in the text where the phrase appears. It also forbids a universal claim: the
+  variability is substantial, so the product must never say "autistic people cannot understand idioms".
+  It cuts against a learning claim for a phrase book: a kept list is a memory/export aid, not proof of
+  transfer.
+- Limit: small intervention studies in children/adolescents, not a tool evaluation; it supports the
+  rationale, not the demand or the willingness to use a browser tool.
+
 ## Round 2 alternatives inspected (idiom and non-literal text)
 
 | Alternative | What it does | What it does not do |
@@ -416,27 +462,42 @@ back, so this round does not claim deaf evidence.
 | idioms-highlighter (https://github.com/usbcisthebest/idioms-highlighter) | toy page that highlights idioms from a 224-item list while you type | no meanings, no examples, no reading view, no list management |
 | Constella (https://devpost.com/software/constella-oim89h) | pastes a message, highlights phrases "people often read differently" ("soon", "make it better"), suggests a friendly question; employee and manager compare understandings | never gives the meaning ("it never guesses anyone's feelings"), needs the other person to answer, targets vague deadlines not figures of speech |
 | Microsoft Immersive Reader (https://learn.microsoft.com/en-us/azure/ai-services/immersive-reader/overview) | isolate content, read aloud, syllables, parts of speech, picture dictionary, translate | no idiom or non-literal detection; feature list reviewed, nothing flags figurative phrases |
-| ChatGPT / Gemini | can explain a phrase you paste | no detection (you must know to ask), the text leaves the device, the answer is unverified and not kept as a reading list |
+| Rewordify (https://rewordify.com/, limits at https://rewordify.com/helpwhatcannotdo.php) | zero-install, no-account page that pastes text or a URL and glosses difficult words, with display modes and a saved learning list | tested live on a paragraph with four idioms: all four untouched, and "stolen goods" mis-glossed; its own page says it "cannot ... Understand literary devices like metaphor, irony, and symbolism" and cannot help when every word is simple and high-frequency |
+| Word Discoverer (https://chromewebstore.google.com/detail/word-discoverer-maintaine/kkeljpjfnngnjmjmdkjojndelnhlnkmo, source https://github.com/GOODBOY008/word-discoverer) | Chrome extension that highlights rare English dictionary words and idioms on web pages, with a saved word list | installed ESL extension; highlights idioms but pairs them with a dictionary entry for the phrase, not a literal/intended comparison; no autism/accessibility framing |
+| ClariWord AI (https://chromewebstore.google.com/detail/clariword-ai/pmdgjllfflbjigjidjphniedgephfjei) | Chrome extension that highlights idioms on web pages and PDFs, gives AI explanations, and exports to Anki/Notion | installed ESL extension; sends the selected text to an AI service; no literal reading beside the intended one; no zero-install path |
+| Between (https://github.com/wuisabel-gif/between, live https://wuisabel-gif.github.io/between/, MIT, 2026) | zero-install local-heuristic page for autistic users: "WHAT THE WORDS SAY — Literal meaning" beside "BEYOND THE WORDS — Possible implied meanings" for one selected message, with confidence and a "possibilities, not verdicts" label | one selected message at a time, no idiom detection in running text, no phrase book, no dictionary meanings; a demo heuristic, not a language model |
+| Cuevera (https://chromewebstore.google.com/detail/cuevera-adhd-autism-neuro/pphpjnbekpkpfhbnhofpjkldoganikhn) | installed Chrome extension for neurodivergent adults: "understand subtext", including idioms and sarcasm, for pasted text | installed, AI-based, 10 checks a day free, no literal/intended pair, no offline path |
+| CogniRead (https://chromewebstore.google.com/detail/cogniread-adaptive-readin/jkjnhegpdklbecnnmnihpaicohmbmnkh) | installed Chrome extension that adapts web content for ADHD/dyslexia/autism, with a "Literal Language Mode" | installed, AI, broad page adaptation; no zero-install detection-and-definition pair |
+| QuickDef (https://chromewebstore.google.com/detail/quickdef-%E2%80%93-ai-dictionary/ioepkncpchchdiookgpkckafhfjcehke) | installed Chrome extension that defines a selected word or phrase with AI, including in PDFs | selection-based, so the reader must already suspect the phrase; AI; installed |
+| "Literally: The Daily Idiom Game" (https://devpost.com/software/literally-the-daily-idiom-game) | a daily game built on word-for-word idiom translation versus the real meaning | a game, not a reading occasion; shows the literal/intended pair is legible at a glance |
+| ChatGPT / Gemini | can explain a phrase you paste | no detection (you must know what to ask), the text leaves the device, the answer is unverifiable and not kept as a reading list; R13 shows the population already uses it and finds it "way too agreeable" |
 | WCAG 3.1.3 and COGA 4.4.4 (standards) | require/endorse a definition mechanism beside unusual phrases | most real messages ship without one; the standards do not provide the reader-side tool |
 
 ## What this changes for round 2
 
 1. The barrier is not "the definition is missing"; dictionaries are free and complete. The barrier is
-   that a figure of speech is invisible until it misleads, so the reader does not know what to look up,
-   and asking a person is the workaround that actually works today (R1).
+   that a figure of speech is invisible until it misleads, so the reader does not know what to look up.
+   The workarounds that actually work today are asking a person (R1) and handing the message to a
+   general AI to interpret what was meant (R13, three self-reports); the AI can be too agreeable to be a
+   check, and the person has to be present.
 2. A reader-side mechanism that *detects* the phrase in the text, shows the intended meaning next to a
-   literal reading, and keeps the phrase is the missing piece; WCAG 3.1.3 and COGA 4.4.4 name exactly
-   this mechanism (R3, R4), and no mainstream free tool inspected in this round does it (table above).
-3. Prior art exists for the *highlighting* half (fraze finder, idioms-highlighter, Constella) and for
-   the *definition* half (Cambridge, Wiktionary, Immersive Reader). The honest opening is the join:
-   detection plus meaning plus a personal phrase book, client-side, with no AI and no second person.
+   literal reading, and keeps the phrase is the missing piece; WCAG 3.1.3 and COGA 4.4.4/4.4.12 name
+   exactly this mechanism (R3, R4), and none of the free tools inspected in this round ships it in a
+   zero-install, no-account, no-AI form (table above).
+3. Prior art exists for the *highlighting* half (fraze finder, idioms-highlighter, Word Discoverer,
+   ClariWord AI, CogniRead, Constella) and for the *definition* half (Cambridge, Wiktionary, Immersive
+   Reader, Rewordify, QuickDef, Cuevera), and Between already shows a literal/implied pair zero-install
+   for one message. The honest opening is narrower than the first dossier said: automatic idiom
+   detection in running text plus both readings plus a private phrase book in a zero-install,
+   no-account, no-AI page. Rewordify is the closest zero-install competitor and it states its own limit
+   on metaphor; Between is the closest zero-install prior art and it does not detect.
 4. The reading-speed, focus, document-structure, cooking and page-clutter directions all lead back to
    crowded or Round 1 territory (R5-R12); the idiom lens is the direction this round can defend.
 
 ## Round 2 searches run
 
-- Arctic Shift / Reddit: r/autism (idioms, literal, metaphor), r/Dyslexia (lose, font, app, columns),
-  r/ADHD (reading, instructions, time, extension), r/autism (sensory, website, instructions),
+- Arctic Shift / Reddit: r/autism (idioms, literal, metaphor, chatgpt), r/Dyslexia (lose, font, app,
+  columns), r/ADHD (reading, instructions, time, extension), r/autism (sensory, website, instructions),
   r/accessibility (ADHD, cognitive), r/neurodiversity (tool, idiom), r/Blind (table), r/LowVision
   (reading). r/deaf and r/hardofhearing caption queries returned 422 rate-limit errors and are not
   cited.
@@ -446,22 +507,37 @@ back, so this round does not claim deaf evidence.
   language autism, idioms dataset json, english idioms json meaning, idiom dictionary json, reading
   focus ADHD, chunked reading app, math to speech accessibility; repositories inspected in the table
   above.
+- Chrome Web Store (search page and detail pages, via curl and a real browser): "idiom highlighter"
+  surfaced Word Discoverer and ClariWord AI; further queries surfaced Cuevera, CogniRead and QuickDef.
+  The store's search page is JavaScript-rendered, so "no extension does this" cannot be claimed, only
+  that the ones opened do not.
 - Devpost (`scripts/devpost_search.py`): "reading focus paragraph ADHD", "ADHD reading focus",
   "dyslexia reading", "reading companion ADHD", "study reading focus", "idiom figurative language",
-  "literal meaning phrases", "autism communication language"; the closest entries are BridgeLearn,
-  SavePoint, Constella, Pudding and BacaJelas.
-- Direct pages: WCAG 2.2 Understanding 3.1.3; W3C COGA 4.4.4; Microsoft Immersive Reader overview;
-  Microsoft Edge Read Aloud; FreeReader pricing; Speechify pricing; Goblin Tools; Cambridge Dictionary;
-  Wiktionary idioms category; EnglishCue datasets.
+  "literal meaning phrases", "autism communication language", "neurodivergent communication"; the
+  closest entries are BridgeLearn, SavePoint, Constella, Pudding, BacaJelas, EMpath, NeuroProxy,
+  Jargonaut and "Literally: The Daily Idiom Game".
+- Literature: Europe PMC/PubMed lookup for the 2025 scoping review (DOI 10.3390/bs15111556); the
+  abstract was read on the MDPI page and the Europe PMC core record (PMC12649625).
+- Direct pages: WCAG 2.2 Understanding 3.1.3; W3C COGA 4.4.4 and 4.4.12; Microsoft Immersive Reader
+  overview; Microsoft Edge Read Aloud; FreeReader pricing; Speechify pricing; Goblin Tools; Cambridge
+  Dictionary; Wiktionary idioms category; EnglishCue datasets; Rewordify and its "cannot do" page;
+  Between's repository and live demo.
 
 ## Round 2 unresolved
 
-- Whether literal-minded readers would paste a message into a tool at the moment it matters, or only
-  use it in a study session. The real fix is a browser extension that reads the page; the slice tests
-  the mechanism with a paste box first.
+- Whether literal-minded readers would choose this over the general AI chat they already paste into
+  (R13). Three self-reports show the behavior and the incumbent's weakness (too agreeable, reinforces
+  the first interpretation), but none shows a preference for this tool. The real fix is a browser
+  extension that reads the page; a paste box still requires the reader to suspect something is off.
 - How noisy the detection is on ordinary text. A phrase list produces false positives ("break the ice"
-  in a hockey report). The slice must show the literal reading and let the user dismiss a phrase.
+  in a hockey report). The slice must show the literal reading and let the user dismiss a phrase, and
+  must not pretend to know whether a given use was literal.
 - The size and quality of the bundled list: 255 idioms plus 327 phrasal verbs plus a curated set is a
-  starting point, not coverage. The slice should say what it knows and let the user add a phrase.
+  starting point, not coverage. Four of the phrases named in the demo ("drop the ball", "fell off the
+  truck", "wear your heart on your sleeve", "all thumbs") are not in the CC BY 4.0 dataset and have to
+  be written by hand, with attribution for the rest. The dataset has no literal-reading field, so the
+  "what the words say" half is authoring work, not data.
 - Whether the literal/figurative pair is more useful to an autistic reader than a plain definition
-  alone. R1 says the literal image persists, which suggests the pair; that is a hypothesis to test.
+  alone. R1 says the literal image persists, and R14 says a studied list does not transfer, which
+  suggests the pair; that is a hypothesis to test. The preference over ChatGPT, a person or the reader's
+  own note is the specific unobserved thing.

@@ -1,13 +1,16 @@
 # Candidate ideas
 
 Stage 1 dossier for Hack4Service: AcessHack. Evidence logs with quotes and limits:
-`evidence/stage-1/sources.md` (Round 1: S1-S9; Round 2: R1-R12). The independent review is in
-`evaluation/idea-cross-check.md` (`fireworks/nexus`, fresh session, 2026-12-07).
+`evidence/stage-1/sources.md` (Round 1: S1-S9; Round 2: R1-R14). The independent review is in
+`evaluation/idea-cross-check.md` (two fresh `fireworks/nexus` sessions, 2026-12-07).
 
 Round 1 ended with no recommendation: Preflight needed live validation and Ask Once was
 contradicted. Round 2 searched neurodiversity and cognitive-accessibility communities for a direction
-with a single-user payoff and a deterministic mechanism. It found one: **Idea C, a reader-side
-literal/figurative lens for idioms and figures of speech**.
+with a single-user payoff and a deterministic mechanism. It found one strong candidate, **C - a
+reader-side literal/figurative lens for idioms**, but both independent reviews returned `needs
+validation`, so nothing is shortlisted. The full C dossier is in `evidence/stage-1/idea-c-dossier.md`;
+its summary, the review's findings and the cheapest test are in "Search and rejections" and
+"Recommendation" below.
 
 ## Track comparison
 
@@ -112,17 +115,62 @@ Rejected directions, with the public observation that rejects them:
   it can scramble columns and tables, and a wrapper would be neither original nor trustworthy.
 - **Low-vision reading speed.** https://reddit.com/r/LowVision/comments/1c7868n/slow_reading/ is about
   magnification and speed; both are built in and add no new mechanism.
+- **C - Literal Lens (the Round 2 candidate, not shortlisted).** A reader-side tool that detects idioms
+  and figures of speech in pasted text, shows the intended meaning beside the literal reading, and keeps
+  a private phrase book; client-side, deterministic, no AI. Evidence:
+  https://reddit.com/r/autism/comments/1o07f4z/im_autistic_i_take_idioms_literally_sometimes/,
+  https://reddit.com/r/autism/comments/1nsmdir/neverending_idioms_from_neurotypicals/ and the
+  paste-into-AI habit at https://reddit.com/r/autism/comments/1x29y1c/. Two independent
+  `fireworks/nexus` reviews verified the pain and called the ten-second payoff mechanically sound, but
+  both returned **needs validation**: no source shows a reader choosing this over ChatGPT, a person or
+  their own note; the Round 2 "population already pastes messages into a tool" claim rested on one
+  automod-filtered post (two better self-reports were found later); and prior art is more occupied than
+  the first dossier said (Between is zero-install with a literal/implied pair but no detection; Cuevera,
+  CogniRead, QuickDef, Word Discoverer and ClariWord AI are installed extensions; Rewordify is
+  zero-install but its own page says it cannot handle metaphor and a live test left four idioms
+  untouched). Full dossier and the two reviews' findings:
+  `evidence/stage-1/idea-c-dossier.md` and `evaluation/idea-cross-check.md`. The test that would move it
+  to supported: three literal-minded readers with their own message, and at least one saying they would
+  paste a real message here before replying.
 
 Prior art inspected for Idea C (absorb and beat, not reject):
 
+- Rewordify: zero-install, no-account page that pastes text or a URL and glosses difficult words, with
+  display modes and a saved learning list. Its own page says it "cannot ... Understand literary
+  devices like metaphor, irony, and symbolism"; a live test on a paragraph with four idioms left all
+  four untouched and mis-glossed "stolen goods". https://rewordify.com/ and
+  https://rewordify.com/helpwhatcannotdo.php
+- Word Discoverer: a Chrome extension that highlights rare English dictionary words and idioms on web
+  pages, with a saved word list. Installed, ESL-framed, no literal/intended comparison.
+  https://chromewebstore.google.com/detail/word-discoverer-maintaine/kkeljpjfnngnjmjmdkjojndelnhlnkmo
+  (source https://github.com/GOODBOY008/word-discoverer)
+- ClariWord AI: a Chrome extension that highlights idioms on web pages and PDFs, gives AI explanations
+  and exports to Anki/Notion. Installed, sends the selected text to an AI service, no literal reading.
+  https://chromewebstore.google.com/detail/clariword-ai/pmdgjllfflbjigjidjphniedgephfjei
+- Between: zero-install, local-heuristic, autism-first page that shows "WHAT THE WORDS SAY — Literal
+  meaning" beside "BEYOND THE WORDS — Possible implied meanings" for one selected message, with a
+  "possibilities, not verdicts" trust cue. No idiom detection in running text and no phrase book.
+  https://github.com/wuisabel-gif/between and https://wuisabel-gif.github.io/between/
+- Cuevera: installed Chrome extension for neurodivergent adults that answers "What do they mean?",
+  including idioms and subtext; AI-based, 10 checks a day free.
+  https://chromewebstore.google.com/detail/cuevera-adhd-autism-neuro/pphpjnbekpkpfhbnhofpjkldoganikhn
+- CogniRead: installed Chrome extension that adapts web content for ADHD/dyslexia/autism, with a
+  "Literal Language Mode"; AI, installed.
+  https://chromewebstore.google.com/detail/cogniread-adaptive-readin/jkjnhegpdklbecnnmnihpaicohmbmnkh
+- QuickDef: installed Chrome extension that defines a selected word or phrase with AI, including in
+  PDFs; selection-based, so the reader must already suspect the phrase.
+  https://chromewebstore.google.com/detail/quickdef-%E2%80%93-ai-dictionary/ioepkncpchchdiookgpkckafhfjcehke
 - fraze finder: client-side, offline highlighting and listing of collocations, chunks, idioms and
   phrasal verbs for ESL lexical awareness. MIT, last push 2017.
   https://github.com/monolithpl/fraze-finder (live: https://monolithpl.github.io/fraze-finder/).
-- idioms-highlighter: a toy that underlines idioms from a 224-item list while you type.
-  https://github.com/usbcisthebest/idioms-highlighter
+- idioms-highlighter: a toy that underlines idioms from a 224-item list while you type; the page never
+  displays the definitions. https://github.com/usbcisthebest/idioms-highlighter
 - Constella: pastes a message, highlights phrases "people often read differently" such as "soon" and
   "make it better", and suggests a friendly question; the employee and manager then compare what each
   understood. https://devpost.com/software/constella-oim89h
+- "Literally: The Daily Idiom Game": a game built on word-for-word idiom translation versus the real
+  meaning; shows the pair reads instantly, but it is not a reading occasion.
+  https://devpost.com/software/literally-the-daily-idiom-game
 - Cambridge Dictionary idioms: https://dictionary.cambridge.org/dictionary/english/idiom
 - Wiktionary Category:English idioms: https://en.wiktionary.org/wiki/Category:English_idioms
 - EnglishCue idioms dataset (CC BY 4.0, 255 idioms with plain meanings, examples, register, topic):
@@ -131,79 +179,36 @@ Prior art inspected for Idea C (absorb and beat, not reject):
   dictionary, translate; no idiom or non-literal detection.
   https://learn.microsoft.com/en-us/azure/ai-services/immersive-reader/overview
 - W3C WCAG 2.2 SC 3.1.3 Unusual Words: https://www.w3.org/WAI/WCAG22/Understanding/unusual-words.html
-- W3C COGA "Making Content Usable" 4.4.4 Use Literal Language: https://www.w3.org/TR/coga-usable/
-
-## Idea C: Literal Lens (working name)
-
-- User: an autistic adult or other literal-minded reader (the same mechanism also helps deaf and ESL
-  readers) who reads English messages, instructions and articles and takes figures of speech literally;
-  no diagnosis is required and the product never asks for one. The concrete case is the r/autism OP
-  reading "fell off the truck" as a real truck and the commenter who keeps a handwritten idiom note.
-- Problem: a figure of speech is invisible until it misleads. The reader does not know which phrases to
-  look up, so they take the words literally, ask a person, or keep a manual list. The cost is
-  misunderstanding at work or school, asking (which can feel like exposure), and a lookup that breaks
-  the reading. Knowing the idiom does not remove the literal image, so the tool must show both readings
-  side by side rather than scold.
-- First-hand evidence: https://reddit.com/r/autism/comments/1o07f4z/im_autistic_i_take_idioms_literally_sometimes/
-  ("I realize the point of these sayings is to apply additional implied meanings beyond the words, but
-  that's exactly what I struggle with"; the reply that keeps "a small note of idioms with a simple
-  example"; "wears their heart on their sleeve"; "all thumbs") and
-  https://reddit.com/r/autism/comments/1nsmdir/neverending_idioms_from_neurotypicals/ ("I've tried
-  gathering a somewhat comprehensive list and actively learning them, but I constantly hear a new
-  one"). Standard: WCAG 2.2 SC 3.1.3 requires a mechanism for idioms and COGA 4.4.4 endorses a pop-up
-  definition beside non-literal text and names the consequence ("cannot do her job as needed").
-- Today they: ask a colleague, friend or parent ("most people explain without fuss"), keep a paper or
-  phone note of idioms, google the phrase after they notice it, avoid idioms in their own writing, or
-  simply answer the literal reading and find out later. R5 shows the same population already pays for
-  reading aids, so a free, private mechanism is not a new habit to learn.
-- Best alternative: a dictionary lookup (Cambridge, Wiktionary) is complete but requires the reader to
-  suspect the phrase and leave the message; a general AI chat explains a phrase you already doubt and
-  takes the text off the device; Microsoft Immersive Reader defines single words and parts of speech
-  but does not detect idioms; fraze finder highlights chunks and idioms offline but gives no meaning
-  and is an ESL lexical-awareness toy from 2017; Constella, a past hackathon entry, highlights vague
-  phrases and suggests a question to a manager but deliberately never gives the meaning and needs the
-  other person to answer.
-- Reason to switch: it answers the "literal or figurative?" question inside the text, before the reader
-  misreads it, privately and instantly, and keeps the phrases they meet. Nothing inspected does the
-  join of detection, meaning and a personal phrase book, client-side, with no AI and no second person.
-- Try-it moment: open the sample message; four phrases are underlined in the text; press one and see
-  "dropped the ball — what people usually mean: failed to do something you were responsible for"
-  beside "what the words say: a ball fell"; the phrase is in My phrases; paste your own message and it
-  works the same. The judge can do this in under ten seconds and keep the result.
-- Core flow: (1) open the sample or paste a message/article; (2) the text renders verbatim with possible
-  figures of speech underlined and a count announced; (3) press a phrase (mouse, Tab+Enter) to see the
-  usual meaning, an example, and "was it literal here?"; (4) keep it in My phrases with an optional
-  note, or dismiss it; (5) reopen My phrases to review, copy or export; (6) add a missed phrase to a
-  personal list stored locally.
-- Feasibility: one static React/Vite/TypeScript app, no backend, no account, no runtime API, no upload;
-  a bundled list of about 700 phrases (255 idioms from the CC BY 4.0 EnglishCue dataset with
-  attribution, 327 phrasal verbs from the same source, and about 120 curated entries including "fell
-  off the truck", "drop the ball", "wear your heart on your sleeve", "play it by ear"); a longest-match
-  phrase matcher with explicit inflected variants; localStorage for the phrase book and dismissals;
-  copy and .txt/.md export. The parser only claims the phrases in its list, shows the literal reading
-  on ambiguous entries, and lets the reader add what it missed.
-- Rubric fit: Impact (a specific, recurring, invisible barrier with an observed workaround and a
-  standards hook); Originality (the literal/intended pair plus the phrase book, credited against fraze
-  finder, idioms-highlighter, Constella, Immersive Reader and dictionary lookups); Execution (static,
-  instant, offline after load, keyboard-first, deployable on a free host); Accessibility (native
-  controls, visible focus, live-region counts, 16px+ text, AA contrast, 390px layout, reduced motion,
-  no diagnosis, user-controlled settings, and the product is itself an accessible reading surface).
-- Kill criterion: if three literal-minded readers try their own messages and say the highlights are
-  wrong or too noisy, and at least two prefer asking a person or their current note, kill it. If the
-  highlights are right but the phrase book goes unused, keep the lens and drop the phrase-book claim.
+- W3C COGA "Making Content Usable" 4.4.4 Use Literal Language and 4.4.12 Explain Implied Content:
+  https://www.w3.org/TR/coga-usable/
+- 2025 scoping review of figurative language in autism (Behav Sci 15(11):1556):
+  https://doi.org/10.3390/bs15111556
 
 ## Recommendation
 
-- Decision: shortlist
+- Decision: no recommendation
 
-**Idea C** is the one shortlisted candidate. It is the only direction this round where the first-hand
-pain, the standards hook and the missing capability line up for a single user in one session, with a
-deterministic mechanism and no paid runtime API. The strongest other option, Preflight (A), lost
-because its payoff depends on a teacher acting on a note and its copy is already hand-built; the
-read-along direction lost because Speechify, FreeReader and Edge already ship the exact feature; the
-reading-session, stepper, table, reflow, calm-page and recipe directions all lead back to crowded or
-Round 1 territory. Full rejections with links are above.
+No candidate has a `supported` verdict from the independent review, so nothing is shortlisted. **C -
+Literal Lens** is the strongest Round 2 candidate and the only one worth a test, but two fresh
+`fireworks/nexus` reviews returned **needs validation**: the pain is verified and the ten-second payoff
+is mechanically demonstrable, yet no source shows a reader choosing this over ChatGPT, a person or
+their own note, and prior art is more occupied than the first dossier said (Between, Cuevera, CogniRead,
+QuickDef, Word Discoverer, ClariWord AI, Rewordify). The gate therefore cannot offer it for approval.
 
-The claim that still needs a test: whether a literal-minded reader will paste a message into a tool at
-the moment it matters, and whether detection plus meaning plus a phrase book is better than asking a
-person. Stage 2's contract must make the try-it moment and the kill criterion measurable.
+**Why the other options lost.** Preflight (A, Round 1) also needs validation, and its payoff depends on
+a teacher acting; the read-along direction is already shipped by Speechify's free tier, FreeReader and
+Edge; the reading-session, stepper, table, reflow, calm-page, recipe and low-vision directions are
+crowded, Round 1 territory, or not buildable as a clean slice. Full rejections with links are above.
+
+**The cheapest test that would change the verdict.** Put a working demo of the lens in front of three
+literal-minded readers, each with a message of their own, and record two things: (a) are the highlights
+right and not noisy on their text; (b) does at least one say they would paste a real message here before
+replying instead of ChatGPT or their note. (a) failing on their own messages moves it to `contradicted`;
+one "I would use this before replying" moves it to `supported`. A cheaper mechanical pre-test is 20 real
+messages through the matcher, measuring hit rate and false positives; it tests the payoff, not the
+preference.
+
+The full Idea C dossier and both reviews' findings are in `evidence/stage-1/idea-c-dossier.md` and
+`evaluation/idea-cross-check.md`. The human decides: run that validation round (the builder can prepare
+a clickable demo and the test script in `evidence/stage-1/validation/`, not the product), start a new
+discovery round for a different direction, or stop. No build starts before the verdict is `supported`.

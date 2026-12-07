@@ -1,15 +1,10 @@
 {
   "stage": 1,
   "title": "Idea selection",
-  "exit": 1,
-  "at": "2026-12-07T09:38:48+00:00",
-  "failed": [
-    {
-      "check": "idea C is supported by the independent review",
-      "detail": ""
-    }
-  ],
+  "exit": 10,
+  "at": "2026-12-07T09:55:20+00:00",
+  "failed": [],
   "human": [
-    "Pick one idea. Write it to project/brief.md and set `human_approved_idea: yes` in STATE.md."
+    "No idea cleared the evidence and product review. Start a new discovery round or stop."
   ]
 }
