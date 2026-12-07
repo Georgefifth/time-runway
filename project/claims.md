@@ -15,6 +15,6 @@ Kind is one of: `cmd` (command that must exit 0), `file` (path that must exist),
 | TypeScript strict-mode type check passes | npm run typecheck | cmd |
 | The page makes zero third-party requests at runtime and bundles its fonts | evidence/eval/slice-r3/network.json | file |
 | The clock, cue and chime are computed from the device clock, and the bundled sample is labelled "Example" | src/main.ts | file |
-| The background-tab case was not observed in headless Chromium; the throttled-recovery path was checked instead | evidence/slice/notes.md | file |
+| Background-tab behaviour was observed in a headed Edge two-tab run (`document.hidden` true for 95 s, cue correct on return); headless Chromium could not produce the hidden state | evidence/slice/c18-headed.json | file |
 | The deployed build passes the browser probe with no console errors and no mobile overflow | evidence/probe/latest.json | file |
 | MIT license at the repository root | LICENSE | file |

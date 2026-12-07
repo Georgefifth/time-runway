@@ -74,12 +74,13 @@ Tests: `npm test` (Vitest). Type check: `npm run typecheck`.
   closed, nothing fires.
 - **The native time field follows your locale.** On an en-US system it may show AM/PM, while the runway prints
   24-hour time. The form says so next to the field, and the stored value is the same time either way.
-- **Background-tab behaviour was not observed in headless Chromium.** `document.visibilityState` could not be
-  made `hidden` in the headless browsers available here, so the two-tab case is not claimed as verified. What was
-  checked instead: after a 30-second main-thread block across the lead instant, the first state read on the next
-  frame after a `visibilitychange` was already the correct cue with the right sentence and one live announcement.
-  The page re-computes from the clock on `visibilitychange`, `focus` and `pageshow`, so it never accumulates a
-  stale countdown.
+- **Background tabs were checked in a real browser.** In a headed Microsoft Edge window with two tabs, the runway
+  tab was hidden for 95 seconds across the lead instant: `document.hidden` was `true` while it was away, the cue
+  fired during that time, and on the first frame after returning the card was already the cue with the correct
+  sentence. A 50 ms sample for one second never disagreed with the clock by more than a minute. Headless Chromium
+  could not produce the hidden state (an attached DevTools session keeps tabs visible), so that part is not
+  claimed for headless runs; the page re-computes from the clock on `visibilitychange`, `focus` and `pageshow`,
+  so it never accumulates a stale countdown.
 
 ## Prior art
 

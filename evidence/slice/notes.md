@@ -43,9 +43,12 @@ Screenshots (live URL, real browser):
 
 - Nothing is mocked. The chime is generated with Web Audio (two tones) and is off by default; a blocked
   AudioContext is swallowed so the cue still works.
-- The background-tab case could not be forced in headless Chromium (`document.hidden` stayed false with two
-  tabs), so it is **not observed**. The handler recomputes on `visibilitychange`, `focus` and `pageshow` from the
-  clock, but the evaluator should treat the hidden-tab behaviour as unproven until seen on a real machine.
+- The background-tab case is observed in a headed browser: in Microsoft Edge on the X11 display with two real
+  tabs, `document.hidden` was `true` for 95 s across the lead instant, and the cue was already showing with the
+  correct sentence on the first frame after the return (`c18-headed.json`, `c18-headed.png`). Headless Chromium
+  cannot produce the hidden state because an attached DevTools session keeps tabs visible, so that path remains
+  unproven for headless automation; the handler recomputes on `visibilitychange`, `focus` and `pageshow` from the
+  clock.
 - The native time picker's visual opening is browser chrome and is not automated; the field is a native
   `input[type=time]` that accepts typed `HH:MM`.
 - One visual-refinement round ran (`evidence/visual-refine/round-01.md`, `fireworks/firerouter`, grade

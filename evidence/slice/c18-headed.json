@@ -1,0 +1,385 @@
+{
+  "live_url": "https://hack4service-neurohack.vercel.app/",
+  "test_clock": "2026-12-07T14:19:40",
+  "started": "2026-12-07T11:54:37.129Z",
+  "window": "0x2a00004 \"Time Runway \u2014 see how long until your next event and 1 more page - Profile 1 - Microsoft\u200b Edge\": (\"microsoft-edge (/tmp/opencode/edge-c18-profile4)\" \"Microsoft-edge\")  1824x2056+152+84  +152+84",
+  "before_switch": {
+    "hidden": false,
+    "state": "runway",
+    "figure": "11 min"
+  },
+  "switched_away": "2026-12-07T11:54:45.041Z",
+  "switched_back": "2026-12-07T11:56:20.095Z",
+  "log": [
+    {
+      "ev": "armed",
+      "t": 1796644482291,
+      "iso": "2026-12-07T11:54:42.291Z",
+      "hiddenAtEvent": false,
+      "hidden": false,
+      "vis": "visible",
+      "state": "runway",
+      "figure": "11 min",
+      "expectedMinutes": 11,
+      "sentence": null,
+      "card": "C18 Check\n\u00b7\n14:30\n\nYour event\n11 min\nleft until C18 Check\nNow\n10 min\n14:19\n14:30\nPreview the 10-minute cue\nUse my own event\n\nSaved in this browser only. Forget this event"
+    },
+    {
+      "ev": "visibilitychange-sync",
+      "t": 1796644485042,
+      "iso": "2026-12-07T11:54:45.042Z",
+      "hiddenAtEvent": true,
+      "hidden": true,
+      "vis": "hidden",
+      "state": "runway",
+      "figure": "11 min",
+      "expectedMinutes": 11,
+      "sentence": null,
+      "card": "C18 Check\n\u00b7\n14:30\n\nYour event\n11 min\nleft until C18 Check\nNow\n10 min\n14:19\n14:30\nPreview the 10-minute cue\nUse my own event\n\nSaved in this browser only. Forget this event"
+    },
+    {
+      "ev": "visibilitychange-sync",
+      "t": 1796644580094,
+      "iso": "2026-12-07T11:56:20.094Z",
+      "hiddenAtEvent": false,
+      "hidden": false,
+      "vis": "visible",
+      "state": "cue",
+      "figure": null,
+      "expectedMinutes": 9,
+      "sentence": "C18 Check is in 10 minutes.",
+      "card": "Get ready\n\nC18 Check is in 10 minutes.\n\nFinish the sentence, then close the tab.\n\nI've switched\n5 more minutes\nBack to the runway\n\n14:30\ntoday"
+    },
+    {
+      "ev": "visibilitychange-raf",
+      "t": 1796644485042,
+      "iso": "2026-12-07T11:54:45.042Z",
+      "hiddenAtEvent": true,
+      "hidden": false,
+      "vis": "visible",
+      "state": "cue",
+      "figure": null,
+      "expectedMinutes": 9,
+      "sentence": "C18 Check is in 9 minutes.",
+      "card": "Get ready\n\nC18 Check is in 9 minutes.\n\nFinish the sentence, then close the tab.\n\nI've switched\n5 more minutes\nBack to the runway\n\n14:30\ntoday"
+    },
+    {
+      "ev": "visibilitychange-raf",
+      "t": 1796644580094,
+      "iso": "2026-12-07T11:56:20.094Z",
+      "hiddenAtEvent": false,
+      "hidden": false,
+      "vis": "visible",
+      "state": "cue",
+      "figure": null,
+      "expectedMinutes": 9,
+      "sentence": "C18 Check is in 9 minutes.",
+      "card": "Get ready\n\nC18 Check is in 9 minutes.\n\nFinish the sentence, then close the tab.\n\nI've switched\n5 more minutes\nBack to the runway\n\n14:30\ntoday"
+    }
+  ],
+  "attribute_changes": [
+    {
+      "t": 1796644502592,
+      "iso": "2026-12-07T11:55:02.592Z",
+      "state": "cue"
+    }
+  ],
+  "figure_samples": [
+    {
+      "t": 1796644580147,
+      "iso": "2026-12-07T11:56:20.147Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644580197,
+      "iso": "2026-12-07T11:56:20.197Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644580247,
+      "iso": "2026-12-07T11:56:20.247Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644580297,
+      "iso": "2026-12-07T11:56:20.297Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644580347,
+      "iso": "2026-12-07T11:56:20.347Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644580397,
+      "iso": "2026-12-07T11:56:20.397Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644580447,
+      "iso": "2026-12-07T11:56:20.447Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644580497,
+      "iso": "2026-12-07T11:56:20.497Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644580547,
+      "iso": "2026-12-07T11:56:20.547Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644580597,
+      "iso": "2026-12-07T11:56:20.597Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644580647,
+      "iso": "2026-12-07T11:56:20.647Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644580697,
+      "iso": "2026-12-07T11:56:20.697Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644580747,
+      "iso": "2026-12-07T11:56:20.747Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644580797,
+      "iso": "2026-12-07T11:56:20.797Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644580847,
+      "iso": "2026-12-07T11:56:20.847Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644580897,
+      "iso": "2026-12-07T11:56:20.897Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644580947,
+      "iso": "2026-12-07T11:56:20.947Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644580997,
+      "iso": "2026-12-07T11:56:20.997Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644581047,
+      "iso": "2026-12-07T11:56:21.047Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644581097,
+      "iso": "2026-12-07T11:56:21.097Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644581147,
+      "iso": "2026-12-07T11:56:21.147Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644581197,
+      "iso": "2026-12-07T11:56:21.197Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    },
+    {
+      "t": 1796644581247,
+      "iso": "2026-12-07T11:56:21.247Z",
+      "figure": null,
+      "sentence": "C18 Check is in 9 minutes.",
+      "cueMinutes": 9,
+      "expectedMinutes": 9,
+      "hidden": false,
+      "state": "cue"
+    }
+  ],
+  "after_switch": {
+    "hidden": false,
+    "vis": "visible",
+    "state": "cue",
+    "figure": null,
+    "sentence": "C18 Check is in 9 minutes.",
+    "card": "Get ready\n\nC18 Check is in 9 minutes.\n\nFinish the sentence, then close the tab.\n\nI've switched\n5 more minutes\nBack to the runway\n\n14:30\ntoday",
+    "now": 1796644582629
+  },
+  "finished": "2026-12-07T11:56:22.734Z",
+  "summary": {
+    "browser": "Time Runway \u2014 see how long until your next event and 1 more page - Profile 1 - Microsoft\u200b Edge",
+    "hidden_true_entry": {
+      "ev": "visibilitychange-sync",
+      "t": 1796644485042,
+      "iso": "2026-12-07T11:54:45.042Z",
+      "hiddenAtEvent": true,
+      "hidden": true,
+      "vis": "hidden",
+      "state": "runway",
+      "figure": "11 min",
+      "expectedMinutes": 11,
+      "sentence": null,
+      "card": "C18 Check\n\u00b7\n14:30\n\nYour event\n11 min\nleft until C18 Check\nNow\n10 min\n14:19\n14:30\nPreview the 10-minute cue\nUse my own event\n\nSaved in this browser only. Forget this event"
+    },
+    "return_entry": {
+      "ev": "visibilitychange-sync",
+      "t": 1796644580094,
+      "iso": "2026-12-07T11:56:20.094Z",
+      "hiddenAtEvent": false,
+      "hidden": false,
+      "vis": "visible",
+      "state": "cue",
+      "figure": null,
+      "expectedMinutes": 9,
+      "sentence": "C18 Check is in 10 minutes.",
+      "card": "Get ready\n\nC18 Check is in 10 minutes.\n\nFinish the sentence, then close the tab.\n\nI've switched\n5 more minutes\nBack to the runway\n\n14:30\ntoday"
+    },
+    "hidden_seconds": 95.1,
+    "first_frame_after_return": {
+      "state": "cue",
+      "sentence": "C18 Check is in 9 minutes.",
+      "expectedMinutes": 9,
+      "delta_minutes": 0,
+      "frame": "requestAnimationFrame scheduled by the visibilitychange handler, run after the app's own window listener"
+    },
+    "attribute_changes_after_visibilitychange": 1,
+    "figure_samples": 23,
+    "figure_samples_agree": true,
+    "reloads_during_test": 0,
+    "screenshot": "evidence/slice/c18-headed.png",
+    "method": "System Microsoft Edge, headed on X11 display :0, two real tabs. CDP was attached only to seed and inject, then detached before the tab switch, because an attached DevTools session suppresses document.visibilityState changes in this Chromium build. A visibilitychange listener, a mutation observer on #app[data-state] and a 50 ms sampler ran in the page; CDP was reattached after the return to read the log.",
+    "pre_handler_return_entry": {
+      "ev": "visibilitychange-sync",
+      "t": 1796644580094,
+      "iso": "2026-12-07T11:56:20.094Z",
+      "hiddenAtEvent": false,
+      "hidden": false,
+      "vis": "visible",
+      "state": "cue",
+      "figure": null,
+      "expectedMinutes": 9,
+      "sentence": "C18 Check is in 10 minutes.",
+      "card": "Get ready\n\nC18 Check is in 10 minutes.\n\nFinish the sentence, then close the tab.\n\nI've switched\n5 more minutes\nBack to the runway\n\n14:30\ntoday"
+    }
+  }
+}
