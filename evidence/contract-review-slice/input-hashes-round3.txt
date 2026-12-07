@@ -1,0 +1,14 @@
+# sha256 + lines of each slice-review input at round 3
+2026-12-07T10:14:16Z
+3adb5715ec3089547b71ccd36ea4dd7d94d2ed1918e9618983b4b470652e8ca3  project/brief.md
+7de22ad7900a016a57fa9ac24ad0616912cd7192da84a2fc7aa70e4d06a43fb2  project/spec.md
+f7379306247c9e2c2b2816781c279d21aad98dd72337b54ac45f0d4496f3ebec  design/direction.md
+38bf47779056d0209da184477d137f9231ee7b42270630919c3bab7692e6f0ab  design/ux-contract.md
+606dbc642364261737bbe82e7519937c8ae830ecee061e5b0fd778bd52b8ae6e  contracts/slice.md
+
+   19 project/brief.md
+   84 project/spec.md
+   59 design/direction.md
+   70 design/ux-contract.md
+   67 contracts/slice.md
+  299 total
