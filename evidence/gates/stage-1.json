@@ -1,0 +1,15 @@
+{
+  "stage": 1,
+  "title": "Idea selection",
+  "exit": 1,
+  "at": "2026-12-07T09:38:48+00:00",
+  "failed": [
+    {
+      "check": "idea C is supported by the independent review",
+      "detail": ""
+    }
+  ],
+  "human": [
+    "Pick one idea. Write it to project/brief.md and set `human_approved_idea: yes` in STATE.md."
+  ]
+}

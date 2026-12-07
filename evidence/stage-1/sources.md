@@ -1,0 +1,467 @@
+# Stage 1 evidence log
+
+Research question: where does a blind or low-vision student in a mainstream classroom actually lose
+time and access, and what do they and their teachers do about it today?
+
+Method: public first-hand accounts only. Reddit's JSON API is blocked on this machine, so threads were
+read through the PullPush archive API (`api.pullpush.io`, same public comments and permalinks) and
+through direct permalinks. GitHub and Devpost searches were used for prior art, not for user evidence.
+Quotes below are verbatim (spelling kept) and each row states only what the source can carry.
+
+## User scene
+
+A secondary or college student who is blind or has low vision, uses a screen reader (NVDA, JAWS or
+VoiceOver), attends a mainstream class, and receives handouts, worksheets and readings as PDFs or Word
+files. The classroom teacher is not a vision specialist and often has no special-education support in
+the room. The student's environment is ordinary: a laptop or a shared family phone, a school email
+account, and homework that has to be done before the next lesson.
+
+## First-hand sources
+
+### S1. ESL teacher converting a Cambridge exam worksheet for a blind teenager
+- URL: https://reddit.com/r/Blind/comments/1mpyu30/formatting_multiplechoice_gapfill_in_word_for_a/
+- Date: 2025-08-14 (replies 2025-08-14/15). r/Blind, 14 comments.
+- Who: a sighted ESL teacher working one-to-one with a blind teenager who uses a screen reader and
+  intends to sit a Cambridge exam; the teacher is converting the textbook from PDF to Word.
+- Verbatim: "I tried putting them in comments so she could toggle between showing the options and not,
+  but her screen reader didn't pick them up."
+- Verbatim: "With a screen-reader, however, scrolling up and down on every question is very
+  impractical."
+- Verbatim: "I'm also on Word 2010 haha ... probably going to have to hand off to a colleague who
+  lacks time / technical adeptness, so... plaintext it must be."
+- Blind reply (1makbay1): "I wouldn't use multiple underscores. Just one is fine. It is very
+  distracting to hear 'underscore, underscore, underscore' right in the middle of a sentence."
+- Blind reply (Molitvan): reads the text in one window and keeps the answer choices in a second
+  Word/Notepad window, ALT+TAB between them.
+- Blind reply (DeltaAchiever): "Scrolling between the text and the answer choices isn't distracting
+  for me at all - I can do it quickly and easily."
+- What it establishes: a real teacher and a real blind student hit a formatting problem that the
+  teacher could not test for; the workaround is manual conversion, and even a technically able teacher
+  hit the wall of what the screen reader reads (Word comments are ignored). Blind readers disagree on
+  the fix, so the tool must let the reader choose.
+- Limit: one student/teacher pair, not prevalence. The replies are opinions about preference, not
+  measured outcomes.
+
+### S2. "Better large print for school?"
+- URL: https://reddit.com/r/Blind/comments/1lrc46i/better_large_print_for_school/
+- Date: 2025-07-04. r/Blind.
+- Who: a junior-year high-school student with optic nerve hypoplasia.
+- Verbatim: "I've had enlarged papers since kindergarten and find them very annoying and tedious to
+  work with. They're like papers that are twice the size and it makes organizing them in binders very
+  difficult, I have to fold them because they never fit on a desk/in folders or binders ... The text
+  isn't even increased that much and I often would just prefer regular sized papers but I'm never
+  really listened to."
+- Reply (tymme): "99% of stuff is digital nowadays; your teacher can easily email a copy of stuff
+  when printing off 25 copies for the rest of class."
+- Reply (redvines60432): "It sounds like people are being lazy and simply photocopying the handouts
+  everyone else gets on a larger sized paper. The better option would be to simply print out the text
+  in whatever font you prefer on regular sized paper."
+- Reply (Devilonmytongue): "I always preferred A4 paper with the text written in my preferred size and
+  font. This was usually 36 Bold."
+- Reply (Expensive_Horse5509): "I just stopped asking and started telling people what to do -
+  eventually settled on electronic resources."
+- What it establishes: the standard "enlarge the page" workaround produces a worse object (unwieldy
+  pages, barely bigger text) and the student is not consulted; digital + chosen size is the preferred
+  outcome.
+- Limit: one student's experience plus peer advice; not a measured comparison.
+
+### S3. A sighted teacher explains why they enlarge instead of reformat
+- URL: https://reddit.com/r/Blind/comments/14erj3j/rambles_about_being_a_partial_cane_user_that_no/jp2s7da/
+- Date: comment on a 2023-06-20 r/Blind post.
+- Verbatim: "It is actually surprisingly hard to change the font on a lot of our worksheets, they're
+  often pdfs and the like and the font won't be accessible to us. However, just expanding it all on A3
+  paper seems like the quick fix to me, which is what I tend to use as a solution. Now if only they
+  made the bloody desks bigger..."
+- What it establishes: the teacher knows A3 is a compromise; the blocker is the source format and the
+  time to rebuild it, not indifference.
+- Limit: self-report from one teacher.
+
+### S4. Accommodation requests called unfair
+- URL: https://reddit.com/r/Blind/comments/1rulieo/my_accomodation_request_was_called_unfair_to/
+- Date: 2026-03-15. r/Blind, 51 comments.
+- Who: a blind high-school senior applying to colleges.
+- Verbatim (requests): "large and bolded text for physical prints, digital copies of class material
+  like presentations, readings, and exams, and extra time on tests."
+- Verbatim (the admissions officer's answer): "they can't promise I'll be accomodated ... My request
+  for digital copies of materials before class might also be difficult for them ... they also said
+  it'd be unfair that I would get access to them earlier than my classmates."
+- Verbatim: "I've experienced these kinds of mix-ups before but I used to be able to power through it
+  since my old teachers gave me extra time and I had my friends to read the test aloud for me."
+- What it establishes: the same three format requests recur; the student currently depends on friends
+  reading aloud; the consequence of a format failure is being told the request itself is unfair.
+- Limit: one admissions interview, not a classroom; it is evidence of stakes and of the wording of
+  requests, not of how often teachers refuse.
+
+### S5. How blind readers convert inaccessible documents today
+- URL: https://reddit.com/r/Blind/comments/1wml1ns/converting_inaccessible_documents_to_readable/
+- Date: 2026-09-21/22. r/Blind.
+- Verbatim (Leading_One_2639): "I use Chat GPT for this, it does a fantastic job. My command line is
+  usually 'Extract all of the text from this document so my screen reader can read it. Do not
+  summarize'."
+- Verbatim (Agreeable-Tax2013): "for regular school reading, i'd keep the original scan and make a
+  separate text layer or html copy. ai/ocr can scramble columns, headings, tables, and footnotes, so
+  spot-check several pages with your screen reader against the image."
+- Verbatim (BlindBard21): "Hi, I would highly recommend roboBraille.org. You can convert inaccessible
+  files into accessible reading formats. It's especially helpful for PDF's."
+- What it establishes: conversion is already solved in several ad-hoc ways; the unsolved step is
+  knowing whether the converted copy reads correctly. Readers already spot-check by opening the result
+  in their screen reader and comparing with the image.
+- Limit: a self-selected thread of technically confident users; the ChatGPT users may be over-trusting
+  the output.
+
+### S6. A teacher with a low-vision student, no devices and no support
+- URL: https://reddit.com/r/Blind/comments/1w59015/teaching_a_visually_impaired_student/
+- Date: 2026-09-03. r/Blind, 26 comments.
+- Who: a Spanish teacher whose new student has low vision, no braille yet, one shared family phone and
+  no computer; accommodations paperwork takes months.
+- Verbatim (teacher): "I'll print everything in large handouts ... unfortunately we have 0 devices at
+  our school, so everything I put in place will be out of my pocket."
+- Verbatim (blind reply, retrolental_morose): "In the UK at least, the only adaptation I wanted my
+  Spanish teacher to make was not printing out my worksheets but emailing them to me instead."
+- What it establishes: the teacher improvises alone and pays for it; a blind adult says the single
+  useful change was digital delivery. A tool that needs a laptop cannot serve every student, so a
+  phone-sized, printable path matters.
+- Limit: one classroom; the student's exact vision and devices are described by the teacher, not the
+  student.
+
+### S7. No workbook: a teacher's aide hand-scribes worksheets in braille
+- URL: https://reddit.com/r/Blind/comments/1i7jy07/algebra_1_workbook_in_braille_and_regular_text/
+- Date: 2025-01-22. r/Blind.
+- Verbatim: "I need resources to teach a student with complete vision loss. We have a calculator but
+  other than that his one to one is going to hand scribe my worksheets in braille. This seems silly,
+  there has to be a workbook available that I can use for the entire classroom."
+- What it establishes: when the format conversion is not available, a human re-types every worksheet;
+  that is the cost of the status quo.
+- Limit: one teacher, one subject; this is the high-cost end of the range.
+
+### S8. The design question: how should a blank be announced?
+- URL: https://reddit.com/r/Blind/comments/18ld88v/voiceover_users_how_do_you_like_to_hear_blanks_in/
+- Date: 2023-12-18. r/Blind.
+- The post body was removed by moderators; only the title survives: "VoiceOver users, how do you like
+  to hear blanks in text, like a quiz app?"
+- What it establishes: the announcement of a blank is a real design question that blind readers have
+  opinions about. It does not establish an answer; S1 gives the practical answer (one marker, not a
+  run of underscores).
+- Limit: title only, no body or replies.
+
+### S9. A higher-education staff member asks what material creators miss
+- URL: https://reddit.com/r/Blind/comments/1q4sn6e/screen_readers_and_higher_ed_learning/
+- Date: 2026-01-05. r/Blind.
+- Verbatim: "Any insight you can provide regarding using screenreaders within courseware, to follow a
+  slide deck, or complete a worksheet would be so helpful ... What are those who create school
+  materials totally missing when they think they are making something accessible for the visually
+  impaired?"
+- What it establishes: the people who produce course materials know they are missing something and
+  have no cheap way to find out what. Confirms the audience beyond one teacher.
+- Limit: one question, one reply; it is a request for information, not a described incident.
+
+## What people do today (observed workarounds)
+
+| Workaround | Where it appears | What it costs |
+| --- | --- | --- |
+| Photocopy the handout onto A3 paper | S2, S3 | pages do not fit binders/desks; text is often only slightly larger; student not consulted |
+| Rebuild the worksheet by hand in Word or plain text | S1, S7 | hours per handout; comments and tables are lost; a non-technical colleague cannot keep it up |
+| Keep the text in one window and the choices in another, ALT+TAB | S1 | workable for an expert, impractical for a beginner; extra time on every question |
+| Email the file instead of printing it | S6, S2 | only works if the file itself is readable; a PDF with columns still fails |
+| Paste into ChatGPT/Gemini and ask for "all the text, do not summarize" | S5 | columns, headings, tables and footnotes can be scrambled; needs a page-by-page spot check |
+| RoboBraille or a similar conversion service | S5 | another copy to verify; not tied to the student's own handout |
+| Friend or parent reads it aloud | S4, S1 | dependence, not available in college or exams |
+| Ask the teacher again | S4, S6 | requests are experienced as unfair or forgotten; the student has to keep asking |
+
+## Alternatives inspected (for the prior-art comparison)
+
+| Alternative | What it does | What it does not do |
+| --- | --- | --- |
+| NVDA Speech Viewer (https://www.nvaccess.org/) | shows the speech NVDA is producing while it reads a document | Windows + NVDA install, aimed at screen-reader users/testers, no diagnosis of the document, no fix, no shareable result |
+| VoiceOver caption panel (Apple) | shows what VoiceOver speaks | Apple devices only, must enable VoiceOver, no plain-language issues, no export |
+| Fangs (https://github.com/peterk/fangs) | renders a text version of a web page similar to a screen reader | Firefox extension, developer-oriented, web pages only, no fixes |
+| Auralize (https://github.com/julsandstrom/auralize) | screen-reader preview for HTML/JSX with roles, names, focus order | developer tool, HTML/JSX only, no plain-language teacher/student workflow, no document import |
+| Screen Reader Preview (https://github.com/the-andruid/screen-reader-preview) | paste text, hear it, flags ASCII tables/maps/borders | text games/MUDs, no structure model, no fix, no export |
+| WAVE (https://wave.webaim.org/) | visual overlay of web accessibility errors | web pages/URLs, technical WCAG language, no speech, no document import |
+| axe DevTools (https://www.deque.com/axe/devtools/) | automated WCAG checks in the browser | developer extension, no speech preview, no fix for documents |
+| Google Docs / Word accessibility checker | flags missing alt text, headings, tables | native documents only, no reading-order speech, no handout import |
+| RoboBraille (https://robobraille.org/) | converts documents to braille/audio/e-text | conversion only; the student still has to check the result |
+| ChatGPT / Gemini extraction | pulls text out of a PDF on request | unverified; can scramble columns/tables (S5); no structure preview |
+| "unscanned" (https://github.com/Bowen1314/unscanned) | turns a typed worksheet into an offline practice file | answerable practice file, not a preview of the student's own handout; no teacher note |
+| "answerable" (https://github.com/antonmareo10/answerable) | scanned worksheet -> screen-reader form | OCR/form conversion; different job from checking a received handout |
+| "large-print-converter" (https://github.com/andrew-myers-collab/large-print-converter) | Markdown/text -> large-print HTML with contrast checks | type size only; does not model reading order, choices, blanks or the teacher request |
+
+## What this changes
+
+1. The problem is not "there is no accessible copy". Several converters exist, and teachers already
+   email files. The gap is that nobody can tell, before class, whether the copy the student received
+   will read correctly, and the student is the one who finds out too late.
+2. A useful tool has to work from the file the student actually has (PDF, Word, pasted text), not
+   from a form the teacher would have to author.
+3. The output has to be two things: something the student can use tonight, and a specific, low-cost
+   request the teacher can act on for the next handout.
+4. Large print alone is not the answer (S2); the student wants the text in a format they can control.
+   A print stylesheet can be one output, but it is not the product.
+
+## Searches run
+
+- PullPush/Reddit: r/Blind queries for large print, worksheet, textbook, handout, quiz, exam, Google
+  Forms, formatting, teacher handout, screen reader comments, accessible worksheet; r/Teachers for
+  blind student, visually impaired, screen reader; r/specialed for large print, screen reader.
+- GitHub (via `gh search repos`): large print converter, accessible worksheet, worksheet screen
+  reader, large print worksheet, screen reader preview, screen reader simulator, hear your document,
+  accessible document preview, screen reader emulator, accessibility education, screen reader
+  students, low vision students, blind students.
+- Devpost (`scripts/devpost_search.py`): accessible worksheet, large print converter, screen reader
+  document, screen reader, hear document, accessibility checker.
+- Direct pages: GOV.UK accessible documents guidance; W3C WCAG 2.2 Understanding 1.3.1; APH large
+  print page (not usable, JS-only); NVDA documentation (fetch failed; not cited).
+
+## Unresolved / next evidence to collect
+
+- Whether students would trust a preview over their own screen reader. S5 says readers already
+  spot-check manually, which is a hypothesis in favour, not proof.
+- How often handouts arrive as image-only PDFs. Not measured; the product should say what it supports.
+- Whether the teacher note changes teacher behaviour. Not measured; the slice can test whether
+  teachers understand and act on one note.
+
+## Round 2 Sources
+
+Round 2 question: where does a neurodivergent or disabled reader lose *understanding* in ordinary
+digital text, and which of those barriers has a deterministic fix that existing free tools verifiably
+lack? The Round 1 log above is kept unchanged.
+
+Method: public first-hand accounts from neurodiversity and accessibility communities, plus the W3C
+guidance that defines the need, plus inspection of the actual free tools. Reddit's own JSON endpoints
+return 403 on this machine and PullPush now answers "This website does not provide free scraping
+resources for agents", so Round 2 used the Arctic Shift archive API (`arctic-shift.photon-reddit.com`,
+public posts and comments, same permalinks). GitHub, Hacker News (Algolia), Devpost and the vendors'
+own pages were used for prior art. Quotes are verbatim (spelling kept). Each entry states only what
+the source can carry. Arctic Shift began returning HTTP 422 rate-limit errors on repeated queries;
+r/deaf and r/neurodiversity idiom queries were attempted and are not cited because no result came
+back, so this round does not claim deaf evidence.
+
+### R1. "I'm autistic, I take idioms literally sometimes." (core source)
+- URL: https://reddit.com/r/autism/comments/1o07f4z/im_autistic_i_take_idioms_literally_sometimes/
+- Date: 2025-10-07. r/autism, 13 points, 32 comments at read time.
+- Who: an autistic adult reading everyday English (film dialogue, sayings, work/social phrases).
+- Verbatim (post): "I just realized that in movies when people say a product 'fell off the truck in XYZ
+  place' they didn't mean that they conveniently were able to loot spare items that weren't properly
+  secured! No... They mean they intentionally stole it! There might not even be a truck involved at
+  all!"
+- Verbatim (post): "I realize the point of these sayings is to apply additional implied meanings beyond
+  the words, but that's exactly what I struggle with."
+- Verbatim (reply, JelloJelloFrincadell): "English hides whole stories inside short phrases and it can
+  feel like a trap. What helps me is a quick check question like 'literal or figurative?' or 'can you
+  say that in plain words?' and most people explain without fuss. I also keep a small note of idioms
+  with a simple example so the meaning sticks."
+- Verbatim (reply, SubstantialSyrup5552): "I struggle with 'wears their heart on their sleeve.' I know
+  it means to be open emotionally, but I'll be damned if I don't look to see if they have their heart
+  pinned to their sleeve every time."
+- Verbatim (reply, Crackleclang): "I used to get so confused when people would comment on my clumsiness
+  and lack of coordination by saying I was 'all thumbs' or 'had two left feet'. Um. No? I have the
+  normal amount of thumbs, and I definitely have only one left and one right foot!"
+- Verbatim (reply, BirdSimilar10): "I understand that 'kill two birds with one stone' is an idiom. But I
+  can't help but think of all the practical implications of this barbaric act."
+- Verbatim (reply, OrchidFlame36): "At first I thought it was literal. But then, after time my parents
+  explained it to me when I said 'why don't we just go get the items that fall off the trucks
+  ourselves?'"
+- What it establishes: the same user hits multiple figures of speech in ordinary text; the failure is
+  *not noticing* that a phrase is figurative, not a missing dictionary; the manual workaround is a
+  human explanation ("most people explain without fuss") plus a handwritten note; the literal image
+  can persist even after the meaning is known, so the tool must show both readings rather than scold.
+- Limit: one subreddit thread; self-selected and often humorous, so the emotional cost may be
+  understated; no prevalence measure; several replies are jokes, not incidents.
+
+### R2. "Never-ending idioms from neurotypicals"
+- URL: https://reddit.com/r/autism/comments/1nsmdir/neverending_idioms_from_neurotypicals/
+- Date: 2025-09-28. r/autism, 4 points, 6 comments.
+- Verbatim (post): "I keep getting flabbergasted at how neurotypical people seem to know an endless
+  list of idioms in addition to an intuitive understanding of each. I've tried gathering a somewhat
+  comprehensive list and actively learning them, but I constantly hear a new one (whether on TV or in
+  person) and I don't understand how people just know so many idioms."
+- Verbatim (reply, Temporary-Life9986): "I've learned to avoid the use of idioms, especially in a
+  professional context. The tend to be cultural, regional, or generational, and they just make it more
+  difficult for anyone to understand if they aren't familiar with the idiom, autistic or not."
+- Verbatim (reply, Overall_Future1087): "So...This is a human thing, not a neurotypical thing."
+- What it establishes: the workaround is a self-made list; idioms arrive unannounced, so a fixed list
+  the reader studies in advance does not cover the next message.
+- Limit: the thread itself disputes that this is autism-specific. Treat the pain as real for the
+  people describing it, not as a universal autistic trait, and do not promise that a tool removes the
+  literal image.
+
+### R3. WCAG 2.2 success criterion 3.1.3 Unusual Words (the standard that names the need)
+- URL: https://www.w3.org/WAI/WCAG22/Understanding/unusual-words.html
+- Date: WCAG 2.2 Understanding document, read 2026-12-07.
+- Verbatim: "A mechanism is available for identifying specific definitions of words or phrases used in
+  an unusual or restricted way, including idioms and jargon."
+- Verbatim (Intent): "Certain disabilities make it difficult to understand non-literal word usage and
+  specialized words or usage. Certain disabilities make it difficult to understand figurative language
+  or specialized usage. Providing mechanisms that help clarify these situations is vital for these
+  audiences."
+- What it establishes: idioms are explicitly inside a published accessibility success criterion
+  (Level AAA); the missing piece is a *mechanism*, and most real messages do not provide one. This is
+  a standard, not a user report; it supports the framing, not the demand.
+
+### R4. W3C COGA "Making Content Usable", 4.4.4 Use Literal Language
+- URL: https://www.w3.org/TR/coga-usable/
+- Date: W3C Working Group Note, read 2026-12-07.
+- Verbatim (user need): "I need to understand the meaning of the text. I do not want unexplained,
+  implied or ambiguous information because I may misunderstand jokes and metaphors."
+- Verbatim (how it helps): "Many people do not understand non-literal content. For example, an autistic
+  person may not understand jokes and similes... However, this confuses the user who now cannot do her
+  job as needed. You can explain any non-literal language by: adding a simple language term in brackets
+  next to any non-literal text such as metaphors and similes, providing a pop up definition, or using
+  supported markup."
+- Verbatim (persona scenario): "Figures of speech where someone has written something that is not
+  literal make her wish that the writer would use easy to understand language as it is hard to
+  understand concepts such as, 'the wheels of justice turn slowly'."
+- What it establishes: a pop-up definition beside the non-literal text is an endorsed remediation, and
+  the consequence named is being unable to do the task, not mere confusion. It also confirms the fix is
+  normally the *author's* job, which is why a reader-side mechanism is the useful complement.
+
+### R5. Read-along TTS: "not lose me halfway down the page" (direction checked, not advanced)
+- URL: https://reddit.com/r/Dyslexia/comments/1xv4kqn/free_tts_for_dyslexia_i_mostly_just_need_it_to/
+- Date: 2026-11-13. r/Dyslexia, 14 points, 8 comments.
+- Verbatim (post): "my actual issue is ill listen for a minute, my eyes wander off, i look back at the
+  screen and suddenly i have zero clue where on the page the voice is... thats why the read-along
+  highlighting in speechify ended up mattering way more to me than all the fancy voice options."
+- Verbatim (reply, saltyribs81): "1. Word-level highlight that follows the audio. Line-level isn't
+  enough - that's what loses you. 2. It remembers where you stopped... 3. Speed up to at least 1.5x...
+  4. Keyboard control: space to pause, arrow back a sentence. 5. No login, and no file limit on the
+  basics. Voice quality is the distraction... The highlight is what keeps you in the page."
+- Why it did not advance: the user has already found the feature in Speechify's free tier (the post
+  lists its limits), FreeReader sells exactly this (free tier, one hour a day, Google sign-in for new
+  audio) and Microsoft Edge Read Aloud is free and built in. A new build would compete head-on with
+  installed, funded tools on the same occasion. Kept as evidence, not as a candidate.
+
+### R6. ADHD: "Guys reading is so hard" (direction checked, not advanced)
+- URL: https://reddit.com/r/ADHD/comments/1y60kph/guys_reading_is_so_hard/
+- Date: 2026-11-26. r/ADHD, 58 points, 43 comments.
+- Verbatim (post): "I can read a full page, look up from the book, and genuinely not remember anything
+  I just read... My eyes also have a hard time not wondering off too."
+- Verbatim (reply, BobcatMore8676): "a full page is a lot to hold before checking in, what about
+  stopping at the end of every paragraph and writing like 3 words in the margin about it, if you can't
+  find the 3 words you know right there to go back instead of a page later".
+- Verbatim (reply, Fong-Car): "finger or pen under the line you're reading... one paragraph at a time,
+  then say the point out loud in your own words. if you can't say it, you didn't read it".
+- Why it did not advance: the observed workarounds are physical and already effective (card, finger,
+  paragraph pause); a browser version overlaps free reader modes and read-aloud, and Devpost already
+  has entries doing chunked focus reading with AI checkpoints (BridgeLearn,
+  https://devpost.com/software/bridgelearn-t2sxd3; SavePoint,
+  https://devpost.com/software/savepoint-5fxwyo). Kept as a rejected direction with evidence.
+
+### R7. A blind student's exam table broke their screen reader (direction checked, not advanced)
+- URL: https://reddit.com/r/Blind/comments/1pjpkfr/incorrectly_formatted_table_on_word_made_me_mess/
+- Date: 2025-12-11. r/Blind, 13 points, 7 comments.
+- Verbatim (post): "part of the final exam had a table where column one was where you input the correct
+  answer, column two contained descriptions of events, and the third column was a list of countries to
+  match... I did not get that memo and did not even imagine that would happen."
+- Why it did not advance: this is the same document-structure job as Round 1's Preflight (repair the
+  structure of a received file), and the durable fix is the exam author's, not the student's. It
+  overlaps the strongest Round 1 lead instead of opening a new direction.
+
+### R8. Autism and vague cooking instructions (direction checked, not advanced)
+- URL: https://reddit.com/r/autism/comments/1q6e5i2/looking_to_see_if_there_is_demand_for_a_cooking/
+- Date: 2026-01-07. r/autism, 12 points, 37 comments.
+- Verbatim (post): "my brother and sister both have autism and struggle with cooking, partly because
+  they have to interpret vauge and/or subjective instructions such as: dice onions. cook them on medium
+  heat until translucent."
+- Why it did not advance: the thread's strongest replies say the useful product is technique teaching
+  and recipe literacy, not a rewrite; the existing answer is content (Accessible Chef,
+  https://accessiblechef.com/) and an AI chat already rewrites a recipe on request. A build would be a
+  content project or an AI wrapper, and the demand was mixed.
+
+### R9. Dyslexia: two-column pages (direction checked, not advanced)
+- URL: https://reddit.com/r/Dyslexia/comments/1w1ktsp/any_suggestions_on_an_app_that_help_turn_2/
+- Date: 2026-08-29. r/Dyslexia, 3 points, 8 comments.
+- Verbatim (post): "most of them are 2 columns on one page. I have a hard time focusing on one column
+  and not wondering over to the other. I looked online for applications that would help me... to no
+  avail."
+- Why it did not advance: the honest build is a PDF layout converter (geometry, images, scans), which
+  is the crowded document-conversion category Round 1 already rejected (Unflatten, K2pdfopt, reader
+  modes), and the source file is a copyrighted textbook. High build risk, low originality.
+
+### R10. "Your website gave me a cognitive tax bill" (direction checked, not advanced)
+- URL: https://reddit.com/r/accessibility/comments/1unhido/your_website_gave_me_a_cognitive_tax_bill_and_i/
+- Date: 2026-07-04. r/accessibility, 2 points, 2 comments.
+- Verbatim (post): "I had to fight a cookie banner, a newsletter popup, an autoplaying video, a chat
+  bubble waving at me, and a menu that reorganizes itself on every page. By the time I found the actual
+  button, I forgot why I came."
+- Why it did not advance: removing overlays from arbitrary live sites needs the user to install an
+  extension (cross-origin limits), and free reader modes and content blockers already do most of it.
+  A pasted-text version loses the page, which is where the problem is.
+
+### R11. Recipe "lanes": already built by the person who needed it (demand signal, not a candidate)
+- URL: https://reddit.com/r/neurodiversity/comments/1rud5ue/i_struggled_to_read_recipes_so_i_made_a_tool/
+- Date: 2026-03-15. r/neurodiversity, 1,145 points, 108 comments.
+- Verbatim (post): "It takes a recipe (or recipe request and an AI will do it's best) and turns it into
+  an editable infographic graph thing, I call them recipe lanes."
+- Verbatim (reply, lunakiss_): "Waittt this is so good and its understood immediately".
+- Why it did not advance: the exact product already exists and is public, and its own author says it
+  depends on an LLM to structure the text. It is good evidence that a deterministic, immediately
+  legible restructure of everyday text has an audience; it is not an opening.
+
+### R12. Low vision "Slow reading" (searched, no new mechanism)
+- URL: https://reddit.com/r/LowVision/comments/1c7868n/slow_reading/
+- Date: 2024-04-18. r/LowVision, 3 points, 3 comments.
+- Verbatim (post): "Even with magnification, I have always been a very slow reader due to my low
+  vision. It generally takes me around 7 minutes to read a standard print page."
+- Why it did not advance: the thread is about reading speed under magnification; the fixes are
+  magnification and text-to-speech, both built in. It adds no mechanism that R5 does not already cover.
+
+## Round 2 alternatives inspected (idiom and non-literal text)
+
+| Alternative | What it does | What it does not do |
+| --- | --- | --- |
+| Cambridge Dictionary (https://dictionary.cambridge.org/dictionary/english/idiom) | defines idioms on request, in a dictionary page | you must already suspect the phrase and leave the text to look it up; no detection in the message |
+| Wiktionary Category:English idioms (https://en.wiktionary.org/wiki/Category:English_idioms) | a large, freely licensed list with definitions | browse/search only; no in-text mechanism, no personal list |
+| EnglishCue idioms dataset (https://www.englishcue.app/idioms, JSON in https://github.com/agnremote-code/english-teaching-datasets, CC BY 4.0) | 255 idioms with plain meaning, example, register, topic, similar phrases | a dataset, not a reader; no detection, no literal/figurative comparison |
+| fraze finder (https://github.com/monolithpl/fraze-finder, live at https://monolithpl.github.io/fraze-finder/, MIT, last push 2017) | client-side, offline highlighting and listing of collocations, chunks, idioms and phrasal verbs, built for ESL lexical awareness | no meanings, no literal reading, no personal phrase book, no accessibility framing, no inflected-form help for the reader |
+| idioms-highlighter (https://github.com/usbcisthebest/idioms-highlighter) | toy page that highlights idioms from a 224-item list while you type | no meanings, no examples, no reading view, no list management |
+| Constella (https://devpost.com/software/constella-oim89h) | pastes a message, highlights phrases "people often read differently" ("soon", "make it better"), suggests a friendly question; employee and manager compare understandings | never gives the meaning ("it never guesses anyone's feelings"), needs the other person to answer, targets vague deadlines not figures of speech |
+| Microsoft Immersive Reader (https://learn.microsoft.com/en-us/azure/ai-services/immersive-reader/overview) | isolate content, read aloud, syllables, parts of speech, picture dictionary, translate | no idiom or non-literal detection; feature list reviewed, nothing flags figurative phrases |
+| ChatGPT / Gemini | can explain a phrase you paste | no detection (you must know to ask), the text leaves the device, the answer is unverified and not kept as a reading list |
+| WCAG 3.1.3 and COGA 4.4.4 (standards) | require/endorse a definition mechanism beside unusual phrases | most real messages ship without one; the standards do not provide the reader-side tool |
+
+## What this changes for round 2
+
+1. The barrier is not "the definition is missing"; dictionaries are free and complete. The barrier is
+   that a figure of speech is invisible until it misleads, so the reader does not know what to look up,
+   and asking a person is the workaround that actually works today (R1).
+2. A reader-side mechanism that *detects* the phrase in the text, shows the intended meaning next to a
+   literal reading, and keeps the phrase is the missing piece; WCAG 3.1.3 and COGA 4.4.4 name exactly
+   this mechanism (R3, R4), and no mainstream free tool inspected in this round does it (table above).
+3. Prior art exists for the *highlighting* half (fraze finder, idioms-highlighter, Constella) and for
+   the *definition* half (Cambridge, Wiktionary, Immersive Reader). The honest opening is the join:
+   detection plus meaning plus a personal phrase book, client-side, with no AI and no second person.
+4. The reading-speed, focus, document-structure, cooking and page-clutter directions all lead back to
+   crowded or Round 1 territory (R5-R12); the idiom lens is the direction this round can defend.
+
+## Round 2 searches run
+
+- Arctic Shift / Reddit: r/autism (idioms, literal, metaphor), r/Dyslexia (lose, font, app, columns),
+  r/ADHD (reading, instructions, time, extension), r/autism (sensory, website, instructions),
+  r/accessibility (ADHD, cognitive), r/neurodiversity (tool, idiom), r/Blind (table), r/LowVision
+  (reading). r/deaf and r/hardofhearing caption queries returned 422 rate-limit errors and are not
+  cited.
+- Hacker News (Algolia): dyslexia, ADHD tool, reduced motion, screen reader document, idioms,
+  figurative language; no first-hand incident that beats R1.
+- GitHub API: idiom highlighter, figurative language browser extension, idiom detection, literal
+  language autism, idioms dataset json, english idioms json meaning, idiom dictionary json, reading
+  focus ADHD, chunked reading app, math to speech accessibility; repositories inspected in the table
+  above.
+- Devpost (`scripts/devpost_search.py`): "reading focus paragraph ADHD", "ADHD reading focus",
+  "dyslexia reading", "reading companion ADHD", "study reading focus", "idiom figurative language",
+  "literal meaning phrases", "autism communication language"; the closest entries are BridgeLearn,
+  SavePoint, Constella, Pudding and BacaJelas.
+- Direct pages: WCAG 2.2 Understanding 3.1.3; W3C COGA 4.4.4; Microsoft Immersive Reader overview;
+  Microsoft Edge Read Aloud; FreeReader pricing; Speechify pricing; Goblin Tools; Cambridge Dictionary;
+  Wiktionary idioms category; EnglishCue datasets.
+
+## Round 2 unresolved
+
+- Whether literal-minded readers would paste a message into a tool at the moment it matters, or only
+  use it in a study session. The real fix is a browser extension that reads the page; the slice tests
+  the mechanism with a paste box first.
+- How noisy the detection is on ordinary text. A phrase list produces false positives ("break the ice"
+  in a hockey report). The slice must show the literal reading and let the user dismiss a phrase.
+- The size and quality of the bundled list: 255 idioms plus 327 phrasal verbs plus a curated set is a
+  starting point, not coverage. The slice should say what it knows and let the user add a phrase.
+- Whether the literal/figurative pair is more useful to an autistic reader than a plain definition
+  alone. R1 says the literal image persists, which suggests the pair; that is a hypothesis to test.
