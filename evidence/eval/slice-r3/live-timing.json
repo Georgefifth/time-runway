@@ -1,0 +1,54 @@
+{
+  "t0": 1796642582667,
+  "cueAt": 1796642657538,
+  "before": {
+    "count": 0,
+    "state": "runway"
+  },
+  "atCue": {
+    "count": 1,
+    "live": [
+      {
+        "t": 1796642657525,
+        "text": "Project Sync is in 10 minutes.",
+        "kind": "childList"
+      }
+    ],
+    "text": "Get ready | Project Sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:30 | today",
+    "badge": "Get ready",
+    "bg": "rgb(251, 241, 222)",
+    "sentenceColor": "rgb(138, 85, 16)",
+    "instructionColor": "rgb(138, 85, 16)",
+    "primaries": [
+      "I've switched"
+    ],
+    "ghostBtns": [
+      "5 more minutes",
+      "Back to the runway"
+    ],
+    "link": "BUTTON"
+  },
+  "ack": {
+    "state": "switched",
+    "text": "Nice. You can close this tab. | Project Sync · 14:30 | Set the next event | 14:30 | was scheduled",
+    "primaries": [
+      "Set the next event"
+    ],
+    "count": 1
+  },
+  "after": {
+    "count": 1,
+    "state": "switched",
+    "states": [
+      {
+        "t": 1796642657528,
+        "s": "cue"
+      },
+      {
+        "t": 1796642660661,
+        "s": "switched"
+      }
+    ]
+  },
+  "errors": []
+}

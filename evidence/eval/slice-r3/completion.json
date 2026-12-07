@@ -1,0 +1,42 @@
+[
+  {
+    "name": "C16: Monday 17:40 shows the saved event at 18:00 with 20 min, no re-entry",
+    "ok": true,
+    "detail": "{\"fig\":\"20 min\",\"card\":\"Project Sync | · | Today · 18:00 | Your event | 20 min | left until Project Sync\"}"
+  },
+  {
+    "name": "C16: Monday 17:50 fires the cue for the same stored event",
+    "ok": true,
+    "detail": "{\"state\":\"cue\",\"card\":\"Get ready | Project Sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runw"
+  },
+  {
+    "name": "C17: 23:49:30 on the previous day reads 21 min",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"card\":\"Wind down | · | 00:10 | Your event | 21 min | left until Wind down | Now | 10 min | 23:49 | 00"
+  },
+  {
+    "name": "C17: 23:59:30 reads 11 min",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"card\":\"Wind down | · | 00:10 | Your event | 11 min | left until Wind down | Now | 10 min | 23:59 | 00"
+  },
+  {
+    "name": "C17: across midnight the card becomes the cue reading 'is in 10 minutes', the event line stays 00:10, no sample near 1440 minutes",
+    "ok": false,
+    "detail": "{\"events\":[\"00:10\"],\"states\":\"runway,runway,runway,runway,runway,runway,runway,runway,runway,runway,runway,runway,runway,runway,runway,runway\"}"
+  },
+  {
+    "name": "C32: with every .woff2 aborted the page renders, the flow completes and no text is below 14 px",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"min\":14,\"card\":\"Budget review | · | 23:30 | Your event | 4 h 7 min | left until Budget\"}"
+  },
+  {
+    "name": "E2: choosing 15 min sets the flag, the stored lead and the preview label",
+    "ok": true,
+    "detail": "{\"flag\":\"15 min\",\"primary\":\"Preview the 15-minute cue\",\"stored\":{\"name\":\"Handover\",\"time\":\"16:00\",\"leadMinutes\":15,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796969221334}}"
+  },
+  {
+    "name": "E3: a 3-minute event with a 10-minute lead lands straight on the cue saying 'is in 3 minutes', only filled button 'I've switched'",
+    "ok": true,
+    "detail": "{\"state\":\"cue\",\"card\":\"Get ready | Handover is in 3 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:10 | today\",\"primaries\":[\"I've switch"
+  }
+]

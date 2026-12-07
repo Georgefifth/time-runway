@@ -1,0 +1,17 @@
+{
+  "attempts": [
+    {
+      "frozen": {
+        "hidden": false,
+        "vis": "visible"
+      }
+    },
+    {
+      "secondTab": {
+        "hidden": false,
+        "vis": "visible"
+      }
+    }
+  ],
+  "hidden": false
+}

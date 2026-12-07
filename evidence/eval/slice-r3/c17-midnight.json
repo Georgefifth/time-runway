@@ -1,0 +1,34 @@
+{
+  "samples": 56,
+  "states": [
+    "runway",
+    "cue"
+  ],
+  "firstCue": {
+    "wall": 1796642776398,
+    "s": "cue",
+    "fig": null,
+    "event": null,
+    "text": "Get ready | Wind down is in 10 minutes. | Finish the sentence, then cl"
+  },
+  "cueClockLocal": "23:59:59.961",
+  "preFigures": [
+    "11 min"
+  ],
+  "preEventLabels": [
+    "00:10"
+  ],
+  "cueClockText": "00:10 today",
+  "near1440": [],
+  "live": [
+    {
+      "t": 1796642776385,
+      "text": "Wind down is in 10 minutes."
+    }
+  ],
+  "navs": [
+    "https://hack4service-neurohack.vercel.app/?at=2026-12-11T15%3A59%3A50.000Z"
+  ],
+  "errors": [],
+  "negative": 0
+}

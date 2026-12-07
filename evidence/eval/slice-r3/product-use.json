@@ -1,0 +1,66 @@
+{
+  "landing": {
+    "state": "runway",
+    "card": "Standup | · | 14:20 | Example | 12 min | left until Standup | Now | 10 min | 14:08 | 14:20 | Preview the 10-minute cue | Use my own event | This is a sample. Your own event stays in this browser."
+  },
+  "enteredMs": 333,
+  "afterEntry": {
+    "state": "runway",
+    "card": "Budget review | · | 14:30 | Your event | 22 min | left until Budget review | Now | 10 min | 14:08 | 14:30 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event",
+    "stored": {
+      "name": "Budget review",
+      "time": "14:30",
+      "leadMinutes": 10,
+      "repeatWeekdays": true,
+      "chime": false,
+      "savedAt": 1796969280177
+    }
+  },
+  "t1408": {
+    "firstCue": {
+      "s": "cue",
+      "card": "Get ready | Budget review is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes ",
+      "live": "Budget review is in 10 minutes.",
+      "wall": 1796642585132
+    },
+    "transitions": [
+      {
+        "t": 1796642585039,
+        "s": "cue"
+      }
+    ],
+    "live": [
+      "Budget review is in 10 minutes."
+    ]
+  },
+  "storedAfter": {
+    "name": "Budget review",
+    "time": "14:30",
+    "leadMinutes": 10,
+    "repeatWeekdays": true,
+    "chime": false,
+    "savedAt": 1796969280177
+  },
+  "ack": {
+    "state": "switched",
+    "card": "Nice. You can close this tab. | Budget review · 14:30 | Set the next event | 14:30 | was scheduled"
+  },
+  "monday": {
+    "state": "runway",
+    "card": "Budget review | · | 14:30 | Your event | 11 min | left until Budget review | Now | 10 min | 14:19 | 14:30 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event",
+    "badge": "Your event",
+    "stored": {
+      "name": "Budget review",
+      "time": "14:30",
+      "leadMinutes": 10,
+      "repeatWeekdays": true,
+      "chime": false,
+      "savedAt": 1796969280177
+    }
+  },
+  "mondayCue": {
+    "state": "cue",
+    "card": "Get ready | Budget review is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:30 | today"
+  },
+  "errors": []
+}

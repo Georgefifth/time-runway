@@ -1,0 +1,27 @@
+[
+  {
+    "name": "C6: state is runway at 14:19:58 and cue by 14:20:02 with no reload",
+    "ok": true,
+    "detail": "cue at page-clock 06:19:59.997; navigations 0; errors 0"
+  },
+  {
+    "name": "C5: over 60 s the marker, the fill end and the lead flag track the band geometry within 6 px",
+    "ok": true,
+    "detail": "{\"bandW\":750,\"markerDelta\":62,\"expected\":63,\"markerErr\":0,\"fillVsMarker\":0,\"flagPct\":\"0.1692\",\"flagErrPx\":2}"
+  },
+  {
+    "name": "C25: reduced motion → 0 s transitions on fill, flag and card",
+    "ok": true,
+    "detail": "{\"fill\":\"0s|0s\",\"flag\":\"0s|0s\",\"card\":\"0s|0s\"}"
+  },
+  {
+    "name": "C25: reduced motion → fill grows between samples while the flag stays at 1 - lead/interval",
+    "ok": true,
+    "detail": "fill 1.00→63.08, flag 0.1692→0.1692"
+  },
+  {
+    "name": "C7: real-clock cue appears within 61 s of the computed lead instant, with no reload",
+    "ok": true,
+    "detail": "event 11:28:00 lead 11:23:00 cue observed 11:23:00 → +729 ms; navigations 0; errors 0"
+  }
+]

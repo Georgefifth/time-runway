@@ -1,0 +1,115 @@
+{
+  "url": "https://hack4service-neurohack.vercel.app",
+  "at": "2026-12-07T11:18:25.926Z",
+  "viewports": {
+    "desktop": {
+      "loadMs": 2160,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "Time Runway — see how long until your next event",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 1440,
+      "totalChars": 551,
+      "small12Share": 0,
+      "small14Share": 0,
+      "monoShare": 0.038112522686025406,
+      "lowContrastShare": 0,
+      "upperShare": 0.06839622641509434,
+      "families": [
+        [
+          "Atkinson Hyperlegible Next",
+          530
+        ],
+        [
+          "Atkinson Hyperlegible Mono",
+          21
+        ]
+      ],
+      "jargonCount": 0,
+      "jargonSamples": [],
+      "worstContrast": [],
+      "interactiveCount": 2,
+      "smallTargets": 0,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 104,
+      "controlsTotal": 2,
+      "controlsInFold": 2
+    },
+    "laptop": {
+      "loadMs": 2164,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "Time Runway — see how long until your next event",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 1366,
+      "totalChars": 551,
+      "small12Share": 0,
+      "small14Share": 0,
+      "monoShare": 0.038112522686025406,
+      "lowContrastShare": 0,
+      "upperShare": 0.06839622641509434,
+      "families": [
+        [
+          "Atkinson Hyperlegible Next",
+          530
+        ],
+        [
+          "Atkinson Hyperlegible Mono",
+          21
+        ]
+      ],
+      "jargonCount": 0,
+      "jargonSamples": [],
+      "worstContrast": [],
+      "interactiveCount": 2,
+      "smallTargets": 0,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 98,
+      "controlsTotal": 2,
+      "controlsInFold": 2
+    },
+    "mobile": {
+      "loadMs": 2166,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "Time Runway — see how long until your next event",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 390,
+      "totalChars": 551,
+      "small12Share": 0,
+      "small14Share": 0,
+      "monoShare": 0.038112522686025406,
+      "lowContrastShare": 0,
+      "upperShare": 0.06839622641509434,
+      "families": [
+        [
+          "Atkinson Hyperlegible Next",
+          530
+        ],
+        [
+          "Atkinson Hyperlegible Mono",
+          21
+        ]
+      ],
+      "jargonCount": 0,
+      "jargonSamples": [],
+      "worstContrast": [],
+      "interactiveCount": 2,
+      "smallTargets": 0,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 104,
+      "controlsTotal": 2,
+      "controlsInFold": 2
+    }
+  },
+  "findings": []
+}

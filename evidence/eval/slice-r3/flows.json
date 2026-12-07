@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Now → 'Set the next event' opens the form aimed at the next occurrence and saves it in one submit (no 'already passed' error)",
+    "ok": true,
+    "detail": "{\"form\":{\"state\":\"form\",\"name\":\"Project Sync\",\"time\":\"14:20\",\"primary\":\"Start the runway\"},\"after\":{\"state\":\"runway\",\"card\":\"Project Sync | · | Tomorrow · 14:20 | Your event | 23 h 50 min | left until Proj\",\"date\":\"2026-12-12\"}}"
+  },
+  {
+    "name": "flow: no console errors",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Switched → 'Set the next event' saves the next occurrence in one submit",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"card\":\"Project Sync | · | Tomorrow · 14:30 | Your event | 1 day 0 h 10 min | left until Project Sync | Now | 10 min | Fri 14:20 | Sat 14:30 | Preview the 10-minute cue | Use my own "
+  },
+  {
+    "name": "Passed → 'Choose another time' opens the form aimed at the next occurrence and saves without an error",
+    "ok": true,
+    "detail": "{\"passed\":{\"state\":\"passed\",\"ghost\":[\"Use tomorrow\",\"Choose another time\"]},\"form\":{\"state\":\"form\",\"time\":\"10:34\",\"name\":\"Project Sync\",\"primary\":\"Start the runway\"},\"after\":\"Project Sync | · | Tomorrow · 10:34 | Your event | 20 h 4 min | left until Project Sync | \",\"date\":\"2026-12-12\"}"
+  },
+  {
+    "name": "C10: saved runway reads 'Your event', 'Preview the 15-minute cue', 'Saved in this browser only'",
+    "ok": true,
+    "detail": "{\"badge\":\"Your event\",\"primary\":\"Preview the 15-minute cue\",\"note\":\"Saved in this browser only. Forget this event\",\"keys\":[\"time-runway/event-v1\"],\"stored\":{\"name\":\"Design review\",\"time\":\"15:30\",\"leadMinutes\":15,\"repeatW"
+  },
+  {
+    "name": "C10: preview carries the saved name and '15 minutes' on the white surface, one primary",
+    "ok": true,
+    "detail": "{\"card\":\"Get ready | Design review is in 15 minutes. | Finish the sentence, then close the tab. | This is a preview. | Back to the runway | 15:30 | starts at\",\"bg\":\"rgb(255, 255, 255)\",\"primaries\":[\"Back to the runway\"]}"
+  },
+  {
+    "name": "C11: reload returns name, time, lead 15 and repeat; no badge; one storage key; same four values",
+    "ok": true,
+    "detail": "{\"name\":\"Design review\",\"time\":\"15:30\",\"badge\":\"Your event\",\"primary\":\"Preview the 15-minute cue\",\"flag\":\"15 min\",\"stored\":{\"name\":\"Design review\",\"time\":\"15:30\",\"leadMinutes\":15,\"repeatWeekdays\":true,\"chime\":false,\"savedAt\":1796969221320},\"keys\":[\"time-runway"
+  },
+  {
+    "name": "C11: no console errors after reload",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "C31: clean profile → 0 permission queries, 0 beforeinstallprompt, one key, no account wording",
+    "ok": true,
+    "detail": "{\"perms\":0,\"bip\":0,\"keys\":[\"time-runway/event-v1\"]}"
+  },
+  {
+    "name": "C31: no console errors",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "C18: document.hidden can be forced in this environment",
+    "ok": false,
+    "detail": "[{\"frozen\":{\"hidden\":false,\"vis\":\"visible\"}},{\"secondTab\":{\"hidden\":false,\"vis\":\"visible\"}}] → BLOCKED, the background-tab behaviour stays unproven"
+  }
+]

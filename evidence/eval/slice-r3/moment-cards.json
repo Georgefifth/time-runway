@@ -1,0 +1,444 @@
+{
+  "checks": [
+    {
+      "name": "now 1366: clock printed at most twice in the card",
+      "ok": true,
+      "detail": "occurrences=1 :: Project Sync started 10 minutes ago. | Project Sync | Set the next event | 14:20 | was scheduled"
+    },
+    {
+      "name": "now 1366: one clock element visible with a label",
+      "ok": true,
+      "detail": "{\"text\":\"14:20 was scheduled\",\"label\":\"was scheduled\",\"display\":\"block\"}"
+    },
+    {
+      "name": "now 1366: clock contrast >= 4.5:1 (figure 16.49, label 5.96)",
+      "ok": true,
+      "detail": "rgb(23, 33, 31) on rgb(255, 255, 255) / rgb(91, 102, 98) on rgb(255, 255, 255)"
+    },
+    {
+      "name": "now 1366: clock sits right of the sentence",
+      "ok": true,
+      "detail": "clock top=268 left=898; sentence top=220 left=308"
+    },
+    {
+      "name": "now 390: clock printed at most twice in the card",
+      "ok": true,
+      "detail": "occurrences=1 :: Project Sync started 10 minutes ago. | Project Sync | Set the next event | 14:20 | was scheduled"
+    },
+    {
+      "name": "now 390: one clock element visible with a label",
+      "ok": true,
+      "detail": "{\"text\":\"14:20 was scheduled\",\"label\":\"was scheduled\",\"display\":\"block\"}"
+    },
+    {
+      "name": "now 390: clock contrast >= 4.5:1 (figure 16.49, label 5.96)",
+      "ok": true,
+      "detail": "rgb(23, 33, 31) on rgb(255, 255, 255) / rgb(91, 102, 98) on rgb(255, 255, 255)"
+    },
+    {
+      "name": "now 390: clock sits above the sentence",
+      "ok": true,
+      "detail": "clock top=249 left=37; sentence top=337 left=37"
+    },
+    {
+      "name": "passed 1366: clock printed at most twice in the card",
+      "ok": true,
+      "detail": "occurrences=2 :: 10:34 has already passed today. | Project Sync | Use tomorrow | Choose another time | 10:34 | tomorrow"
+    },
+    {
+      "name": "passed 1366: one clock element visible with a label",
+      "ok": true,
+      "detail": "{\"text\":\"10:34 tomorrow\",\"label\":\"tomorrow\",\"display\":\"block\"}"
+    },
+    {
+      "name": "passed 1366: clock contrast >= 4.5:1 (figure 16.49, label 5.96)",
+      "ok": true,
+      "detail": "rgb(23, 33, 31) on rgb(255, 255, 255) / rgb(91, 102, 98) on rgb(255, 255, 255)"
+    },
+    {
+      "name": "passed 1366: clock sits right of the sentence",
+      "ok": true,
+      "detail": "clock top=247 left=898; sentence top=220 left=308"
+    },
+    {
+      "name": "passed 390: clock printed at most twice in the card",
+      "ok": true,
+      "detail": "occurrences=2 :: 10:34 has already passed today. | Project Sync | Use tomorrow | Choose another time | 10:34 | tomorrow"
+    },
+    {
+      "name": "passed 390: one clock element visible with a label",
+      "ok": true,
+      "detail": "{\"text\":\"10:34 tomorrow\",\"label\":\"tomorrow\",\"display\":\"block\"}"
+    },
+    {
+      "name": "passed 390: clock contrast >= 4.5:1 (figure 16.49, label 5.96)",
+      "ok": true,
+      "detail": "rgb(23, 33, 31) on rgb(255, 255, 255) / rgb(91, 102, 98) on rgb(255, 255, 255)"
+    },
+    {
+      "name": "passed 390: clock sits above the sentence",
+      "ok": true,
+      "detail": "clock top=249 left=37; sentence top=337 left=37"
+    },
+    {
+      "name": "passed-weekday 1366: clock printed at most twice in the card",
+      "ok": true,
+      "detail": "occurrences=2 :: 18:00 has already passed today. | Project Sync | Use the next weekday | Choose another time | 18:00 | next Monday"
+    },
+    {
+      "name": "passed-weekday 1366: one clock element visible with a label",
+      "ok": true,
+      "detail": "{\"text\":\"18:00 next Monday\",\"label\":\"next Monday\",\"display\":\"block\"}"
+    },
+    {
+      "name": "passed-weekday 1366: clock contrast >= 4.5:1 (figure 16.49, label 5.96)",
+      "ok": true,
+      "detail": "rgb(23, 33, 31) on rgb(255, 255, 255) / rgb(91, 102, 98) on rgb(255, 255, 255)"
+    },
+    {
+      "name": "passed-weekday 1366: clock sits right of the sentence",
+      "ok": true,
+      "detail": "clock top=247 left=898; sentence top=220 left=308"
+    },
+    {
+      "name": "passed-weekday 390: clock printed at most twice in the card",
+      "ok": true,
+      "detail": "occurrences=2 :: 18:00 has already passed today. | Project Sync | Use the next weekday | Choose another time | 18:00 | next Monday"
+    },
+    {
+      "name": "passed-weekday 390: one clock element visible with a label",
+      "ok": true,
+      "detail": "{\"text\":\"18:00 next Monday\",\"label\":\"next Monday\",\"display\":\"block\"}"
+    },
+    {
+      "name": "passed-weekday 390: clock contrast >= 4.5:1 (figure 16.49, label 5.96)",
+      "ok": true,
+      "detail": "rgb(23, 33, 31) on rgb(255, 255, 255) / rgb(91, 102, 98) on rgb(255, 255, 255)"
+    },
+    {
+      "name": "passed-weekday 390: clock sits above the sentence",
+      "ok": true,
+      "detail": "clock top=249 left=37; sentence top=337 left=37"
+    },
+    {
+      "name": "switched 1366: clock printed at most twice in the card",
+      "ok": true,
+      "detail": "occurrences=2 :: Nice. You can close this tab. | Project Sync · 14:30 | Set the next event | 14:30 | was scheduled"
+    },
+    {
+      "name": "switched 1366: one clock element visible with a label",
+      "ok": true,
+      "detail": "{\"text\":\"14:30 was scheduled\",\"label\":\"was scheduled\",\"display\":\"block\"}"
+    },
+    {
+      "name": "switched 1366: clock contrast >= 4.5:1 (figure 16.49, label 5.96)",
+      "ok": true,
+      "detail": "rgb(23, 33, 31) on rgb(255, 255, 255) / rgb(91, 102, 98) on rgb(255, 255, 255)"
+    },
+    {
+      "name": "switched 1366: clock sits right of the sentence",
+      "ok": true,
+      "detail": "clock top=247 left=898; sentence top=220 left=308"
+    },
+    {
+      "name": "switched 390: clock printed at most twice in the card",
+      "ok": true,
+      "detail": "occurrences=2 :: Nice. You can close this tab. | Project Sync · 14:30 | Set the next event | 14:30 | was scheduled"
+    },
+    {
+      "name": "switched 390: one clock element visible with a label",
+      "ok": true,
+      "detail": "{\"text\":\"14:30 was scheduled\",\"label\":\"was scheduled\",\"display\":\"block\"}"
+    },
+    {
+      "name": "switched 390: clock contrast >= 4.5:1 (figure 16.49, label 5.96)",
+      "ok": true,
+      "detail": "rgb(23, 33, 31) on rgb(255, 255, 255) / rgb(91, 102, 98) on rgb(255, 255, 255)"
+    },
+    {
+      "name": "switched 390: clock sits above the sentence",
+      "ok": true,
+      "detail": "clock top=249 left=37; sentence top=337 left=37"
+    },
+    {
+      "name": "cue-fired 1366: clock printed at most twice in the card",
+      "ok": true,
+      "detail": "occurrences=1 :: Get ready | Project Sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:30 | "
+    },
+    {
+      "name": "cue-fired 1366: one clock element visible with a label",
+      "ok": true,
+      "detail": "{\"text\":\"14:30 today\",\"label\":\"today\",\"display\":\"block\"}"
+    },
+    {
+      "name": "cue-fired 1366: clock contrast >= 4.5:1 (figure 5.53, label 5.53)",
+      "ok": true,
+      "detail": "rgb(138, 85, 16) on rgb(251, 241, 222) / rgb(138, 85, 16) on rgb(251, 241, 222)"
+    },
+    {
+      "name": "cue-fired 1366: clock sits right of the sentence",
+      "ok": true,
+      "detail": "clock top=282 left=898; sentence top=256 left=308"
+    },
+    {
+      "name": "cue-fired 390: clock printed at most twice in the card",
+      "ok": true,
+      "detail": "occurrences=1 :: Get ready | Project Sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:30 | "
+    },
+    {
+      "name": "cue-fired 390: one clock element visible with a label",
+      "ok": true,
+      "detail": "{\"text\":\"14:30 today\",\"label\":\"today\",\"display\":\"block\"}"
+    },
+    {
+      "name": "cue-fired 390: clock contrast >= 4.5:1 (figure 5.53, label 5.53)",
+      "ok": true,
+      "detail": "rgb(138, 85, 16) on rgb(251, 241, 222) / rgb(138, 85, 16) on rgb(251, 241, 222)"
+    },
+    {
+      "name": "cue-fired 390: clock sits above the sentence",
+      "ok": true,
+      "detail": "clock top=281 left=37; sentence top=373 left=37"
+    }
+  ],
+  "now-1366": {
+    "state": "now",
+    "text": "Project Sync started 10 minutes ago. | Project Sync | Set the next event | 14:20 | was scheduled",
+    "occurrences": 1,
+    "clock": {
+      "text": "14:20 was scheduled",
+      "visible": true,
+      "display": "block",
+      "ariaHidden": "true",
+      "fontSize": "52px",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "top": 268,
+      "left": 898,
+      "sentenceTop": 220,
+      "sentenceLeft": 308,
+      "labelText": "was scheduled",
+      "labelColor": "rgb(91, 102, 98)",
+      "labelBg": "rgb(255, 255, 255)",
+      "clockRatio": 16.49,
+      "labelRatio": 5.96
+    },
+    "sub": "Project Sync"
+  },
+  "now-390": {
+    "state": "now",
+    "text": "Project Sync started 10 minutes ago. | Project Sync | Set the next event | 14:20 | was scheduled",
+    "occurrences": 1,
+    "clock": {
+      "text": "14:20 was scheduled",
+      "visible": true,
+      "display": "block",
+      "ariaHidden": "true",
+      "fontSize": "32px",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "top": 249,
+      "left": 37,
+      "sentenceTop": 337,
+      "sentenceLeft": 37,
+      "labelText": "was scheduled",
+      "labelColor": "rgb(91, 102, 98)",
+      "labelBg": "rgb(255, 255, 255)",
+      "clockRatio": 16.49,
+      "labelRatio": 5.96
+    },
+    "sub": "Project Sync"
+  },
+  "passed-1366": {
+    "state": "passed",
+    "text": "10:34 has already passed today. | Project Sync | Use tomorrow | Choose another time | 10:34 | tomorrow",
+    "occurrences": 2,
+    "clock": {
+      "text": "10:34 tomorrow",
+      "visible": true,
+      "display": "block",
+      "ariaHidden": "true",
+      "fontSize": "52px",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "top": 247,
+      "left": 898,
+      "sentenceTop": 220,
+      "sentenceLeft": 308,
+      "labelText": "tomorrow",
+      "labelColor": "rgb(91, 102, 98)",
+      "labelBg": "rgb(255, 255, 255)",
+      "clockRatio": 16.49,
+      "labelRatio": 5.96
+    },
+    "sub": "Project Sync"
+  },
+  "passed-390": {
+    "state": "passed",
+    "text": "10:34 has already passed today. | Project Sync | Use tomorrow | Choose another time | 10:34 | tomorrow",
+    "occurrences": 2,
+    "clock": {
+      "text": "10:34 tomorrow",
+      "visible": true,
+      "display": "block",
+      "ariaHidden": "true",
+      "fontSize": "32px",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "top": 249,
+      "left": 37,
+      "sentenceTop": 337,
+      "sentenceLeft": 37,
+      "labelText": "tomorrow",
+      "labelColor": "rgb(91, 102, 98)",
+      "labelBg": "rgb(255, 255, 255)",
+      "clockRatio": 16.49,
+      "labelRatio": 5.96
+    },
+    "sub": "Project Sync"
+  },
+  "passed-weekday-1366": {
+    "state": "passed",
+    "text": "18:00 has already passed today. | Project Sync | Use the next weekday | Choose another time | 18:00 | next Monday",
+    "occurrences": 2,
+    "clock": {
+      "text": "18:00 next Monday",
+      "visible": true,
+      "display": "block",
+      "ariaHidden": "true",
+      "fontSize": "52px",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "top": 247,
+      "left": 898,
+      "sentenceTop": 220,
+      "sentenceLeft": 308,
+      "labelText": "next Monday",
+      "labelColor": "rgb(91, 102, 98)",
+      "labelBg": "rgb(255, 255, 255)",
+      "clockRatio": 16.49,
+      "labelRatio": 5.96
+    },
+    "sub": "Project Sync"
+  },
+  "passed-weekday-390": {
+    "state": "passed",
+    "text": "18:00 has already passed today. | Project Sync | Use the next weekday | Choose another time | 18:00 | next Monday",
+    "occurrences": 2,
+    "clock": {
+      "text": "18:00 next Monday",
+      "visible": true,
+      "display": "block",
+      "ariaHidden": "true",
+      "fontSize": "32px",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "top": 249,
+      "left": 37,
+      "sentenceTop": 337,
+      "sentenceLeft": 37,
+      "labelText": "next Monday",
+      "labelColor": "rgb(91, 102, 98)",
+      "labelBg": "rgb(255, 255, 255)",
+      "clockRatio": 16.49,
+      "labelRatio": 5.96
+    },
+    "sub": "Project Sync"
+  },
+  "switched-1366": {
+    "state": "switched",
+    "text": "Nice. You can close this tab. | Project Sync · 14:30 | Set the next event | 14:30 | was scheduled",
+    "occurrences": 2,
+    "clock": {
+      "text": "14:30 was scheduled",
+      "visible": true,
+      "display": "block",
+      "ariaHidden": "true",
+      "fontSize": "52px",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "top": 247,
+      "left": 898,
+      "sentenceTop": 220,
+      "sentenceLeft": 308,
+      "labelText": "was scheduled",
+      "labelColor": "rgb(91, 102, 98)",
+      "labelBg": "rgb(255, 255, 255)",
+      "clockRatio": 16.49,
+      "labelRatio": 5.96
+    },
+    "sub": "Project Sync · 14:30"
+  },
+  "switched-390": {
+    "state": "switched",
+    "text": "Nice. You can close this tab. | Project Sync · 14:30 | Set the next event | 14:30 | was scheduled",
+    "occurrences": 2,
+    "clock": {
+      "text": "14:30 was scheduled",
+      "visible": true,
+      "display": "block",
+      "ariaHidden": "true",
+      "fontSize": "32px",
+      "color": "rgb(23, 33, 31)",
+      "bg": "rgb(255, 255, 255)",
+      "top": 249,
+      "left": 37,
+      "sentenceTop": 337,
+      "sentenceLeft": 37,
+      "labelText": "was scheduled",
+      "labelColor": "rgb(91, 102, 98)",
+      "labelBg": "rgb(255, 255, 255)",
+      "clockRatio": 16.49,
+      "labelRatio": 5.96
+    },
+    "sub": "Project Sync · 14:30"
+  },
+  "cue-fired-1366": {
+    "state": "cue",
+    "text": "Get ready | Project Sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:30 | today",
+    "occurrences": 1,
+    "clock": {
+      "text": "14:30 today",
+      "visible": true,
+      "display": "block",
+      "ariaHidden": "true",
+      "fontSize": "52px",
+      "color": "rgb(138, 85, 16)",
+      "bg": "rgb(251, 241, 222)",
+      "top": 282,
+      "left": 898,
+      "sentenceTop": 256,
+      "sentenceLeft": 308,
+      "labelText": "today",
+      "labelColor": "rgb(138, 85, 16)",
+      "labelBg": "rgb(251, 241, 222)",
+      "clockRatio": 5.53,
+      "labelRatio": 5.53
+    },
+    "sub": null
+  },
+  "cue-fired-390": {
+    "state": "cue",
+    "text": "Get ready | Project Sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:30 | today",
+    "occurrences": 1,
+    "clock": {
+      "text": "14:30 today",
+      "visible": true,
+      "display": "block",
+      "ariaHidden": "true",
+      "fontSize": "32px",
+      "color": "rgb(138, 85, 16)",
+      "bg": "rgb(251, 241, 222)",
+      "top": 281,
+      "left": 37,
+      "sentenceTop": 373,
+      "sentenceLeft": 37,
+      "labelText": "today",
+      "labelColor": "rgb(138, 85, 16)",
+      "labelBg": "rgb(251, 241, 222)",
+      "clockRatio": 5.53,
+      "labelRatio": 5.53
+    },
+    "sub": null
+  }
+}

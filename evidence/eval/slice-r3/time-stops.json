@@ -1,0 +1,346 @@
+{
+  "1366-empty": [
+    {
+      "active": {
+        "id": "event-time-input",
+        "tag": "INPUT",
+        "type": "time"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px solid rgb(15, 107, 99)",
+      "inputOutlinePainted": true,
+      "inputFocus": true,
+      "inputFocusWithin": true,
+      "inputFocusVisible": true
+    },
+    {
+      "active": {
+        "id": "event-time-input",
+        "tag": "INPUT",
+        "type": "time"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px solid rgb(15, 107, 99)",
+      "inputOutlinePainted": true,
+      "inputFocus": true,
+      "inputFocusWithin": true,
+      "inputFocusVisible": true
+    },
+    {
+      "active": {
+        "id": "event-time-input",
+        "tag": "INPUT",
+        "type": "time"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px solid rgb(15, 107, 99)",
+      "inputOutlinePainted": true,
+      "inputFocus": true,
+      "inputFocusWithin": true,
+      "inputFocusVisible": true
+    },
+    {
+      "active": {
+        "id": "event-time-input",
+        "tag": "INPUT",
+        "type": "time"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px solid rgb(15, 107, 99)",
+      "inputOutlinePainted": true,
+      "inputFocus": false,
+      "inputFocusWithin": true,
+      "inputFocusVisible": false
+    },
+    {
+      "active": {
+        "id": "",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px none rgb(23, 33, 31)",
+      "inputOutlinePainted": false,
+      "inputFocus": false,
+      "inputFocusWithin": false,
+      "inputFocusVisible": false
+    },
+    {
+      "active": {
+        "id": "",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px none rgb(23, 33, 31)",
+      "inputOutlinePainted": false,
+      "inputFocus": false,
+      "inputFocusWithin": false,
+      "inputFocusVisible": false
+    }
+  ],
+  "1366-08:55": [
+    {
+      "active": {
+        "id": "event-time-input",
+        "tag": "INPUT",
+        "type": "time"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px solid rgb(15, 107, 99)",
+      "inputOutlinePainted": true,
+      "inputFocus": true,
+      "inputFocusWithin": true,
+      "inputFocusVisible": true
+    },
+    {
+      "active": {
+        "id": "event-time-input",
+        "tag": "INPUT",
+        "type": "time"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px solid rgb(15, 107, 99)",
+      "inputOutlinePainted": true,
+      "inputFocus": true,
+      "inputFocusWithin": true,
+      "inputFocusVisible": true
+    },
+    {
+      "active": {
+        "id": "event-time-input",
+        "tag": "INPUT",
+        "type": "time"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px solid rgb(15, 107, 99)",
+      "inputOutlinePainted": true,
+      "inputFocus": true,
+      "inputFocusWithin": true,
+      "inputFocusVisible": true
+    },
+    {
+      "active": {
+        "id": "event-time-input",
+        "tag": "INPUT",
+        "type": "time"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px solid rgb(15, 107, 99)",
+      "inputOutlinePainted": true,
+      "inputFocus": false,
+      "inputFocusWithin": true,
+      "inputFocusVisible": false
+    },
+    {
+      "active": {
+        "id": "",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px none rgb(23, 33, 31)",
+      "inputOutlinePainted": false,
+      "inputFocus": false,
+      "inputFocusWithin": false,
+      "inputFocusVisible": false
+    },
+    {
+      "active": {
+        "id": "",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px none rgb(23, 33, 31)",
+      "inputOutlinePainted": false,
+      "inputFocus": false,
+      "inputFocusWithin": false,
+      "inputFocusVisible": false
+    }
+  ],
+  "390-empty": [
+    {
+      "active": {
+        "id": "event-time-input",
+        "tag": "INPUT",
+        "type": "time"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px solid rgb(15, 107, 99)",
+      "inputOutlinePainted": true,
+      "inputFocus": true,
+      "inputFocusWithin": true,
+      "inputFocusVisible": true
+    },
+    {
+      "active": {
+        "id": "event-time-input",
+        "tag": "INPUT",
+        "type": "time"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px solid rgb(15, 107, 99)",
+      "inputOutlinePainted": true,
+      "inputFocus": true,
+      "inputFocusWithin": true,
+      "inputFocusVisible": true
+    },
+    {
+      "active": {
+        "id": "event-time-input",
+        "tag": "INPUT",
+        "type": "time"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px solid rgb(15, 107, 99)",
+      "inputOutlinePainted": true,
+      "inputFocus": true,
+      "inputFocusWithin": true,
+      "inputFocusVisible": true
+    },
+    {
+      "active": {
+        "id": "event-time-input",
+        "tag": "INPUT",
+        "type": "time"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px solid rgb(15, 107, 99)",
+      "inputOutlinePainted": true,
+      "inputFocus": false,
+      "inputFocusWithin": true,
+      "inputFocusVisible": false
+    },
+    {
+      "active": {
+        "id": "",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px none rgb(23, 33, 31)",
+      "inputOutlinePainted": false,
+      "inputFocus": false,
+      "inputFocusWithin": false,
+      "inputFocusVisible": false
+    },
+    {
+      "active": {
+        "id": "",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px none rgb(23, 33, 31)",
+      "inputOutlinePainted": false,
+      "inputFocus": false,
+      "inputFocusWithin": false,
+      "inputFocusVisible": false
+    }
+  ],
+  "390-08:55": [
+    {
+      "active": {
+        "id": "event-time-input",
+        "tag": "INPUT",
+        "type": "time"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px solid rgb(15, 107, 99)",
+      "inputOutlinePainted": true,
+      "inputFocus": true,
+      "inputFocusWithin": true,
+      "inputFocusVisible": true
+    },
+    {
+      "active": {
+        "id": "event-time-input",
+        "tag": "INPUT",
+        "type": "time"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px solid rgb(15, 107, 99)",
+      "inputOutlinePainted": true,
+      "inputFocus": true,
+      "inputFocusWithin": true,
+      "inputFocusVisible": true
+    },
+    {
+      "active": {
+        "id": "event-time-input",
+        "tag": "INPUT",
+        "type": "time"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px solid rgb(15, 107, 99)",
+      "inputOutlinePainted": true,
+      "inputFocus": true,
+      "inputFocusWithin": true,
+      "inputFocusVisible": true
+    },
+    {
+      "active": {
+        "id": "event-time-input",
+        "tag": "INPUT",
+        "type": "time"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px solid rgb(15, 107, 99)",
+      "inputOutlinePainted": true,
+      "inputFocus": false,
+      "inputFocusWithin": true,
+      "inputFocusVisible": false
+    },
+    {
+      "active": {
+        "id": "",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px none rgb(23, 33, 31)",
+      "inputOutlinePainted": false,
+      "inputFocus": false,
+      "inputFocusWithin": false,
+      "inputFocusVisible": false
+    },
+    {
+      "active": {
+        "id": "",
+        "tag": "BUTTON",
+        "type": "button"
+      },
+      "activeOutline": "3px solid rgb(15, 107, 99)",
+      "activePainted": true,
+      "inputOutline": "3px none rgb(23, 33, 31)",
+      "inputOutlinePainted": false,
+      "inputFocus": false,
+      "inputFocusWithin": false,
+      "inputFocusVisible": false
+    }
+  ]
+}

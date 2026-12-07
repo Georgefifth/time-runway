@@ -1,8 +1,8 @@
 {
-  "url": "http://localhost:5188",
+  "url": "https://hack4service-neurohack.vercel.app",
   "seed": 42,
   "steps_per_viewport": 20,
-  "checked_at": "2026-12-07T11:17:02.202Z",
+  "checked_at": "2026-12-07T11:30:12.655Z",
   "viewports": [
     {
       "viewport": "desktop",
@@ -270,5 +270,5 @@
   "status": "ok",
   "reproduced": null,
   "flaky_warning": false,
-  "replay_command": "node scripts/browser/explore.mjs \"http://localhost:5188\" --seed 42 --steps 20 --out \"/home/yap/Hack/hack4service-neurohack/evidence/explore\""
+  "replay_command": "node scripts/browser/explore.mjs \"https://hack4service-neurohack.vercel.app\" --seed 42 --steps 20 --out \"evidence/explore\""
 }

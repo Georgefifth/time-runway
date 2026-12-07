@@ -1,0 +1,39 @@
+{
+  "390": {
+    "state": "runway",
+    "figure": "1 day 0 h 10 min",
+    "caption": "left until Project Sync",
+    "event": "Tomorrow · 14:30",
+    "card": "Project Sync | · | Tomorrow · 14:30 | Your event | 1 day 0 h 10 min | left until Project Sync | Now | 10 min | Fri 14:20 | Sat 14:30 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event"
+  },
+  "1366": {
+    "state": "runway",
+    "figure": "1 day 0 h 10 min",
+    "caption": "left until Project Sync",
+    "event": "Tomorrow · 14:30",
+    "card": "Project Sync | · | Tomorrow · 14:30 | Your event | 1 day 0 h 10 min | left until Project Sync | Now | 10 min | Fri 14:20 | Sat 14:30 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event"
+  },
+  "checks": [
+    {
+      "name": "1-day 1366: figure reads \"1 day 0 h 10 min\" (singular, 24 h 10 min interval)",
+      "ok": true,
+      "detail": "{\"state\":\"runway\",\"figure\":\"1 day 0 h 10 min\",\"caption\":\"left until Project Sync\",\"event\":\"Tomorrow · 14:30\",\"card\":\"Project Sync | · | Tomorrow · 14:30 | Your event | 1 day 0 h 10 min | left until Project Sync | Now | 10 min | Fri 14:20 | Sat 14:30 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event\"} errors=0"
+    },
+    {
+      "name": "1-day 390: figure reads \"1 day 0 h 10 min\" (singular, 24 h 10 min interval)",
+      "ok": true,
+      "detail": "{\"state\":\"runway\",\"figure\":\"1 day 0 h 10 min\",\"caption\":\"left until Project Sync\",\"event\":\"Tomorrow · 14:30\",\"card\":\"Project Sync | · | Tomorrow · 14:30 | Your event | 1 day 0 h 10 min | left until Project Sync | Now | 10 min | Fri 14:20 | Sat 14:30 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event\"} errors=0"
+    },
+    {
+      "name": "2-day: Saturday load of a Friday repeating 14:30 reads \"2 days 0 h 10 min\" (plural, 48 h 10 min)",
+      "ok": true,
+      "detail": "{\"state\":\"runway\",\"figure\":\"2 days 0 h 10 min\",\"card\":\"Project Sync | · | Monday · 14:30 | Your event | 2 days 0 h 10 min | left until Project Sync | Now | 10 min | Sat 14:20 | Mon 14:30 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event\",\"primary\":\"Preview the 10-minute cue\"}"
+    }
+  ],
+  "twoDays": {
+    "state": "runway",
+    "figure": "2 days 0 h 10 min",
+    "card": "Project Sync | · | Monday · 14:30 | Your event | 2 days 0 h 10 min | left until Project Sync | Now | 10 min | Sat 14:20 | Mon 14:30 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event",
+    "primary": "Preview the 10-minute cue"
+  }
+}

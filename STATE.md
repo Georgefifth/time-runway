@@ -3,7 +3,7 @@
 - hackathon: hack4service-neurohack
 - url: https://hack4service-neurohack.devpost.com/
 - stage: 3
-- status: in_progress
+- status: awaiting_human
 - human_confirmed_eligible: yes
 - human_approved_idea: yes
 - human_approved_slice: no
@@ -31,7 +31,13 @@ Round 1 of the slice evaluation returned FAIL (function 3, design 3, two P1s): t
 1366x625 and the repeat-on past-time button lied. Both were fixed, plus the 44px switches, the time-field focus
 ring, the "Set the next event" dead end, and the empty half of the Now/Passed/Switched cards (they now carry the
 scheduled time as a large figure). `slice-check.mjs` covers 99 assertions and passes on the live URL; probe is
-clean. Round 2 returned FAIL with only C22 left (the time field's inner picker stop still lost its ring) plus five
+clean. Round 3 returned **PASS** (function 4, clarity 4, design 3, originality 3, craft 3, truth 4, p0=0, p1=0,
+stranger test PASS, product use PASS). 38 of 39 contract assertions are ticked; the only unticked line is C18
+(background tab), which is BLOCKED because headless Chromium on this machine cannot make `document.hidden` true.
+The evaluator's partial proof: after a 30 s main-thread block across the lead instant, the first state read on the
+next frame after a `visibilitychange` is already the cue with the right sentence and one live announcement.
+
+Round 2 returned FAIL with only C22 left (the time field's inner picker stop still lost its ring) plus five
 small findings: "1 days" singular, a checkbox overhanging its label, "Choose another time" prefilling a past
 time, Cancel 15px below 390x760 in error states, and the moment cards repeating the clock. All are fixed:
 `:focus-within` on the time field, "1 day", the checkbox gap, the next-occurrence path for both Passed buttons,
@@ -41,9 +47,18 @@ of the evaluation is running.
 The background-tab case is still unproven in headless Chromium (recorded honestly in `evidence/slice/notes.md`
 and in both review reports). Visual refinement completed one round (round 2 timed out, not retried).
 
-Next: read the round-2 report, fix any remaining P0/P1 or sub-threshold score, re-review if needed (max 3
-rounds), tick the contract boxes the report passes, run `python3 scripts/gate.py 3`, then stop and ask the human
-to open the URL and set `human_approved_slice: yes`.
+**Gate 3 exits 10, waiting on the human.** `python3 scripts/gate.py 3` passes every automated check:
+contract review PASS, tsc, build, 15 tests, live 200, probe, explorer, UI lint, slice review PASS with scores at
+threshold and zero P0/P1, and the product-use task verified.
+
+What the human must do:
+1. Open https://hack4service-neurohack.vercel.app. If you would not show it to a friend, say what is wrong.
+2. Optional but useful: prove C18 in a normal browser with two tabs — set an event a few minutes out with a
+   5-minute lead, focus another tab until the lead passes, come back, and check the cue is showing. Headless
+   Chromium here cannot make `document.hidden` true, so this is the one contract line not ticked.
+3. Set `human_approved_slice: yes` in STATE.md. Then Stage 4 starts.
+
+Do not start Stage 4 before that.
 
 Do not edit these five files without re-running the contract review: `project/brief.md`, `project/spec.md`,
 `design/direction.md`, `design/ux-contract.md`, `contracts/slice.md`.
@@ -54,6 +69,7 @@ Budget: deadline 2026-12-18 17:00 EST; feature freeze 2026-12-15; video 2026-12-
 
 Newest first. One line per meaningful step: date, stage, what changed, which command proved it.
 
+- 2026-12-07 stage 3: `/hack-review slice` round 3 returned PASS (function 4, clarity 4, design 3, originality 3, craft 3, truth 4, p0=0, p1=0, product use PASS, stranger PASS); 38/39 contract boxes ticked (C18 background tab BLOCKED on this machine); `python3 scripts/gate.py 3` → all automated checks pass, exit 10 awaiting the human's look.
 - 2026-12-07 stage 3: built the slice (Vite + TS, no backend), 15 unit tests, deployed to https://hack4service-neurohack.vercel.app, `probe.mjs` clean, `precheck.py --explore` OK, `slice-check.mjs` 93/93 live, real-clock cue 1 s late with 0 reloads; wrote `evidence/slice/notes.md`; launched `/hack-review slice`.
 - 2026-12-07 stage 2: contract review round 4 mechanical check returned PASS (`product value: PASS`, digest 6c5afd3d…); `python3 scripts/gate.py 2` → PASSED (exit 0), advancing to stage 3.
 

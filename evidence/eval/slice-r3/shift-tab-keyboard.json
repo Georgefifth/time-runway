@@ -1,0 +1,156 @@
+{
+  "390": [
+    {
+      "forward": [
+        "INPUT:event-name-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "BUTTON:5 min"
+      ],
+      "back": [
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input"
+      ]
+    },
+    {
+      "forward": [
+        "INPUT:event-name-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "BUTTON:5 min"
+      ],
+      "back": [
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input"
+      ]
+    },
+    {
+      "forward": [
+        "INPUT:event-name-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "BUTTON:5 min"
+      ],
+      "back": [
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input"
+      ]
+    },
+    {
+      "forward": [
+        "INPUT:event-name-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "BUTTON:5 min"
+      ],
+      "back": [
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input"
+      ]
+    },
+    {
+      "forward": [
+        "INPUT:event-name-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "BUTTON:5 min"
+      ],
+      "back": [
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input"
+      ]
+    }
+  ],
+  "1366": [
+    {
+      "forward": [
+        "INPUT:event-name-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "BUTTON:5 min"
+      ],
+      "back": [
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input"
+      ]
+    },
+    {
+      "forward": [
+        "INPUT:event-name-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "BUTTON:5 min"
+      ],
+      "back": [
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input"
+      ]
+    },
+    {
+      "forward": [
+        "INPUT:event-name-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "BUTTON:5 min"
+      ],
+      "back": [
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input"
+      ]
+    },
+    {
+      "forward": [
+        "INPUT:event-name-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "BUTTON:5 min"
+      ],
+      "back": [
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input"
+      ]
+    },
+    {
+      "forward": [
+        "INPUT:event-name-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "BUTTON:5 min"
+      ],
+      "back": [
+        "INPUT:event-time-input",
+        "INPUT:event-time-input",
+        "INPUT:event-time-input"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "throttle": {
+    "t0": {
+      "state": "runway",
+      "wall": 1796642838419,
+      "fig": "16 min"
+    },
+    "blocked": {
+      "state": "cue",
+      "text": "Get ready | Throttle test is in 15 minutes. | Finish the sentence, then close the tab. | I",
+      "wall": 1796642868426,
+      "live": "Throttle test is in 15 minutes.",
+      "later": {
+        "state": "cue",
+        "text": "Get ready | Throttle test is in 15 minutes. | Finish the sentence, then close the tab. | I",
+        "wall": 1796642868676
+      }
+    },
+    "elapsedSec": 30.007,
+    "leadInstant": "2026-12-07T11:52:00.000Z",
+    "errors": []
+  },
+  "slowNetwork": {
+    "loadMs": 3813,
+    "state": "runway",
+    "h1": "See how long until your next event.",
+    "figure": "12 min",
+    "primary": "Preview the 10-minute cue"
+  }
+}
