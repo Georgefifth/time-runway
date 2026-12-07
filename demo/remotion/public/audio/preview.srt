@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:05,710
+Press preview and the card becomes the get-ready screen: what is coming, and one thing to do.
+
+2
+00:00:05,660 --> 00:00:10,188
+It is labelled a preview, so the sand colour is saved for the real cue.

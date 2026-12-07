@@ -1,0 +1,54 @@
+[
+  {
+    "id": "opening",
+    "kind": "slide",
+    "minSeconds": 9,
+    "vo": "You look up, and the meeting started four minutes ago. The clock was there; the feeling of twenty minutes was not."
+  },
+  {
+    "id": "landing",
+    "kind": "live",
+    "segment": "landing",
+    "minSeconds": 9,
+    "vo": "One page: the next thing, how long is left, and a runway that shows the gap. No sign-in, no calendar permission, nothing sent anywhere."
+  },
+  {
+    "id": "preview",
+    "kind": "live",
+    "segment": "preview",
+    "minSeconds": 9,
+    "vo": "Press preview and the card becomes the get-ready screen: what is coming, and one thing to do. It is labelled a preview, so the sand colour is saved for the real cue."
+  },
+  {
+    "id": "form",
+    "kind": "live",
+    "segment": "form",
+    "minSeconds": 11,
+    "vo": "Set your own event: a name, a time, and five, ten or fifteen minutes of warning. It saves in this browser and survives a reload."
+  },
+  {
+    "id": "cue",
+    "kind": "live",
+    "segment": "cue",
+    "minSeconds": 13,
+    "vo": "Six minutes out with a five-minute lead, the page switches on its own: no reload, no alarm app. The sand card is the cue to get ready. That is the whole product: a clock time becomes a cue."
+  },
+  {
+    "id": "arch",
+    "kind": "slide",
+    "minSeconds": 12,
+    "vo": "No backend. The clock maths are one TypeScript file; the page recomputes on visibility change, focus and page show. One key in local storage."
+  },
+  {
+    "id": "proof",
+    "kind": "slide",
+    "minSeconds": 11,
+    "vo": "Measured on the live build: the cue lands three tenths of a second after the lead it promises. Fifteen unit tests. Zero third-party requests. One browser key."
+  },
+  {
+    "id": "closing",
+    "kind": "slide",
+    "minSeconds": 6,
+    "vo": "One page for the transition between two tasks. Try it with your next meeting."
+  }
+]

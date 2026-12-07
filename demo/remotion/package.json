@@ -1,0 +1,10 @@
+{
+  "name": "time-runway-demo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Remotion assembly for the Time Runway demo video",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts TimeRunway ../../submission/assets/demo.mp4 --codec=h264 --audio-codec=aac --crf=18"
+  }
+}

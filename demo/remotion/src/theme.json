@@ -1,0 +1,21 @@
+{
+  "mode": "light",
+  "sourceUrl": "https://hack4service-neurohack.vercel.app/",
+  "detectedAt": "2026-12-07T13:54:01.486Z",
+  "theme": {
+    "bg": "#f2f1eb",
+    "surface": "#ffffff",
+    "ink": "#17211f",
+    "muted": "#6a706d",
+    "accent": "#0f6b63",
+    "accentSoft": "#d2ded8",
+    "warn": "#b45309",
+    "warnSoft": "#fef3c7",
+    "danger": "#b91c1c",
+    "rule": "#cfd0ca",
+    "stageBg": "#111820",
+    "stageInk": "#f6f3ee",
+    "fontDisplay": "\"Atkinson Hyperlegible Next\", \"Atkinson Hyperlegible\", Georgia, serif",
+    "fontSans": "\"Atkinson Hyperlegible Next\", \"Atkinson Hyperlegible\", Georgia, serif"
+  }
+}

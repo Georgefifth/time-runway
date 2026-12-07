@@ -19,4 +19,8 @@ Kind is one of: `cmd` (command that must exit 0), `file` (path that must exist),
 | The deployed build passes the browser probe with no console errors and no mobile overflow | evidence/probe/latest.json | file |
 | Every tap target is at least 44x44 CSS px | evidence/probe/latest.json | file |
 | Every text element keeps at least 4.5:1 contrast | evidence/probe/latest.json | file |
+| The cue fired 0.3 s after the computed lead on the real clock | evidence/eval/final-r1/live-use.json | file |
+| 15 tests pass on the repository (unit tests) | npm test | cmd |
+| The demo video is 52.8% live footage | evidence/demo-verify/verification.json | file |
+| The cue beat's wait is speed-ramped 16x and labelled on screen | demo/capture/timestamps.json | file |
 | MIT license at the repository root | LICENSE | file |

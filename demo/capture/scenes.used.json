@@ -1,0 +1,522 @@
+[
+  {
+    "name": "landing",
+    "session": "app",
+    "url": "https://hack4service-neurohack.vercel.app/",
+    "actions": [
+      {
+        "type": "waitFor",
+        "sel": "[data-variant=\"primary\"]",
+        "__focus": null,
+        "__focusRect": null
+      },
+      {
+        "type": "measure",
+        "id": "figure",
+        "sel": "[data-figure]",
+        "padPx": 12,
+        "__focus": null,
+        "__focusRect": null,
+        "__measure": {
+          "xPct": 25.81,
+          "yPct": 26.92,
+          "wPct": 14.9,
+          "hPct": 9.78
+        }
+      },
+      {
+        "type": "measure",
+        "id": "preview",
+        "sel": "[data-action=\"preview\"]",
+        "padPx": 10,
+        "__focus": null,
+        "__focusRect": null,
+        "__measure": {
+          "xPct": 25.94,
+          "yPct": 50.66,
+          "wPct": 16.88,
+          "hPct": 7.56
+        }
+      },
+      {
+        "type": "wait",
+        "ms": 4000,
+        "__focus": null,
+        "__focusRect": null
+      }
+    ],
+    "__spotlights": [
+      {
+        "id": "figure",
+        "sel": "[data-figure]",
+        "t": 0.52,
+        "xPct": 25.81,
+        "yPct": 26.92,
+        "wPct": 14.9,
+        "hPct": 9.78
+      },
+      {
+        "id": "preview",
+        "sel": "[data-action=\"preview\"]",
+        "t": 0.65,
+        "xPct": 25.94,
+        "yPct": 50.66,
+        "wPct": 16.88,
+        "hPct": 7.56
+      }
+    ]
+  },
+  {
+    "name": "preview",
+    "session": "app",
+    "actions": [
+      {
+        "type": "click",
+        "sel": "[data-action=\"preview\"]",
+        "__focus": [
+          550,
+          489.96875
+        ],
+        "__focusRect": {
+          "xPct": 26.06,
+          "yPct": 50.89,
+          "wPct": 16.63,
+          "hPct": 7.11
+        }
+      },
+      {
+        "type": "waitFor",
+        "sel": ".cue-card",
+        "__focus": null,
+        "__focusRect": null
+      },
+      {
+        "type": "measure",
+        "id": "cue-sentence",
+        "sel": "#cue-sentence",
+        "padPx": 12,
+        "__focus": null,
+        "__focusRect": null,
+        "__measure": {
+          "xPct": 25.81,
+          "yPct": 27.16,
+          "wPct": 34.5,
+          "hPct": 7.2
+        }
+      },
+      {
+        "type": "wait",
+        "ms": 3300,
+        "__focus": null,
+        "__focusRect": null
+      },
+      {
+        "type": "click",
+        "sel": "[data-action=\"back\"]",
+        "__focus": [
+          521.5,
+          405.3125
+        ],
+        "__focusRect": {
+          "xPct": 26.06,
+          "yPct": 41.48,
+          "wPct": 13.06,
+          "hPct": 7.11
+        }
+      },
+      {
+        "type": "waitFor",
+        "sel": "[data-action=\"preview\"]",
+        "__focus": null,
+        "__focusRect": null
+      },
+      {
+        "type": "wait",
+        "ms": 800,
+        "__focus": null,
+        "__focusRect": null
+      }
+    ],
+    "__focusLog": [
+      {
+        "t": 5.67,
+        "x": 550,
+        "y": 490,
+        "rect": {
+          "xPct": 26.06,
+          "yPct": 50.89,
+          "wPct": 16.63,
+          "hPct": 7.11
+        }
+      },
+      {
+        "t": 9.51,
+        "x": 522,
+        "y": 405,
+        "rect": {
+          "xPct": 26.06,
+          "yPct": 41.48,
+          "wPct": 13.06,
+          "hPct": 7.11
+        }
+      }
+    ],
+    "__spotlights": [
+      {
+        "id": "cue-sentence",
+        "sel": "#cue-sentence",
+        "t": 5.8,
+        "xPct": 25.81,
+        "yPct": 27.16,
+        "wPct": 34.5,
+        "hPct": 7.2
+      }
+    ],
+    "__fastForwards": []
+  },
+  {
+    "name": "form",
+    "session": "app",
+    "actions": [
+      {
+        "type": "click",
+        "sel": "[data-action=\"open-form\"]",
+        "__focus": [
+          759,
+          489.96875
+        ],
+        "__focusRect": {
+          "xPct": 42.44,
+          "yPct": 51.11,
+          "wPct": 10,
+          "hPct": 6.67
+        }
+      },
+      {
+        "type": "waitFor",
+        "sel": "#event-name-input",
+        "__focus": null,
+        "__focusRect": null
+      },
+      {
+        "type": "fill",
+        "sel": "#event-name-input",
+        "text": "Budget review",
+        "__focus": [
+          595,
+          260.171875
+        ],
+        "__focusRect": {
+          "xPct": 26.06,
+          "yPct": 25.35,
+          "wPct": 22.25,
+          "hPct": 7.11
+        }
+      },
+      {
+        "type": "fill",
+        "sel": "#event-time-input",
+        "text": "23:07",
+        "__focus": [
+          1027.3984375,
+          260.171875
+        ],
+        "__focusRect": {
+          "xPct": 54.49,
+          "yPct": 25.35,
+          "wPct": 19.45,
+          "hPct": 7.11
+        }
+      },
+      {
+        "type": "click",
+        "sel": "[data-action=\"lead\"][data-lead=\"10\"]",
+        "__focus": [
+          550,
+          395.234375
+        ],
+        "__focusRect": {
+          "xPct": 31.44,
+          "yPct": 40.58,
+          "wPct": 5.88,
+          "hPct": 6.67
+        }
+      },
+      {
+        "type": "wait",
+        "ms": 700,
+        "__focus": null,
+        "__focusRect": null
+      },
+      {
+        "type": "click",
+        "sel": "[data-action=\"submit\"]",
+        "__focus": [
+          512,
+          546.921875
+        ],
+        "__focusRect": {
+          "xPct": 26.06,
+          "yPct": 57.21,
+          "wPct": 11.88,
+          "hPct": 7.11
+        }
+      },
+      {
+        "type": "waitFor",
+        "sel": ".event-name",
+        "__focus": null,
+        "__focusRect": null
+      },
+      {
+        "type": "measure",
+        "id": "own-figure",
+        "sel": "[data-figure]",
+        "padPx": 12,
+        "__focus": null,
+        "__focusRect": null,
+        "__measure": {
+          "xPct": 25.81,
+          "yPct": 26.92,
+          "wPct": 14.9,
+          "hPct": 9.78
+        }
+      },
+      {
+        "type": "wait",
+        "ms": 2200,
+        "__focus": null,
+        "__focusRect": null
+      },
+      {
+        "type": "goto",
+        "url": "https://hack4service-neurohack.vercel.app/",
+        "__focus": null,
+        "__focusRect": null
+      },
+      {
+        "type": "waitFor",
+        "sel": ".event-name",
+        "__focus": null,
+        "__focusRect": null
+      },
+      {
+        "type": "wait",
+        "ms": 1600,
+        "__focus": null,
+        "__focusRect": null
+      }
+    ],
+    "__focusLog": [
+      {
+        "t": 11.74,
+        "x": 759,
+        "y": 490,
+        "rect": {
+          "xPct": 42.44,
+          "yPct": 51.11,
+          "wPct": 10,
+          "hPct": 6.67
+        }
+      },
+      {
+        "t": 12.12,
+        "x": 595,
+        "y": 260,
+        "rect": {
+          "xPct": 26.06,
+          "yPct": 25.35,
+          "wPct": 22.25,
+          "hPct": 7.11
+        }
+      },
+      {
+        "t": 12.48,
+        "x": 1027,
+        "y": 260,
+        "rect": {
+          "xPct": 54.49,
+          "yPct": 25.35,
+          "wPct": 19.45,
+          "hPct": 7.11
+        }
+      },
+      {
+        "t": 12.88,
+        "x": 550,
+        "y": 395,
+        "rect": {
+          "xPct": 31.44,
+          "yPct": 40.58,
+          "wPct": 5.88,
+          "hPct": 6.67
+        }
+      },
+      {
+        "t": 14,
+        "x": 512,
+        "y": 547,
+        "rect": {
+          "xPct": 26.06,
+          "yPct": 57.21,
+          "wPct": 11.88,
+          "hPct": 7.11
+        }
+      }
+    ],
+    "__spotlights": [
+      {
+        "id": "own-figure",
+        "sel": "[data-figure]",
+        "t": 14.13,
+        "xPct": 25.81,
+        "yPct": 26.92,
+        "wPct": 14.9,
+        "hPct": 9.78
+      }
+    ],
+    "__fastForwards": []
+  },
+  {
+    "name": "cue",
+    "session": "app",
+    "actions": [
+      {
+        "type": "click",
+        "sel": "[data-action=\"open-form\"]",
+        "__focus": [
+          759,
+          489.96875
+        ],
+        "__focusRect": {
+          "xPct": 42.44,
+          "yPct": 51.11,
+          "wPct": 10,
+          "hPct": 6.67
+        }
+      },
+      {
+        "type": "waitFor",
+        "sel": "#event-time-input",
+        "__focus": null,
+        "__focusRect": null
+      },
+      {
+        "type": "exec",
+        "js": "\n(() => {\n  const d = new Date(Date.now() + 6 * 60000);\n  const v = String(d.getHours()).padStart(2, \"0\") + \":\" + String(d.getMinutes()).padStart(2, \"0\");\n  const el = document.getElementById(\"event-time-input\");\n  el.value = v;\n  el.dispatchEvent(new Event(\"input\", { bubbles: true }));\n})()",
+        "__focus": null,
+        "__focusRect": null
+      },
+      {
+        "type": "click",
+        "sel": "[data-action=\"lead\"][data-lead=\"5\"]",
+        "__focus": [
+          464,
+          395.234375
+        ],
+        "__focusRect": {
+          "xPct": 26.06,
+          "yPct": 40.58,
+          "wPct": 5.88,
+          "hPct": 6.67
+        }
+      },
+      {
+        "type": "wait",
+        "ms": 500,
+        "__focus": null,
+        "__focusRect": null
+      },
+      {
+        "type": "click",
+        "sel": "[data-action=\"submit\"]",
+        "__focus": [
+          512,
+          546.921875
+        ],
+        "__focusRect": {
+          "xPct": 26.06,
+          "yPct": 57.21,
+          "wPct": 11.88,
+          "hPct": 7.11
+        }
+      },
+      {
+        "type": "waitFor",
+        "sel": ".event-name",
+        "__focus": null,
+        "__focusRect": null
+      },
+      {
+        "type": "wait",
+        "ms": 900,
+        "__focus": null,
+        "__focusRect": null
+      },
+      {
+        "type": "fastForward",
+        "speed": 16,
+        "label": "16x wait · six minutes to the lead",
+        "actions": [
+          {
+            "type": "waitFor",
+            "sel": "#app[data-state=\"cue\"]",
+            "timeout": 120000,
+            "__focus": null,
+            "__focusRect": null
+          },
+          {
+            "type": "wait",
+            "ms": 2400,
+            "__focus": null,
+            "__focusRect": null
+          }
+        ]
+      }
+    ],
+    "__focusLog": [
+      {
+        "t": 19.41,
+        "x": 759,
+        "y": 490,
+        "rect": {
+          "xPct": 42.44,
+          "yPct": 51.11,
+          "wPct": 10,
+          "hPct": 6.67
+        }
+      },
+      {
+        "t": 19.81,
+        "x": 464,
+        "y": 395,
+        "rect": {
+          "xPct": 26.06,
+          "yPct": 40.58,
+          "wPct": 5.88,
+          "hPct": 6.67
+        }
+      },
+      {
+        "t": 20.71,
+        "x": 512,
+        "y": 547,
+        "rect": {
+          "xPct": 26.06,
+          "yPct": 57.21,
+          "wPct": 11.88,
+          "hPct": 7.11
+        }
+      }
+    ],
+    "__spotlights": [],
+    "__fastForwards": [
+      {
+        "startSec": 21.62,
+        "endSec": 75.09,
+        "speed": 16,
+        "label": "16x wait · six minutes to the lead"
+      }
+    ]
+  }
+]

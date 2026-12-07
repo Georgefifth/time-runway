@@ -1,0 +1,11 @@
+1
+00:00:00,100 --> 00:00:06,500
+Six minutes out with a five-minute lead, the page switches on its own: no reload, no alarm app.
+
+2
+00:00:06,450 --> 00:00:09,268
+The sand card is the cue to get ready.
+
+3
+00:00:09,268 --> 00:00:13,018
+That is the whole product: a clock time becomes a cue.

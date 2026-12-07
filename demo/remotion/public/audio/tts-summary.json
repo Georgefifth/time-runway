@@ -1,0 +1,21 @@
+{
+  "providersConfigured": [
+    "edge-tts"
+  ],
+  "providerUsage": {
+    "edge-tts": 8
+  },
+  "cacheHits": 5,
+  "trippedProviders": [],
+  "copiedSfx": [
+    "sfx-alert.wav",
+    "sfx-chime.wav",
+    "sfx-click.wav",
+    "sfx-stamp.wav",
+    "sfx-whoosh.wav"
+  ],
+  "totalAudioSec": 73.584,
+  "totalWords": 205,
+  "estimatedWpm": 167.2,
+  "errorsFile": null
+}

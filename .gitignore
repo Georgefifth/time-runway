@@ -31,3 +31,5 @@ evidence/mobbin-refs/
 
 scripts/browser/evidence/
 vite.config.ts.timestamp-*
+
+demo/remotion/node_modules

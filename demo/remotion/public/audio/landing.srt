@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:05,545
+One page: the next thing, how long is left, and a runway that shows the gap.
+
+2
+00:00:05,495 --> 00:00:09,799
+No sign-in, no calendar permission, nothing sent anywhere.

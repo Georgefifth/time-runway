@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:06,193
+Set your own event: a name, a time, and five, ten or fifteen minutes of warning.
+
+2
+00:00:06,143 --> 00:00:09,563
+It saves in this browser and survives a reload.

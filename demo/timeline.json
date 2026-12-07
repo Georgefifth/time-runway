@@ -1,0 +1,439 @@
+{
+  "fps": 30,
+  "frames": 2512,
+  "durationSec": 83.733,
+  "overlapFrames": 8,
+  "preset": "product-first",
+  "bgm": "editorial",
+  "mixAudioFile": "audio/mix.m4a",
+  "bgmDuckedFile": "audio/bgm-ducked-only.m4a",
+  "firstLiveSec": 9,
+  "liveRatio": 0.528,
+  "totalWords": 205,
+  "estimatedWpm": 167.2,
+  "beats": [
+    {
+      "id": "opening",
+      "kind": "slide",
+      "minSeconds": 9,
+      "vo": "You look up, and the meeting started four minutes ago. The clock was there; the feeling of twenty minutes was not.",
+      "audioDuration": 6.552,
+      "voice": "edge-tts:en-US-ChristopherNeural",
+      "ttsProvider": "edge-tts",
+      "from": 0,
+      "frames": 278,
+      "headPadSec": 0.18,
+      "breathGapSec": 2.268,
+      "audioStepSec": 9,
+      "durationSec": 9.267,
+      "audioDur": 6.552
+    },
+    {
+      "id": "landing",
+      "kind": "live",
+      "segment": "landing",
+      "minSeconds": 9,
+      "vo": "One page: the next thing, how long is left, and a runway that shows the gap. No sign-in, no calendar permission, nothing sent anywhere.",
+      "audioDuration": 9.048,
+      "voice": "en-US-ChristopherNeural",
+      "ttsProvider": "edge-tts",
+      "from": 270,
+      "frames": 302,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.572,
+      "audioStepSec": 9.8,
+      "durationSec": 10.067,
+      "audioDur": 9.048,
+      "focusFrames": [],
+      "spotlights": {
+        "figure": {
+          "frame": 23,
+          "xPct": 25.81,
+          "yPct": 26.92,
+          "wPct": 14.9,
+          "hPct": 9.78
+        },
+        "preview": {
+          "frame": 29,
+          "xPct": 25.94,
+          "yPct": 50.66,
+          "wPct": 16.88,
+          "hPct": 7.56
+        }
+      }
+    },
+    {
+      "id": "preview",
+      "kind": "live",
+      "segment": "preview",
+      "minSeconds": 9,
+      "vo": "Press preview and the card becomes the get-ready screen: what is coming, and one thing to do. It is labelled a preview, so the sand colour is saved for the real cue.",
+      "audioDuration": 9.432,
+      "voice": "en-US-ChristopherNeural",
+      "ttsProvider": "edge-tts",
+      "from": 564,
+      "frames": 313,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.555,
+      "audioStepSec": 10.1667,
+      "durationSec": 10.433,
+      "audioDur": 9.432,
+      "focusFrames": [
+        {
+          "frame": 18,
+          "x": 550,
+          "y": 490,
+          "rect": {
+            "xPct": 26.06,
+            "yPct": 50.89,
+            "wPct": 16.63,
+            "hPct": 7.11
+          }
+        },
+        {
+          "frame": 188,
+          "x": 522,
+          "y": 405,
+          "rect": {
+            "xPct": 26.06,
+            "yPct": 41.48,
+            "wPct": 13.06,
+            "hPct": 7.11
+          }
+        }
+      ],
+      "spotlights": {
+        "cue-sentence": {
+          "frame": 24,
+          "xPct": 25.81,
+          "yPct": 27.16,
+          "wPct": 34.5,
+          "hPct": 7.2
+        }
+      }
+    },
+    {
+      "id": "form",
+      "kind": "live",
+      "segment": "form",
+      "minSeconds": 11,
+      "vo": "Set your own event: a name, a time, and five, ten or fifteen minutes of warning. It saves in this browser and survives a reload.",
+      "audioDuration": 8.832,
+      "voice": "edge-tts:en-US-ChristopherNeural",
+      "ttsProvider": "edge-tts",
+      "from": 869,
+      "frames": 338,
+      "headPadSec": 0.18,
+      "breathGapSec": 1.988,
+      "audioStepSec": 11,
+      "durationSec": 11.267,
+      "audioDur": 8.832,
+      "focusFrames": [
+        {
+          "frame": 19,
+          "x": 759,
+          "y": 490,
+          "rect": {
+            "xPct": 42.44,
+            "yPct": 51.11,
+            "wPct": 10,
+            "hPct": 6.67
+          }
+        },
+        {
+          "frame": 35,
+          "x": 595,
+          "y": 260,
+          "rect": {
+            "xPct": 26.06,
+            "yPct": 25.35,
+            "wPct": 22.25,
+            "hPct": 7.11
+          }
+        },
+        {
+          "frame": 51,
+          "x": 1027,
+          "y": 260,
+          "rect": {
+            "xPct": 54.49,
+            "yPct": 25.35,
+            "wPct": 19.45,
+            "hPct": 7.11
+          }
+        },
+        {
+          "frame": 69,
+          "x": 550,
+          "y": 395,
+          "rect": {
+            "xPct": 31.44,
+            "yPct": 40.58,
+            "wPct": 5.88,
+            "hPct": 6.67
+          }
+        },
+        {
+          "frame": 118,
+          "x": 512,
+          "y": 547,
+          "rect": {
+            "xPct": 26.06,
+            "yPct": 57.21,
+            "wPct": 11.88,
+            "hPct": 7.11
+          }
+        }
+      ],
+      "spotlights": {
+        "own-figure": {
+          "frame": 124,
+          "xPct": 25.81,
+          "yPct": 26.92,
+          "wPct": 14.9,
+          "hPct": 9.78
+        }
+      }
+    },
+    {
+      "id": "cue",
+      "kind": "live",
+      "segment": "cue",
+      "minSeconds": 13,
+      "vo": "Six minutes out with a five-minute lead, the page switches on its own: no reload, no alarm app. The sand card is the cue to get ready. That is the whole product: a clock time becomes a cue.",
+      "audioDuration": 12.288,
+      "voice": "en-US-ChristopherNeural",
+      "ttsProvider": "edge-tts",
+      "from": 1199,
+      "frames": 404,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.732,
+      "audioStepSec": 13.2,
+      "durationSec": 13.467,
+      "audioDur": 12.288,
+      "focusFrames": [
+        {
+          "frame": 18,
+          "x": 759,
+          "y": 490,
+          "rect": {
+            "xPct": 42.44,
+            "yPct": 51.11,
+            "wPct": 10,
+            "hPct": 6.67
+          }
+        },
+        {
+          "frame": 36,
+          "x": 464,
+          "y": 395,
+          "rect": {
+            "xPct": 26.06,
+            "yPct": 40.58,
+            "wPct": 5.88,
+            "hPct": 6.67
+          }
+        },
+        {
+          "frame": 75,
+          "x": 512,
+          "y": 547,
+          "rect": {
+            "xPct": 26.06,
+            "yPct": 57.21,
+            "wPct": 11.88,
+            "hPct": 7.11
+          }
+        }
+      ],
+      "fastForwardWindows": [
+        {
+          "fromFrame": 116,
+          "toFrame": 263,
+          "speed": 16,
+          "label": "16x wait · six minutes to the lead"
+        }
+      ]
+    },
+    {
+      "id": "arch",
+      "kind": "slide",
+      "minSeconds": 12,
+      "vo": "No backend. The clock maths are one TypeScript file; the page recomputes on visibility change, focus and page show. One key in local storage.",
+      "audioDuration": 10.608,
+      "voice": "edge-tts:en-US-ChristopherNeural",
+      "ttsProvider": "edge-tts",
+      "from": 1595,
+      "frames": 368,
+      "headPadSec": 0.18,
+      "breathGapSec": 1.212,
+      "audioStepSec": 12,
+      "durationSec": 12.267,
+      "audioDur": 10.608
+    },
+    {
+      "id": "proof",
+      "kind": "slide",
+      "minSeconds": 11,
+      "vo": "Measured on the live build: the cue lands three tenths of a second after the lead it promises. Fifteen unit tests. Zero third-party requests. One browser key.",
+      "audioDuration": 11.808,
+      "voice": "edge-tts:en-US-ChristopherNeural",
+      "ttsProvider": "edge-tts",
+      "from": 1955,
+      "frames": 385,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.579,
+      "audioStepSec": 12.5667,
+      "durationSec": 12.833,
+      "audioDur": 11.808
+    },
+    {
+      "id": "closing",
+      "kind": "slide",
+      "minSeconds": 6,
+      "vo": "One page for the transition between two tasks. Try it with your next meeting.",
+      "audioDuration": 5.016,
+      "voice": "edge-tts:en-US-ChristopherNeural",
+      "ttsProvider": "edge-tts",
+      "from": 2332,
+      "frames": 180,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.804,
+      "audioStepSec": 6,
+      "durationSec": 6,
+      "audioDur": 5.016
+    }
+  ],
+  "captions": [
+    {
+      "startMs": 280,
+      "endMs": 3623,
+      "text": "You look up, and the meeting started four minutes ago."
+    },
+    {
+      "startMs": 3623,
+      "endMs": 6872,
+      "text": "The clock was there; the feeling of twenty minutes was not."
+    },
+    {
+      "startMs": 9280,
+      "endMs": 11907,
+      "text": "One page: the next thing, how long is"
+    },
+    {
+      "startMs": 11907,
+      "endMs": 14675,
+      "text": "left, and a runway that shows the gap."
+    },
+    {
+      "startMs": 14675,
+      "endMs": 18368,
+      "text": "No sign-in, no calendar permission, nothing sent anywhere."
+    },
+    {
+      "startMs": 19080,
+      "endMs": 22428,
+      "text": "Press preview and the card becomes the get-ready screen:"
+    },
+    {
+      "startMs": 22428,
+      "endMs": 24640,
+      "text": "what is coming, and one thing to do."
+    },
+    {
+      "startMs": 24640,
+      "endMs": 28552,
+      "text": "It is labelled a preview, so the sand colour is saved for the real cue."
+    },
+    {
+      "startMs": 29247,
+      "endMs": 31891,
+      "text": "Set your own event: a name, a time,"
+    },
+    {
+      "startMs": 31891,
+      "endMs": 35290,
+      "text": "and five, ten or fifteen minutes of warning."
+    },
+    {
+      "startMs": 35290,
+      "endMs": 38119,
+      "text": "It saves in this browser and survives a reload."
+    },
+    {
+      "startMs": 40247,
+      "endMs": 43522,
+      "text": "Six minutes out with a five-minute lead, the page"
+    },
+    {
+      "startMs": 43522,
+      "endMs": 46597,
+      "text": "switches on its own: no reload, no alarm app."
+    },
+    {
+      "startMs": 46597,
+      "endMs": 49415,
+      "text": "The sand card is the cue to get ready."
+    },
+    {
+      "startMs": 49415,
+      "endMs": 52575,
+      "text": "That is the whole product: a clock time becomes a cue."
+    },
+    {
+      "startMs": 53447,
+      "endMs": 55163,
+      "text": "No backend."
+    },
+    {
+      "startMs": 55163,
+      "endMs": 58489,
+      "text": "The clock maths are one TypeScript file; the page"
+    },
+    {
+      "startMs": 58489,
+      "endMs": 62155,
+      "text": "recomputes on visibility change, focus and page show."
+    },
+    {
+      "startMs": 62155,
+      "endMs": 64095,
+      "text": "One key in local storage."
+    },
+    {
+      "startMs": 65447,
+      "endMs": 68274,
+      "text": "Measured on the live build: the cue lands three"
+    },
+    {
+      "startMs": 68274,
+      "endMs": 71101,
+      "text": "tenths of a second after the lead it promises."
+    },
+    {
+      "startMs": 71101,
+      "endMs": 73389,
+      "text": "Fifteen unit tests."
+    },
+    {
+      "startMs": 73389,
+      "endMs": 75972,
+      "text": "Zero third-party requests."
+    },
+    {
+      "startMs": 75972,
+      "endMs": 77295,
+      "text": "One browser key."
+    },
+    {
+      "startMs": 78013,
+      "endMs": 81509,
+      "text": "One page for the transition between two tasks."
+    },
+    {
+      "startMs": 81509,
+      "endMs": 83069,
+      "text": "Try it with your next meeting."
+    }
+  ]
+}

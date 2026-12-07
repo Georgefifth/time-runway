@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:03,646
+One page for the transition between two tasks.
+
+2
+00:00:03,596 --> 00:00:05,731
+Try it with your next meeting.

@@ -1,0 +1,28 @@
+[
+  {
+    "file": "opening.jpg",
+    "path": "/home/yap/Hack/hack4service-neurohack/demo/assets/opening.jpg",
+    "query": "person working laptop",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Desk-laptop-working-technology_%2824299511976%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "landing_url": "https://commons.wikimedia.org/wiki/File:Desk-laptop-working-technology_(24299511976).jpg",
+    "creator": "www.Pixel.la Free Stock Photos",
+    "license": "CC0",
+    "provider": "wikimedia",
+    "width": 5253,
+    "height": 3502,
+    "credit_line": "Photo: www.Pixel.la Free Stock Photos (CC0)"
+  },
+  {
+    "file": "clock.jpg",
+    "path": "/home/yap/Hack/hack4service-neurohack/demo/assets/clock.jpg",
+    "query": "wall clock office",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Dublin_General_Post_Office_clock_facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "landing_url": "https://commons.wikimedia.org/wiki/File:Dublin_General_Post_Office_clock_facade.jpg",
+    "creator": "William Murphy  from Dublin, Ireland",
+    "license": "CC BY-SA 2.0",
+    "provider": "wikimedia",
+    "width": 2048,
+    "height": 1365,
+    "credit_line": "Photo: William Murphy  from Dublin, Ireland (CC BY-SA 2.0)"
+  }
+]

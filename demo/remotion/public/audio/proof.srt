@@ -1,0 +1,15 @@
+1
+00:00:00,100 --> 00:00:05,804
+Measured on the live build: the cue lands three tenths of a second after the lead it promises.
+
+2
+00:00:05,754 --> 00:00:08,042
+Fifteen unit tests.
+
+3
+00:00:08,042 --> 00:00:10,625
+Zero third-party requests.
+
+4
+00:00:10,625 --> 00:00:12,558
+One browser key.

@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:03,493
+You look up, and the meeting started four minutes ago.
+
+2
+00:00:03,443 --> 00:00:07,287
+The clock was there; the feeling of twenty minutes was not.

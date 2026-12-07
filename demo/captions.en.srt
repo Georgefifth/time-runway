@@ -1,0 +1,103 @@
+1
+00:00:00,280 --> 00:00:03,623
+You look up, and the meeting started four minutes ago.
+
+2
+00:00:03,623 --> 00:00:06,872
+The clock was there; the feeling of twenty minutes was not.
+
+3
+00:00:09,280 --> 00:00:11,907
+One page: the next thing, how long is
+
+4
+00:00:11,907 --> 00:00:14,675
+left, and a runway that shows the gap.
+
+5
+00:00:14,675 --> 00:00:18,368
+No sign-in, no calendar permission, nothing sent anywhere.
+
+6
+00:00:19,080 --> 00:00:22,428
+Press preview and the card becomes the get-ready screen:
+
+7
+00:00:22,428 --> 00:00:24,640
+what is coming, and one thing to do.
+
+8
+00:00:24,640 --> 00:00:28,552
+It is labelled a preview, so the sand colour is saved for the real cue.
+
+9
+00:00:29,247 --> 00:00:31,891
+Set your own event: a name, a time,
+
+10
+00:00:31,891 --> 00:00:35,290
+and five, ten or fifteen minutes of warning.
+
+11
+00:00:35,290 --> 00:00:38,119
+It saves in this browser and survives a reload.
+
+12
+00:00:40,247 --> 00:00:43,522
+Six minutes out with a five-minute lead, the page
+
+13
+00:00:43,522 --> 00:00:46,597
+switches on its own: no reload, no alarm app.
+
+14
+00:00:46,597 --> 00:00:49,415
+The sand card is the cue to get ready.
+
+15
+00:00:49,415 --> 00:00:52,575
+That is the whole product: a clock time becomes a cue.
+
+16
+00:00:53,447 --> 00:00:55,163
+No backend.
+
+17
+00:00:55,163 --> 00:00:58,489
+The clock maths are one TypeScript file; the page
+
+18
+00:00:58,489 --> 00:01:02,155
+recomputes on visibility change, focus and page show.
+
+19
+00:01:02,155 --> 00:01:04,095
+One key in local storage.
+
+20
+00:01:05,447 --> 00:01:08,274
+Measured on the live build: the cue lands three
+
+21
+00:01:08,274 --> 00:01:11,101
+tenths of a second after the lead it promises.
+
+22
+00:01:11,101 --> 00:01:13,389
+Fifteen unit tests.
+
+23
+00:01:13,389 --> 00:01:15,972
+Zero third-party requests.
+
+24
+00:01:15,972 --> 00:01:17,295
+One browser key.
+
+25
+00:01:18,013 --> 00:01:21,509
+One page for the transition between two tasks.
+
+26
+00:01:21,509 --> 00:01:23,069
+Try it with your next meeting.

@@ -1,0 +1,36 @@
+[
+  {
+    "timestamp": "2026-12-07T14:33:06.252Z",
+    "attempt": 1,
+    "maxAttempts": 2,
+    "ok": false,
+    "exhaustedRetries": false,
+    "video": "/home/yap/Hack/hack4service-neurohack/submission/assets/demo.mp4",
+    "failedChecks": [
+      {
+        "name": "voice_silence_gap",
+        "status": "FAIL",
+        "observed": "4.706s (17 gaps)",
+        "threshold": "PASS<=1.5s, hard FAIL>3.0s"
+      }
+    ],
+    "warnChecks": []
+  },
+  {
+    "timestamp": "2026-12-07T14:37:30.496Z",
+    "attempt": 1,
+    "maxAttempts": 2,
+    "ok": true,
+    "exhaustedRetries": false,
+    "video": "/home/yap/Hack/hack4service-neurohack/submission/assets/demo.mp4",
+    "failedChecks": [],
+    "warnChecks": [
+      {
+        "name": "voice_silence_gap",
+        "status": "WARN",
+        "observed": "2.692s (20 gaps)",
+        "threshold": "PASS<=1.5s, hard FAIL>3.0s"
+      }
+    ]
+  }
+]

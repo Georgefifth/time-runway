@@ -1,0 +1,213 @@
+[
+  {
+    "idx": 0,
+    "name": "landing",
+    "session": "app",
+    "focus": [],
+    "spotlights": [
+      {
+        "id": "figure",
+        "sel": "[data-figure]",
+        "t": 0.53,
+        "xPct": 25.81,
+        "yPct": 26.92,
+        "wPct": 14.9,
+        "hPct": 9.78
+      },
+      {
+        "id": "preview",
+        "sel": "[data-action=\"preview\"]",
+        "t": 0.66,
+        "xPct": 25.94,
+        "yPct": 50.66,
+        "wPct": 16.88,
+        "hPct": 7.56
+      }
+    ],
+    "file": "/home/yap/Hack/hack4service-neurohack/demo/capture/raw/session-app.webm",
+    "range": [
+      0,
+      5.34
+    ],
+    "fastForwards": []
+  },
+  {
+    "idx": 1,
+    "name": "preview",
+    "session": "app",
+    "focus": [
+      {
+        "t": 0.42,
+        "x": 550,
+        "y": 490,
+        "rect": {
+          "xPct": 26.06,
+          "yPct": 50.89,
+          "wPct": 16.63,
+          "hPct": 7.11
+        }
+      },
+      {
+        "t": 4.32,
+        "x": 522,
+        "y": 405,
+        "rect": {
+          "xPct": 26.06,
+          "yPct": 41.48,
+          "wPct": 13.06,
+          "hPct": 7.11
+        }
+      }
+    ],
+    "spotlights": [
+      {
+        "id": "cue-sentence",
+        "sel": "#cue-sentence",
+        "t": 0.55,
+        "xPct": 25.81,
+        "yPct": 27.16,
+        "wPct": 34.5,
+        "hPct": 7.2
+      }
+    ],
+    "file": "/home/yap/Hack/hack4service-neurohack/demo/capture/raw/session-app.webm",
+    "range": [
+      5.34,
+      11.5
+    ],
+    "fastForwards": []
+  },
+  {
+    "idx": 2,
+    "name": "form",
+    "session": "app",
+    "focus": [
+      {
+        "t": 0.43,
+        "x": 759,
+        "y": 490,
+        "rect": {
+          "xPct": 42.44,
+          "yPct": 51.11,
+          "wPct": 10,
+          "hPct": 6.67
+        }
+      },
+      {
+        "t": 0.81,
+        "x": 595,
+        "y": 260,
+        "rect": {
+          "xPct": 26.06,
+          "yPct": 25.35,
+          "wPct": 22.25,
+          "hPct": 7.11
+        }
+      },
+      {
+        "t": 1.18,
+        "x": 1027,
+        "y": 260,
+        "rect": {
+          "xPct": 54.49,
+          "yPct": 25.35,
+          "wPct": 19.45,
+          "hPct": 7.11
+        }
+      },
+      {
+        "t": 1.59,
+        "x": 550,
+        "y": 395,
+        "rect": {
+          "xPct": 31.44,
+          "yPct": 40.58,
+          "wPct": 5.88,
+          "hPct": 6.67
+        }
+      },
+      {
+        "t": 2.72,
+        "x": 512,
+        "y": 547,
+        "rect": {
+          "xPct": 26.06,
+          "yPct": 57.21,
+          "wPct": 11.88,
+          "hPct": 7.11
+        }
+      }
+    ],
+    "spotlights": [
+      {
+        "id": "own-figure",
+        "sel": "[data-figure]",
+        "t": 2.86,
+        "xPct": 25.81,
+        "yPct": 26.92,
+        "wPct": 14.9,
+        "hPct": 9.78
+      }
+    ],
+    "file": "/home/yap/Hack/hack4service-neurohack/demo/capture/raw/session-app.webm",
+    "range": [
+      11.5,
+      19.31
+    ],
+    "fastForwards": []
+  },
+  {
+    "idx": 3,
+    "name": "cue",
+    "session": "app",
+    "focus": [
+      {
+        "t": 0.41,
+        "x": 759,
+        "y": 490,
+        "rect": {
+          "xPct": 42.44,
+          "yPct": 51.11,
+          "wPct": 10,
+          "hPct": 6.67
+        }
+      },
+      {
+        "t": 0.82,
+        "x": 464,
+        "y": 395,
+        "rect": {
+          "xPct": 26.06,
+          "yPct": 40.58,
+          "wPct": 5.88,
+          "hPct": 6.67
+        }
+      },
+      {
+        "t": 1.73,
+        "x": 512,
+        "y": 547,
+        "rect": {
+          "xPct": 26.06,
+          "yPct": 57.21,
+          "wPct": 11.88,
+          "hPct": 7.11
+        }
+      }
+    ],
+    "spotlights": [],
+    "fastForwards": [
+      {
+        "startSec": 2.66,
+        "endSec": 56.99,
+        "speed": 16,
+        "label": "16x wait · six minutes to the lead"
+      }
+    ],
+    "file": "/home/yap/Hack/hack4service-neurohack/demo/capture/raw/session-app.webm",
+    "range": [
+      19.31,
+      77.32
+    ]
+  }
+]

@@ -2,7 +2,7 @@
 
 - hackathon: hack4service-neurohack
 - url: https://hack4service-neurohack.devpost.com/
-- stage: 5
+- stage: 6
 - status: in_progress
 - human_confirmed_eligible: yes
 - human_approved_idea: yes
@@ -13,61 +13,42 @@
 
 ## Handoff
 
-Stage 3's slice is built, deployed and under independent evaluation. `python3 scripts/gate.py 2` passed; the
-contract review is PASS (round 4, digest bound).
+Everything through **Gate 5 is PASSED** and the **Stage 6 demo video is rendered and verified**. `python3 scripts/gate.py 6`
+passes every automated check and exits 10: the only remaining item is a human watching the video.
 
-Slice: **https://hack4service-neurohack.vercel.app** (Vercel free tier, new project `hack4service-neurohack`
-under scope `spartan-c548`; local dev on `http://localhost:5188`). `project/config.json` `live_url` is set and
-HTTP 200 is verified. `probe.mjs` is clean on the live URL; `precheck.py --url … --explore` is OK;
-`scripts/browser/slice-check.mjs` passes 93/93 against the live URL; the real-clock cue was observed 1 s after
-the computed lead with 0 reloads (`evidence/slice/realclock.json`).
+**The human must do now:** watch `submission/assets/demo.mp4` once with sound (83.7 s). If you would not submit it,
+say what is wrong. Otherwise set `human_approved_demo: yes` in STATE.md; Stage 7 (submission package) starts after that.
 
-Build: static Vite + TypeScript, no framework, no backend, fonts bundled from `@fontsource`, zero third-party
-requests. `src/time.ts` (pure clock maths + tests), `src/store.ts` (one localStorage key), `src/view.ts`
-(state HTML), `src/main.ts` (state machine, test clock, chime, focus). `npm test` = 15 vitest cases;
-`npm run build` = tsc + vite.
+What is ready:
+- Live: **https://hack4service-neurohack.vercel.app** (HTTP 200; deployed app source `fc0b368`, live assets sha256
+  match a clean `git archive` build; HEAD only adds docs/evidence/video).
+- Product: Vite + TypeScript static page, 15 unit tests; the independent final review PASSed at function 4, clarity 4,
+  design 4, originality 4, craft 4, truth 4 (p0=0, p1=0, stranger PASS); C18 background-tab behaviour proved in a
+  headed Edge two-tab run (`evidence/slice/c18-headed.json`).
+- Video: `demo/storyboard.md`, `demo/scenes.cjs` (record-demo capture), `demo/remotion/` (Remotion assembly with the
+  kit primitives), `demo/timeline.json`, `demo/captions.en.srt`, `evidence/demo-verify/verification.json` (ok,
+  contact sheet `contact-24.jpg`). Narration is edge-tts; BGM mixed at −16 LUFS; every spoken number is in
+  `project/claims.md` and the claims audit is OK.
+- Pre-mortem: `evidence/pre-mortem.md` (slow network usable in 2.5 s; Firefox desktop/mobile, touch, deploy drift,
+  blocked storage/fonts, C18 all checked). Pitch rehearsal: `evidence/pitch/rehearsal.json`.
 
-Round 1 of the slice evaluation returned FAIL (function 3, design 3, two P1s): the form was clipped at
-1366x625 and the repeat-on past-time button lied. Both were fixed, plus the 44px switches, the time-field focus
-ring, the "Set the next event" dead end, and the empty half of the Now/Passed/Switched cards (they now carry the
-scheduled time as a large figure). `slice-check.mjs` covers 99 assertions and passes on the live URL; probe is
-clean. Round 3 returned **PASS** (function 4, clarity 4, design 3, originality 3, craft 3, truth 4, p0=0, p1=0,
-stranger test PASS, product use PASS). 38 of 39 contract assertions are ticked; the only unticked line is C18
-(background tab), which is BLOCKED because headless Chromium on this machine cannot make `document.hidden` true.
-The evaluator's partial proof: after a 30 s main-thread block across the lead instant, the first state read on the
-next frame after a `visibilitychange` is already the cue with the right sentence and one live announcement.
+Stage 7 checklist (after demo approval): write `submission/fields.md` (name, elevator pitch ≤200 chars, about,
+built-with, try-it, video, image gallery), at least three screen captures in `submission/assets/`, the public
+source link (`repo_url`) after a zero-secret scan, `submission/checklist.md`, then `python3 scripts/gate.py 7`
+and `human_submitted: yes`.
 
-Round 2 returned FAIL with only C22 left (the time field's inner picker stop still lost its ring) plus five
-small findings: "1 days" singular, a checkbox overhanging its label, "Choose another time" prefilling a past
-time, Cancel 15px below 390x760 in error states, and the moment cards repeating the clock. All are fixed:
-`:focus-within` on the time field, "1 day", the checkbox gap, the next-occurrence path for both Passed buttons,
-a mobile button row, and one clock per card. `slice-check.mjs` 99/99 and probe clean on the live URL. Round 3
-of the evaluation is running.
-
-The background-tab case is still unproven in headless Chromium (recorded honestly in `evidence/slice/notes.md`
-and in both review reports). Visual refinement completed one round (round 2 timed out, not retried).
-
-**Gate 3 exits 10, waiting on the human.** `python3 scripts/gate.py 3` passes every automated check:
-contract review PASS, tsc, build, 15 tests, live 200, probe, explorer, UI lint, slice review PASS with scores at
-threshold and zero P0/P1, and the product-use task verified.
-
-What the human must do:
-1. Open https://hack4service-neurohack.vercel.app. If you would not show it to a friend, say what is wrong.
-2. Optional but useful: prove C18 in a normal browser with two tabs — set an event a few minutes out with a
-   5-minute lead, focus another tab until the lead passes, come back, and check the cue is showing. Headless
-   Chromium here cannot make `document.hidden` true, so this is the one contract line not ticked.
-3. Set `human_approved_slice: yes` in STATE.md. Then Stage 4 starts.
-
-Do not start Stage 4 before that.
-
-Do not edit these five files without re-running the contract review: `project/brief.md`, `project/spec.md`,
-`design/direction.md`, `design/ux-contract.md`, `contracts/slice.md`.
-
-Budget: deadline 2026-12-18 17:00 EST; feature freeze 2026-12-15; video 2026-12-16; buffer 2026-12-17.
+Note for a fresh session: `design/direction.md` line 22 was corrected after the final review (control borders
+`#5B6662`, 5.96:1) because the final evaluator named the old `#DDDACE` prescription as a defect; the stage-2/3
+contract-review digest therefore predates that one-line doc correction. The app matches the corrected rule and
+`evidence/sprint-01/form-borders-*.png` proves it.
 
 ## Log
 
 Newest first. One line per meaningful step: date, stage, what changed, which command proved it.
+
+- 2026-12-07 stage 6: demo video built — `submission/assets/demo.mp4`, 83.7 s, 1920x1080 H.264/AAC, 52.8% live; `kit/verify-demo.mjs` ok (integrated −16.2 LUFS, max voice silence 2.69 s, warning only); `demo/storyboard.md` has 8 timed rows and first live at 9 s; `python3 scripts/gate.py 6` automated checks pass, exit 10 awaiting the human watching it with sound.
+
+- 2026-12-07 stage 5 complete: `python3 scripts/gate.py 5` → PASSED (exit 0) on HEAD `6971884` (fresh clone ok on the same commit; final review PASS; zero open P0/P1). Advancing to stage 6 (demo video).
 
 - 2026-12-07 stage 5: fresh-clone PASS on `dd80aae`; pre-mortem covered slow network (usable 2.5 s), Firefox desktop/mobile, touch, blocked storage/fonts, deploy drift, C18; pitch rehearsal passed every beat (`evidence/pitch/rehearsal.json`). Final review round 1 PASS: function 4, clarity 4, design 4, originality 4, craft 4, truth 4, p0=0, p1=0, stranger PASS. Fixed its top defect (control borders 2.03:1 → 5.96:1 via `--border-control`, direction corrected) and the long-name fold P2 (nowrap event line + one-line caption), added claims rows for 44 px / 4.5:1; rebuilt, redeployed (`40fc61b`, live CSS sha256 `7a31e004…`), probe clean. Gate 5 next.
 
