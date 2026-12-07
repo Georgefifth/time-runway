@@ -1,0 +1,25 @@
+{
+  "before": {
+    "state": "passed",
+    "card": "18:00 has already passed today. | Project Sync | Use tomorrow | Choose another time"
+  },
+  "form": {
+    "state": "form",
+    "name": "Project Sync",
+    "time": "18:00"
+  },
+  "after": {
+    "state": "runway",
+    "eventLine": "Project Sync · 20:00",
+    "figure": "50 min",
+    "stored": {
+      "name": "Project Sync",
+      "time": "20:00",
+      "leadMinutes": 10,
+      "repeatWeekdays": false,
+      "chime": false,
+      "savedAt": 1796987400646
+    }
+  },
+  "errors": []
+}

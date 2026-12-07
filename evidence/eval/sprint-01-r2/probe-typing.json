@@ -1,0 +1,151 @@
+{
+  "nameTyping": {
+    "before": {
+      "value": "",
+      "error": "Give your event a name."
+    },
+    "steps": [
+      {
+        "value": "P",
+        "caret": 0,
+        "error": false
+      },
+      {
+        "value": "rP",
+        "caret": 1,
+        "error": false
+      },
+      {
+        "value": "roP",
+        "caret": 2,
+        "error": false
+      },
+      {
+        "value": "rojP",
+        "caret": 3,
+        "error": false
+      },
+      {
+        "value": "rojeP",
+        "caret": 4,
+        "error": false
+      },
+      {
+        "value": "rojecP",
+        "caret": 5,
+        "error": false
+      },
+      {
+        "value": "rojectP",
+        "caret": 6,
+        "error": false
+      },
+      {
+        "value": "roject P",
+        "caret": 7,
+        "error": false
+      },
+      {
+        "value": "roject sP",
+        "caret": 8,
+        "error": false
+      },
+      {
+        "value": "roject syP",
+        "caret": 9,
+        "error": false
+      },
+      {
+        "value": "roject synP",
+        "caret": 10,
+        "error": false
+      },
+      {
+        "value": "roject syncP",
+        "caret": 11,
+        "error": false
+      }
+    ],
+    "saved": {
+      "eventLine": "roject syncP · 09:15",
+      "stored": {
+        "name": "roject syncP",
+        "time": "09:15",
+        "leadMinutes": 10,
+        "repeatWeekdays": false,
+        "chime": false,
+        "savedAt": 1796605201582
+      }
+    },
+    "errors": []
+  },
+  "time-click+selectall+type": {
+    "before": {
+      "value": "08:55",
+      "error": "08:55 has already passed today.",
+      "describedby": "time-error time-hint"
+    },
+    "after": {
+      "value": "",
+      "error": null,
+      "describedby": "time-hint",
+      "invalid": null,
+      "primary": "Start the runway",
+      "focus": "event-time-input"
+    },
+    "submitted": {
+      "state": "form",
+      "eventLine": null,
+      "timeError": "00:55 has already passed today.",
+      "primary": "Use tomorrow",
+      "visibleValue": "00:55"
+    },
+    "errors": []
+  },
+  "time-click+type": {
+    "before": {
+      "value": "08:55",
+      "error": "08:55 has already passed today.",
+      "describedby": "time-error time-hint"
+    },
+    "after": {
+      "value": "01:55",
+      "error": null,
+      "describedby": "time-hint",
+      "invalid": null,
+      "primary": "Start the runway",
+      "focus": "event-time-input"
+    },
+    "submitted": {
+      "state": "form",
+      "eventLine": null,
+      "timeError": "01:55 has already passed today.",
+      "primary": "Use tomorrow",
+      "visibleValue": "01:55"
+    },
+    "errors": []
+  },
+  "time-arrow-up": {
+    "before": {
+      "value": "08:55",
+      "error": "08:55 has already passed today.",
+      "describedby": "time-error time-hint"
+    },
+    "after": {
+      "value": "09:55",
+      "error": null,
+      "describedby": "time-hint",
+      "invalid": null,
+      "primary": "Start the runway",
+      "focus": "event-time-input"
+    },
+    "submitted": {
+      "state": "runway",
+      "eventLine": "Project Sync · 09:55",
+      "timeError": null,
+      "primary": "Preview the 10-minute cue",
+      "visibleValue": null
+    },
+    "errors": []
+  }
+}

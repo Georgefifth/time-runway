@@ -1,0 +1,59 @@
+{
+  "empty": {
+    "state": "form",
+    "timeError": null,
+    "nameError": "Give your event a name.",
+    "timeDescribedby": "time-hint",
+    "nameDescribedby": "name-error",
+    "timeInvalid": null,
+    "nameInvalid": "true",
+    "hintPresent": true,
+    "timeValue": "",
+    "nameValue": "",
+    "primary": {
+      "text": "Start the runway",
+      "action": "submit",
+      "top": 693,
+      "bottom": 741
+    },
+    "repeat": false,
+    "focus": "event-name-input",
+    "stored": null,
+    "innerH": 760
+  },
+  "typed": {
+    "state": "form",
+    "timeError": null,
+    "nameError": null,
+    "timeDescribedby": "time-hint",
+    "nameDescribedby": "",
+    "timeInvalid": null,
+    "nameInvalid": null,
+    "hintPresent": true,
+    "timeValue": "",
+    "nameValue": "roject syncP",
+    "primary": {
+      "text": "Start the runway",
+      "action": "submit",
+      "top": 665,
+      "bottom": 713
+    },
+    "repeat": false,
+    "focus": "event-name-input",
+    "stored": null,
+    "innerH": 760
+  },
+  "savedOk": {
+    "state": "runway",
+    "eventLine": "roject syncP · 09:15",
+    "stored": {
+      "name": "roject syncP",
+      "time": "09:15",
+      "leadMinutes": 10,
+      "repeatWeekdays": false,
+      "chime": false,
+      "savedAt": 1796605201343
+    }
+  },
+  "errors": []
+}

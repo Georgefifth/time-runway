@@ -1,0 +1,34 @@
+{
+  "commit": "f8ddf78b0a49f0214e4306cfc3da217021b7dd01",
+  "live_url": "https://hack4service-neurohack.vercel.app",
+  "live_assets": {
+    "index-BTPFcES0.js": {
+      "sha256": "125c501d3d19d8534eed214481f2a99ba2c2be200a92a898f2cd92480edc2202",
+      "bytes": 21524
+    },
+    "index-DgTfm_Lj.css": {
+      "sha256": "891d4f207278d1fa67c5d0b1abcb80a6672831cf939b13f744e404aeaa47de36",
+      "bytes": 15409
+    }
+  },
+  "clean_checkout_assets": {
+    "index-DgTfm_Lj.css": {
+      "sha256": "891d4f207278d1fa67c5d0b1abcb80a6672831cf939b13f744e404aeaa47de36",
+      "bytes": 15409
+    },
+    "index-BTPFcES0.js": {
+      "sha256": "125c501d3d19d8534eed214481f2a99ba2c2be200a92a898f2cd92480edc2202",
+      "bytes": 21524
+    }
+  },
+  "match": true,
+  "old_build_control": {
+    "commit": "9730604 (round 1)",
+    "served_at": "http://localhost:5205/ (python http.server on the /tmp/opencode/s1-clean/dist built from git archive 9730604)",
+    "assets": [
+      "index-BpTg-YnR.js",
+      "index-DgTfm_Lj.css"
+    ]
+  },
+  "method": "git archive HEAD | tar -x into /tmp/opencode/s1-r2; npm ci; npm run build; compare names and sha256 with the assets the live page names; the round-1 build is served locally as a before/after control"
+}

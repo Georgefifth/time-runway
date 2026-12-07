@@ -502,10 +502,25 @@ app.addEventListener("input", (event) => {
   if (target.name === "repeat") state.form.repeat = target.checked;
   if (target.name === "chime") state.form.chime = target.checked;
   if (state.error) {
-    // Re-render the form so the message, aria-invalid, aria-describedby and the
-    // primary's label/action all leave the past-time state together.
+    // Clear the error in place: replacing the focused input would reset the caret
+    // and scramble what the visitor is typing.
+    const cleared = state.error;
     state.error = null;
-    render(target.name ? `[name="${target.name}"]` : "#event-name-input");
+    const errorNode = app.querySelector(".field-error");
+    if (errorNode) errorNode.remove();
+    const field = app.querySelector<HTMLInputElement>(cleared.field === "name" ? "#event-name-input" : "#event-time-input");
+    if (field) {
+      field.removeAttribute("aria-invalid");
+      if (field.id === "event-time-input") field.setAttribute("aria-describedby", "time-hint");
+      else field.removeAttribute("aria-describedby");
+    }
+    if (cleared.past) {
+      const primary = app.querySelector<HTMLElement>('.form-card .actions [data-variant="primary"]');
+      if (primary) {
+        primary.textContent = "Start the runway";
+        primary.dataset.action = "submit";
+      }
+    }
   }
 });
 

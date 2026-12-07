@@ -1,0 +1,22 @@
+{
+  "pastTimeErrorThenTypeName": {
+    "before": {
+      "err": "08:55 has already passed today.",
+      "name": "Project Sync"
+    },
+    "after": {
+      "name": "tandup room 4S",
+      "timeValue": "08:55",
+      "timeErr": null
+    }
+  },
+  "nameErrorThenTypeTime": {
+    "before": {
+      "err": "Give your event a name."
+    },
+    "after": {
+      "timeValue": "",
+      "nameErr": "Give your event a name."
+    }
+  }
+}

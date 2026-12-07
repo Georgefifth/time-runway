@@ -1,0 +1,23 @@
+{
+  "before": {
+    "value": "08:55",
+    "error": "08:55 has already passed today.",
+    "describedby": "time-error time-hint"
+  },
+  "after": {
+    "value": "09:55",
+    "error": null,
+    "describedby": "time-hint",
+    "invalid": null,
+    "primary": "Start the runway",
+    "focus": "event-time-input"
+  },
+  "submitted": {
+    "state": "runway",
+    "eventLine": "Project Sync · 09:55",
+    "timeError": null,
+    "primary": "Preview the 10-minute cue",
+    "visibleValue": null
+  },
+  "errors": []
+}

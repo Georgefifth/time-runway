@@ -1,0 +1,76 @@
+{
+  "beforeEdit": {
+    "state": "form",
+    "timeError": "08:55 has already passed today.",
+    "nameError": null,
+    "timeDescribedby": "time-error time-hint",
+    "nameDescribedby": "",
+    "timeInvalid": "true",
+    "nameInvalid": null,
+    "hintPresent": true,
+    "timeValue": "08:55",
+    "nameValue": "Project Sync",
+    "primary": {
+      "text": "Use tomorrow",
+      "action": "use-tomorrow",
+      "top": 551,
+      "bottom": 599
+    },
+    "repeat": false,
+    "focus": "event-time-input",
+    "stored": null,
+    "innerH": 625
+  },
+  "steps": [
+    {
+      "value": "",
+      "error": false,
+      "focus": "event-time-input"
+    },
+    {
+      "value": "",
+      "error": false,
+      "focus": "event-time-input"
+    },
+    {
+      "value": "",
+      "error": false,
+      "focus": "event-time-input"
+    },
+    {
+      "value": "",
+      "error": false,
+      "focus": "event-time-input"
+    }
+  ],
+  "afterEdit": {
+    "state": "form",
+    "timeError": null,
+    "nameError": null,
+    "timeDescribedby": "time-hint",
+    "nameDescribedby": "",
+    "timeInvalid": null,
+    "nameInvalid": null,
+    "hintPresent": true,
+    "timeValue": "",
+    "nameValue": "Project Sync",
+    "primary": {
+      "text": "Start the runway",
+      "action": "submit",
+      "top": 523,
+      "bottom": 571
+    },
+    "repeat": false,
+    "focus": "event-time-input",
+    "stored": null,
+    "innerH": 625
+  },
+  "submitted": {
+    "state": "form",
+    "eventLine": null,
+    "timeError": "00:55 has already passed today.",
+    "primary": "Use tomorrow",
+    "stored": null
+  },
+  "errors": []
+}

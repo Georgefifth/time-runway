@@ -1,0 +1,80 @@
+{
+  "before": {
+    "value": "",
+    "error": "Give your event a name."
+  },
+  "steps": [
+    {
+      "value": "P",
+      "caret": 0,
+      "error": false
+    },
+    {
+      "value": "rP",
+      "caret": 1,
+      "error": false
+    },
+    {
+      "value": "roP",
+      "caret": 2,
+      "error": false
+    },
+    {
+      "value": "rojP",
+      "caret": 3,
+      "error": false
+    },
+    {
+      "value": "rojeP",
+      "caret": 4,
+      "error": false
+    },
+    {
+      "value": "rojecP",
+      "caret": 5,
+      "error": false
+    },
+    {
+      "value": "rojectP",
+      "caret": 6,
+      "error": false
+    },
+    {
+      "value": "roject P",
+      "caret": 7,
+      "error": false
+    },
+    {
+      "value": "roject sP",
+      "caret": 8,
+      "error": false
+    },
+    {
+      "value": "roject syP",
+      "caret": 9,
+      "error": false
+    },
+    {
+      "value": "roject synP",
+      "caret": 10,
+      "error": false
+    },
+    {
+      "value": "roject syncP",
+      "caret": 11,
+      "error": false
+    }
+  ],
+  "saved": {
+    "eventLine": "roject syncP · 09:15",
+    "stored": {
+      "name": "roject syncP",
+      "time": "09:15",
+      "leadMinutes": 10,
+      "repeatWeekdays": false,
+      "chime": false,
+      "savedAt": 1796605201582
+    }
+  },
+  "errors": []
+}

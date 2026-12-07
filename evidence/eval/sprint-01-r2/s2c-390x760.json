@@ -1,0 +1,24 @@
+{
+  "before": {
+    "state": "now",
+    "card": "Project Sync started 10 minutes ago. | Project Sync | Set the next event | 14:30 | was scheduled"
+  },
+  "form": {
+    "state": "form",
+    "time": "14:30"
+  },
+  "after": {
+    "state": "runway",
+    "eventLine": "Project Sync · 16:00",
+    "figure": "1 h 20 min",
+    "stored": {
+      "name": "Project Sync",
+      "time": "16:00",
+      "leadMinutes": 10,
+      "repeatWeekdays": false,
+      "chime": false,
+      "savedAt": 1796625600562
+    }
+  },
+  "errors": []
+}

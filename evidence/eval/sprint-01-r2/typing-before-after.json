@@ -1,0 +1,26 @@
+{
+  "old-9730604": {
+    "after": {
+      "visible": "09:15",
+      "error": null
+    },
+    "submitted": {
+      "state": "runway",
+      "eventLine": "Project Sync · Tomorrow · 09:15",
+      "err": null,
+      "visible": null
+    }
+  },
+  "new-f8ddf78": {
+    "after": {
+      "visible": "",
+      "error": null
+    },
+    "submitted": {
+      "state": "form",
+      "eventLine": null,
+      "err": "00:55 has already passed today.",
+      "visible": "00:55"
+    }
+  }
+}

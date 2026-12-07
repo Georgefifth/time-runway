@@ -1,0 +1,23 @@
+{
+  "before": {
+    "value": "08:55",
+    "error": "08:55 has already passed today.",
+    "describedby": "time-error time-hint"
+  },
+  "after": {
+    "value": "",
+    "error": null,
+    "describedby": "time-hint",
+    "invalid": null,
+    "primary": "Start the runway",
+    "focus": "event-time-input"
+  },
+  "submitted": {
+    "state": "form",
+    "eventLine": null,
+    "timeError": "00:55 has already passed today.",
+    "primary": "Use tomorrow",
+    "visibleValue": "00:55"
+  },
+  "errors": []
+}

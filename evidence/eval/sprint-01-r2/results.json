@@ -1,0 +1,102 @@
+[
+  {
+    "name": "R2-1a past error state 1366x625",
+    "ok": true,
+    "detail": "{\"error\":\"08:55 has already passed today.\",\"primary\":{\"text\":\"Use tomorrow\",\"action\":\"use-tomorrow\",\"top\":551,\"bottom\":599},\"describedby\":\"time-error time-hint\",\"invalid\":\"true\"}"
+  },
+  {
+    "name": "R2-1b toggle clears message+aria+label together 1366x625",
+    "ok": true,
+    "detail": "{\"error\":null,\"describedby\":\"time-hint\",\"invalid\":null,\"primary\":{\"text\":\"Start the runway\",\"action\":\"submit\",\"top\":523,\"bottom\":571},\"repeat\":true,\"name\":\"Project Sync\",\"time\":\"08:55\",\"hint\":true,\"focus\":\"repeat\"}"
+  },
+  {
+    "name": "R2-1c re-submit names the next weekday 1366x625",
+    "ok": true,
+    "detail": "{\"error\":\"08:55 has already passed today.\",\"primary\":{\"text\":\"Use the next weekday\",\"action\":\"use-tomorrow\",\"top\":551,\"bottom\":599},\"describedby\":\"time-error time-hint\",\"invalid\":\"true\"}"
+  },
+  {
+    "name": "R2-1d use the next weekday saves it 1366x625",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"eventLine\":\"Project Sync · Tomorrow · 08:55\",\"figure\":\"23 h 55 min\",\"stored\":{\"name\":\"Project Sync\",\"time\":\"08:55\",\"leadMinutes\":10,\"repeatWeekdays\":true,\"chime\":false,\"savedAt\":1796605201493,\"date\":\"2026-12-08\"}}"
+  },
+  {
+    "name": "R2-1e form rows stay in the fold 1366x625",
+    "ok": true,
+    "detail": "{\"b\":{\"text\":\"Start the runway\",\"action\":\"submit\",\"top\":523,\"bottom\":571},\"c\":{\"text\":\"Use the next weekday\",\"action\":\"use-tomorrow\",\"top\":551,\"bottom\":599},\"innerH\":625}"
+  },
+  {
+    "name": "R2-1f reverse direction (repeat on -> off) 1366x625",
+    "ok": true,
+    "detail": "{\"A\":{\"e\":\"08:55 has already passed today.\",\"p\":{\"text\":\"Use the next weekday\",\"action\":\"use-tomorrow\",\"top\":551,\"bottom\":599}},\"B\":{\"e\":null,\"p\":{\"text\":\"Start the runway\",\"action\":\"submit\",\"top\":523,\"bottom\":571},\"db\":\"time-hint\",\"inv\":null},\"C\":{\"e\":\"08:55 has already passed today.\",\"p\":{\"text\":\"Use tomorrow\",\"action\":\"use-tomorrow\",\"top\":551,\"bottom\":599}},\"errors\":[]}"
+  },
+  {
+    "name": "R2-2a edited time resolves from now, not the pinned day 1366x625",
+    "ok": true,
+    "detail": "{\"before\":{\"state\":\"passed\",\"card\":\"18:00 has already passed today. | Project Sync | Use tomorrow | Choose another time\"},\"form\":{\"state\":\"form\",\"name\":\"Project Sync\",\"time\":\"18:00\"},\"after\":{\"state\":\"runway\",\"eventLine\":\"Project Sync · 20:00\",\"figure\":\"50 min\",\"stored\":{\"name\":\"Project Sync\",\"time\":\"20:00\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796987400676}},\"errors\":[]}"
+  },
+  {
+    "name": "R2-2b unchanged time keeps the pinned day 1366x625",
+    "ok": true,
+    "detail": "{\"after\":{\"state\":\"runway\",\"eventLine\":\"Project Sync · Tomorrow · 18:00\",\"stored\":{\"name\":\"Project Sync\",\"time\":\"18:00\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796987400546,\"date\":\"2026-12-12\"}},\"errors\":[]}"
+  },
+  {
+    "name": "R2-2c Set the next event + edited time = today 1366x625",
+    "ok": true,
+    "detail": "{\"before\":{\"state\":\"now\",\"card\":\"Project Sync started 10 minutes ago. | Project Sync | Set the next event | 14:30 | was scheduled\"},\"form\":{\"state\":\"form\",\"time\":\"14:30\"},\"after\":{\"state\":\"runway\",\"eventLine\":\"Project Sync · 16:00\",\"figure\":\"1 h 20 min\",\"stored\":{\"name\":\"Project Sync\",\"time\":\"16:00\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796625600535}},\"errors\":[]}"
+  },
+  {
+    "name": "R2-3 empty-name error + typing through the re-render 1366x625",
+    "ok": false,
+    "detail": "{\"empty\":{\"e\":\"Give your event a name.\",\"inv\":\"true\",\"db\":\"name-error\",\"focus\":\"event-name-input\"},\"typed\":{\"name\":\"roject syncP\",\"e\":null,\"inv\":null,\"db\":\"time-hint\"},\"savedOk\":{\"state\":\"runway\",\"eventLine\":\"roject syncP · 09:15\",\"stored\":{\"name\":\"roject syncP\",\"time\":\"09:15\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796605201352}},\"errors\":[]}"
+  },
+  {
+    "name": "R2-1a past error state 390x760",
+    "ok": true,
+    "detail": "{\"error\":\"08:55 has already passed today.\",\"primary\":{\"text\":\"Use tomorrow\",\"action\":\"use-tomorrow\",\"top\":693,\"bottom\":741},\"describedby\":\"time-error time-hint\",\"invalid\":\"true\"}"
+  },
+  {
+    "name": "R2-1b toggle clears message+aria+label together 390x760",
+    "ok": true,
+    "detail": "{\"error\":null,\"describedby\":\"time-hint\",\"invalid\":null,\"primary\":{\"text\":\"Start the runway\",\"action\":\"submit\",\"top\":665,\"bottom\":713},\"repeat\":true,\"name\":\"Project Sync\",\"time\":\"08:55\",\"hint\":true,\"focus\":\"repeat\"}"
+  },
+  {
+    "name": "R2-1c re-submit names the next weekday 390x760",
+    "ok": true,
+    "detail": "{\"error\":\"08:55 has already passed today.\",\"primary\":{\"text\":\"Use the next weekday\",\"action\":\"use-tomorrow\",\"top\":693,\"bottom\":744},\"describedby\":\"time-error time-hint\",\"invalid\":\"true\"}"
+  },
+  {
+    "name": "R2-1d use the next weekday saves it 390x760",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"eventLine\":\"Project Sync · Tomorrow · 08:55\",\"figure\":\"23 h 55 min\",\"stored\":{\"name\":\"Project Sync\",\"time\":\"08:55\",\"leadMinutes\":10,\"repeatWeekdays\":true,\"chime\":false,\"savedAt\":1796605201499,\"date\":\"2026-12-08\"}}"
+  },
+  {
+    "name": "R2-1e form rows stay in the fold 390x760",
+    "ok": true,
+    "detail": "{\"b\":{\"text\":\"Start the runway\",\"action\":\"submit\",\"top\":665,\"bottom\":713},\"c\":{\"text\":\"Use the next weekday\",\"action\":\"use-tomorrow\",\"top\":693,\"bottom\":744},\"innerH\":760}"
+  },
+  {
+    "name": "R2-1f reverse direction (repeat on -> off) 390x760",
+    "ok": true,
+    "detail": "{\"A\":{\"e\":\"08:55 has already passed today.\",\"p\":{\"text\":\"Use the next weekday\",\"action\":\"use-tomorrow\",\"top\":693,\"bottom\":744}},\"B\":{\"e\":null,\"p\":{\"text\":\"Start the runway\",\"action\":\"submit\",\"top\":665,\"bottom\":713},\"db\":\"time-hint\",\"inv\":null},\"C\":{\"e\":\"08:55 has already passed today.\",\"p\":{\"text\":\"Use tomorrow\",\"action\":\"use-tomorrow\",\"top\":693,\"bottom\":741}},\"errors\":[]}"
+  },
+  {
+    "name": "R2-2a edited time resolves from now, not the pinned day 390x760",
+    "ok": true,
+    "detail": "{\"before\":{\"state\":\"passed\",\"card\":\"18:00 has already passed today. | Project Sync | Use tomorrow | Choose another time\"},\"form\":{\"state\":\"form\",\"name\":\"Project Sync\",\"time\":\"18:00\"},\"after\":{\"state\":\"runway\",\"eventLine\":\"Project Sync · 20:00\",\"figure\":\"50 min\",\"stored\":{\"name\":\"Project Sync\",\"time\":\"20:00\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796987400646}},\"errors\":[]}"
+  },
+  {
+    "name": "R2-2b unchanged time keeps the pinned day 390x760",
+    "ok": true,
+    "detail": "{\"after\":{\"state\":\"runway\",\"eventLine\":\"Project Sync · Tomorrow · 18:00\",\"stored\":{\"name\":\"Project Sync\",\"time\":\"18:00\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796987400549,\"date\":\"2026-12-12\"}},\"errors\":[]}"
+  },
+  {
+    "name": "R2-2c Set the next event + edited time = today 390x760",
+    "ok": true,
+    "detail": "{\"before\":{\"state\":\"now\",\"card\":\"Project Sync started 10 minutes ago. | Project Sync | Set the next event | 14:30 | was scheduled\"},\"form\":{\"state\":\"form\",\"time\":\"14:30\"},\"after\":{\"state\":\"runway\",\"eventLine\":\"Project Sync · 16:00\",\"figure\":\"1 h 20 min\",\"stored\":{\"name\":\"Project Sync\",\"time\":\"16:00\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796625600562}},\"errors\":[]}"
+  },
+  {
+    "name": "R2-3 empty-name error + typing through the re-render 390x760",
+    "ok": false,
+    "detail": "{\"empty\":{\"e\":\"Give your event a name.\",\"inv\":\"true\",\"db\":\"name-error\",\"focus\":\"event-name-input\"},\"typed\":{\"name\":\"roject syncP\",\"e\":null,\"inv\":null,\"db\":\"time-hint\"},\"savedOk\":{\"state\":\"runway\",\"eventLine\":\"roject syncP · 09:15\",\"stored\":{\"name\":\"roject syncP\",\"time\":\"09:15\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796605201343}},\"errors\":[]}"
+  }
+]
