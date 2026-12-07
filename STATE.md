@@ -2,9 +2,9 @@
 
 - hackathon: hack4service-neurohack
 - url: https://hack4service-neurohack.devpost.com/
-- stage: 0
-- status: waiting_human
-- human_confirmed_eligible: no
+- stage: 1
+- status: in_progress
+- human_confirmed_eligible: yes
 - human_approved_idea: no
 - human_approved_slice: no
 - human_approved_demo: no
