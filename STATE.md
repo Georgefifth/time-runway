@@ -31,7 +31,12 @@ Round 1 of the slice evaluation returned FAIL (function 3, design 3, two P1s): t
 1366x625 and the repeat-on past-time button lied. Both were fixed, plus the 44px switches, the time-field focus
 ring, the "Set the next event" dead end, and the empty half of the Now/Passed/Switched cards (they now carry the
 scheduled time as a large figure). `slice-check.mjs` covers 99 assertions and passes on the live URL; probe is
-clean. Round 2 of the evaluation is running.
+clean. Round 2 returned FAIL with only C22 left (the time field's inner picker stop still lost its ring) plus five
+small findings: "1 days" singular, a checkbox overhanging its label, "Choose another time" prefilling a past
+time, Cancel 15px below 390x760 in error states, and the moment cards repeating the clock. All are fixed:
+`:focus-within` on the time field, "1 day", the checkbox gap, the next-occurrence path for both Passed buttons,
+a mobile button row, and one clock per card. `slice-check.mjs` 99/99 and probe clean on the live URL. Round 3
+of the evaluation is running.
 
 The background-tab case is still unproven in headless Chromium (recorded honestly in `evidence/slice/notes.md`
 and in both review reports). Visual refinement completed one round (round 2 timed out, not retried).
