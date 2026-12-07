@@ -120,7 +120,7 @@
     {
       "name": "C11 storage shape",
       "ok": true,
-      "detail": "{\"name\":\"Design review\",\"time\":\"19:05\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796639259912}"
+      "detail": "{\"name\":\"Design review\",\"time\":\"19:10\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796639548914}"
     },
     {
       "name": "C6 cue on the test clock",
@@ -435,7 +435,7 @@
     {
       "name": "C32 same-origin only",
       "ok": true,
-      "detail": "http://localhost:5188"
+      "detail": "https://hack4service-neurohack.vercel.app"
     },
     {
       "name": "C31 no stray keys",

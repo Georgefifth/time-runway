@@ -40,6 +40,6 @@
   "test": "npm test",
   "start": "npm run dev",
   "local_url": "http://localhost:5188",
-  "live_url": "",
+  "live_url": "https://hack4service-neurohack.vercel.app",
   "repo_url": ""
 }

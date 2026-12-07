@@ -1,0 +1,7 @@
+2026-12-07T10:33:12.767Z set event 18:39 (6 minutes ahead), lead 5
+2026-12-07T10:33:13.343Z stored Real clock check at 18:39, lead 5, leadInstant 2026-12-07T10:34:00.000Z
+2026-12-07T10:34:00.920Z cue observed yes; late by 1s; state=cue; text="Real clock check is in 5 minutes."; navigations during wait=0
+2026-12-07T10:34:00.923Z cue surface: rgb(251, 241, 222)
+2026-12-07T10:34:01.652Z background tab: document.hidden=false
+2026-12-07T10:35:41.700Z background tab first frame after visible: state=now text="Background tab started just now."
+background hidden observed=false

@@ -1,0 +1,11 @@
+{
+  "base": "https://hack4service-neurohack.vercel.app",
+  "event": "18:39",
+  "leadMinutes": 5,
+  "leadInstant": 1796639640000,
+  "cueAt": 1796639640917,
+  "lateSeconds": 1,
+  "state": "cue",
+  "text": "Real clock check is in 5 minutes.",
+  "notes": "no reload during the wait"
+}
