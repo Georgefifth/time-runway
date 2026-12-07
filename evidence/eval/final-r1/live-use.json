@@ -1,0 +1,25 @@
+{
+  "target": "2026-12-07T13:04:46.069Z",
+  "timeStr": "21:04",
+  "leadAt": "2026-12-07T12:54:46.069Z",
+  "cueAt": "2026-12-07T12:54:00.287Z",
+  "runway": {
+    "state": "runway",
+    "card": "Project Sync | · | 21:04 | Your event | 11 min | left until Project Sync | Now | 10 min | 20:53 | 21:04 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event",
+    "stored": "{\"name\":\"Project Sync\",\"time\":\"21:04\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796648026326}"
+  },
+  "cueCard": "Get ready | Project Sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 21:04 | today",
+  "afterReload": {
+    "state": "cue",
+    "card": "Get ready | Project Sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 21:04 | today"
+  },
+  "errs": [],
+  "samples": [
+    "1796648037761:runway",
+    "1796648038267:runway",
+    "1796648038771:runway",
+    "1796648039275:runway",
+    "1796648039783:runway",
+    "1796648040287:cue"
+  ]
+}

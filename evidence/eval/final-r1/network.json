@@ -1,0 +1,19 @@
+{
+  "reqs": [
+    "https://hack4service-neurohack.vercel.app/?at=2026-12-07T13:50:00",
+    "https://hack4service-neurohack.vercel.app/assets/index-CXzgXTt2.js",
+    "https://hack4service-neurohack.vercel.app/assets/index-DgTfm_Lj.css",
+    "https://hack4service-neurohack.vercel.app/assets/atkinson-hyperlegible-next-latin-400-normal-FfmJh7DR.woff2",
+    "https://hack4service-neurohack.vercel.app/assets/atkinson-hyperlegible-next-latin-700-normal-Dpiyiu63.woff2",
+    "https://hack4service-neurohack.vercel.app/assets/atkinson-hyperlegible-mono-latin-500-normal-CfDLaOZW.woff2"
+  ],
+  "origins": [
+    "https://hack4service-neurohack.vercel.app"
+  ],
+  "keys": [],
+  "leak": {
+    "body": false,
+    "html": false,
+    "clockLeak": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "measured": {
+    "name": {
+      "selector": "#event-name-input",
+      "borderColor": "rgb(185, 182, 168)",
+      "borderWidth": "1px",
+      "bg": "rgb(255, 255, 255)",
+      "height": 48
+    },
+    "time": {
+      "selector": "#event-time-input",
+      "borderColor": "rgb(185, 182, 168)",
+      "borderWidth": "1px",
+      "bg": "rgb(255, 255, 255)",
+      "height": 48
+    },
+    "chip": {
+      "selector": ".chip",
+      "borderColor": "rgb(185, 182, 168)",
+      "borderWidth": "1px",
+      "bg": "rgb(255, 255, 255)",
+      "height": 44
+    },
+    "cancel": {
+      "selector": ".btn-ghost",
+      "borderColor": "rgb(185, 182, 168)",
+      "borderWidth": "1px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "height": 48
+    },
+    "tokens": {
+      "strong": "#b9b6a8",
+      "subtle": "#dddace"
+    }
+  },
+  "ratios": {
+    "border #B9B6A8 on #FFFFFF": 2.03
+  },
+  "wcag": "WCAG 2.1 AA 1.4.11 Non-text Contrast requires 3:1 for the visual boundary of UI components; the 1 px border is the only boundary of these 48 px white inputs on a white card",
+  "direction_note": "design/direction.md line 22 specifies #DDDACE (1.25:1) for input borders, so the direction itself under-specifies this; the app uses #B9B6A8"
+}

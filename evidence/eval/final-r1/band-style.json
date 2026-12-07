@@ -1,0 +1,57 @@
+{
+  "band": {
+    "bandBg": "rgb(220, 235, 230)",
+    "bandBorder": "rgb(91, 102, 98)",
+    "bandOutline": "3px none rgb(23, 33, 31)",
+    "fillBg": "rgb(15, 107, 99)",
+    "fillW": 0,
+    "bandW": 750,
+    "nowLeft": 308,
+    "flagLeft": 433.90625,
+    "tickColor": "repeating-linear-gradient(90deg, rgba(23, 33, 31, 0.22) 0px, rgba(23, 33, 31, 0.22) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0",
+    "pillNow": {
+      "bg": "rgb(255, 255, 255)",
+      "color": "rgb(23, 33, 31)",
+      "fs": "14px"
+    },
+    "pillFlag": {
+      "bg": "rgb(251, 241, 222)",
+      "color": "rgb(138, 85, 16)",
+      "fs": "14px"
+    },
+    "badge": {
+      "bg": "rgb(247, 246, 241)",
+      "color": "rgb(91, 102, 98)",
+      "fs": "14px",
+      "border": "rgb(91, 102, 98)"
+    },
+    "figure": {
+      "fs": "64px",
+      "ff": "\"Atkinson Hyperlegible Mono\", \"Atkinson Hyperlegible Next\", ui-monospace, monospace",
+      "ls": "-1.92px"
+    },
+    "caption": {
+      "fs": "16px",
+      "color": "rgb(91, 102, 98)"
+    },
+    "cardPad": "24px 32px",
+    "pageTitle": "34px",
+    "monoShare": null
+  },
+  "sw": {
+    "input": {
+      "w": 44,
+      "h": 44
+    },
+    "before": {
+      "w": "20px",
+      "h": "20px",
+      "border": "1px solid rgb(91, 102, 98)",
+      "bg": "rgb(255, 255, 255)"
+    },
+    "label": {
+      "w": 199,
+      "h": 44
+    }
+  }
+}

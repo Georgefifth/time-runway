@@ -16,6 +16,7 @@
   /* Lines */
   --border-subtle: #dddace;  /* hairlines, ticks, input borders */
   --border-strong: #b9b6a8;
+  --border-control: #5b6662;  /* 5.96:1 on white: input, chip and outline-button boundaries */
 
   /* Accent: primary action, now marker, elapsed interval. One job. */
   --accent-primary: #0f6b63;

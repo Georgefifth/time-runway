@@ -1,0 +1,149 @@
+[
+  {
+    "label": "now",
+    "w": 1366,
+    "state": "now",
+    "card": "Project Sync started 10 minutes ago. | Project Sync | Set the next event | 14:30 | was scheduled",
+    "primary": "Set the next event",
+    "inside": true,
+    "bottom": 399,
+    "sw": 1366,
+    "cw": 1366,
+    "smallTargets": [],
+    "fonts": [
+      "16px",
+      "17px",
+      "34px",
+      "52px",
+      "14px"
+    ],
+    "errs": []
+  },
+  {
+    "label": "now",
+    "w": 390,
+    "state": "now",
+    "card": "Project Sync started 10 minutes ago. | Project Sync | Set the next event | 14:30 | was scheduled",
+    "primary": "Set the next event",
+    "inside": true,
+    "bottom": 501,
+    "sw": 390,
+    "cw": 390,
+    "smallTargets": [],
+    "fonts": [
+      "16px",
+      "17px",
+      "28px",
+      "32px",
+      "14px"
+    ],
+    "errs": []
+  },
+  {
+    "label": "passed",
+    "w": 1366,
+    "state": "passed",
+    "card": "14:30 has already passed today. | Project Sync | Use tomorrow | Choose another time",
+    "primary": "Use tomorrow",
+    "inside": true,
+    "bottom": 358,
+    "sw": 1366,
+    "cw": 1366,
+    "smallTargets": [],
+    "fonts": [
+      "16px",
+      "17px",
+      "34px",
+      "14px"
+    ],
+    "errs": []
+  },
+  {
+    "label": "passed",
+    "w": 390,
+    "state": "passed",
+    "card": "14:30 has already passed today. | Project Sync | Use tomorrow | Choose another time",
+    "primary": "Use tomorrow",
+    "inside": true,
+    "bottom": 425,
+    "sw": 390,
+    "cw": 390,
+    "smallTargets": [],
+    "fonts": [
+      "16px",
+      "17px",
+      "28px",
+      "14px"
+    ],
+    "errs": []
+  },
+  {
+    "label": "repeat-passed",
+    "w": 1366,
+    "state": "passed",
+    "card": "18:00 has already passed today. | Project Sync | Use the next weekday | Choose another time | 18:00 | next Monday",
+    "primary": "Use the next weekday",
+    "inside": true,
+    "bottom": 358,
+    "sw": 1366,
+    "cw": 1366,
+    "smallTargets": [],
+    "fonts": [
+      "16px",
+      "17px",
+      "34px",
+      "52px",
+      "14px"
+    ],
+    "errs": []
+  },
+  {
+    "label": "repeat-passed",
+    "w": 390,
+    "state": "passed",
+    "card": "18:00 has already passed today. | Project Sync | Use the next weekday | Choose another time | 18:00 | next Monday",
+    "primary": "Use the next weekday",
+    "inside": true,
+    "bottom": 501,
+    "sw": 390,
+    "cw": 390,
+    "smallTargets": [],
+    "fonts": [
+      "16px",
+      "17px",
+      "28px",
+      "32px",
+      "14px"
+    ],
+    "errs": []
+  },
+  {
+    "label": "live-region",
+    "mut": 1,
+    "muts": [
+      {
+        "t": 1796648208131,
+        "text": "Project Sync is in 10 minutes.",
+        "n": 1
+      }
+    ],
+    "state": "cue",
+    "live": 1,
+    "text": "Project Sync is in 10 minutes."
+  },
+  {
+    "label": "doubleclick",
+    "state": "runway",
+    "preview": "false",
+    "card": "Project Sync | · | 09:15 | Your event | 15 min | left until Project Sync | Now | 10 min | 09:00 | 09:15 | Preview the 10-minute cue | Use my own event | Saved i",
+    "stored": {
+      "name": "Project Sync",
+      "time": "09:15",
+      "leadMinutes": 10,
+      "repeatWeekdays": false,
+      "chime": false,
+      "savedAt": 1796605200184
+    },
+    "errs": []
+  }
+]

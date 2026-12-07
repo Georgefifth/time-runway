@@ -1,0 +1,122 @@
+[
+  {
+    "viewport": "1366x625",
+    "label": "Project Sync",
+    "captionLines": 1,
+    "captionHeight": 25,
+    "eventLineHeight": 34,
+    "nameOneLine": true,
+    "nameTitleLen": 12,
+    "primaryBottom": 514,
+    "noOverflow": true,
+    "insideFold": true
+  },
+  {
+    "viewport": "1366x625",
+    "label": "38 chars",
+    "captionLines": 1,
+    "captionHeight": 25,
+    "eventLineHeight": 34,
+    "nameOneLine": true,
+    "nameTitleLen": 38,
+    "primaryBottom": 514,
+    "noOverflow": true,
+    "insideFold": true
+  },
+  {
+    "viewport": "1366x625",
+    "label": "71 chars",
+    "captionLines": 1,
+    "captionHeight": 25,
+    "eventLineHeight": 60,
+    "nameOneLine": true,
+    "nameTitleLen": 71,
+    "primaryBottom": 577,
+    "noOverflow": true,
+    "insideFold": true
+  },
+  {
+    "viewport": "1366x625",
+    "label": "80 x W",
+    "captionLines": 3,
+    "captionHeight": 74,
+    "eventLineHeight": 60,
+    "nameOneLine": true,
+    "nameTitleLen": 80,
+    "primaryBottom": 627,
+    "noOverflow": true,
+    "insideFold": false
+  },
+  {
+    "viewport": "1366x625",
+    "label": "120 x W",
+    "captionLines": 4,
+    "captionHeight": 99,
+    "eventLineHeight": 60,
+    "nameOneLine": true,
+    "nameTitleLen": 120,
+    "primaryBottom": 652,
+    "noOverflow": true,
+    "insideFold": false
+  },
+  {
+    "viewport": "390x760",
+    "label": "Project Sync",
+    "captionLines": 1,
+    "captionHeight": 25,
+    "eventLineHeight": 28,
+    "nameOneLine": true,
+    "nameTitleLen": 12,
+    "primaryBottom": 549,
+    "noOverflow": true,
+    "insideFold": true
+  },
+  {
+    "viewport": "390x760",
+    "label": "38 chars",
+    "captionLines": 2,
+    "captionHeight": 50,
+    "eventLineHeight": 53,
+    "nameOneLine": true,
+    "nameTitleLen": 38,
+    "primaryBottom": 595,
+    "noOverflow": true,
+    "insideFold": true
+  },
+  {
+    "viewport": "390x760",
+    "label": "71 chars",
+    "captionLines": 2,
+    "captionHeight": 50,
+    "eventLineHeight": 53,
+    "nameOneLine": true,
+    "nameTitleLen": 71,
+    "primaryBottom": 595,
+    "noOverflow": true,
+    "insideFold": true
+  },
+  {
+    "viewport": "390x760",
+    "label": "80 x W",
+    "captionLines": 5,
+    "captionHeight": 124,
+    "eventLineHeight": 53,
+    "nameOneLine": true,
+    "nameTitleLen": 80,
+    "primaryBottom": 669,
+    "noOverflow": true,
+    "insideFold": true
+  },
+  {
+    "viewport": "390x760",
+    "label": "120 x W",
+    "captionLines": 7,
+    "captionHeight": 174,
+    "eventLineHeight": 53,
+    "nameOneLine": true,
+    "nameTitleLen": 120,
+    "primaryBottom": 719,
+    "noOverflow": true,
+    "insideFold": true
+  }
+]

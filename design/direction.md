@@ -19,7 +19,7 @@ Every colour has one job. The running/appointment states are teal-neutral; the g
 - Accent (primary action only): `#0F6B63` deep teal. Filled primary buttons, the now marker, the remaining-time fill. One accent, one job; never as a status colour.
 - Accent soft: `#DCEBE6` tint for the remaining interval inside the runway band and for the selected lead-time chip.
 - Cue surface: `#FBF1DE` warm sand, with `#8A5510` cue ink. Used for the get-ready card and the lead flag only. Amber never appears before the cue, so its arrival is the transition.
-- Rule: `#DDDACE` 1px hairlines for minute ticks, input borders and dividers. Never as text. Band boundary: a `#5B6662` 1px outline on the runway band (5.96:1 on white); the accent-soft tint never carries an edge or a boundary.
+- Rule: `#5B6662` 1px boundaries on controls (inputs, lead chips, outline buttons, switches) — 5.96:1 on white, above the 3:1 WCAG 1.4.11 floor; `#DDDACE` 1px hairlines only for minute ticks and decorative dividers, never as text and never as a control boundary. Band boundary: the same `#5B6662` outline (5.96:1 on white); the accent-soft tint never carries an edge or a boundary.
 - Error: `#A33B2B` for bad input and the "time already passed" note, always paired with words, never colour alone.
 
 ## Fonts

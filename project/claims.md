@@ -17,4 +17,6 @@ Kind is one of: `cmd` (command that must exit 0), `file` (path that must exist),
 | The clock, cue and chime are computed from the device clock, and the bundled sample is labelled "Example" | src/main.ts | file |
 | Background-tab behaviour was observed in a headed Edge two-tab run (`document.hidden` true for 95 s, cue correct on return); headless Chromium could not produce the hidden state | evidence/slice/c18-headed.json | file |
 | The deployed build passes the browser probe with no console errors and no mobile overflow | evidence/probe/latest.json | file |
+| Every tap target is at least 44x44 CSS px | evidence/probe/latest.json | file |
+| Every text element keeps at least 4.5:1 contrast | evidence/probe/latest.json | file |
 | MIT license at the repository root | LICENSE | file |

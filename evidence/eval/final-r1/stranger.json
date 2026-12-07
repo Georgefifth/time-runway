@@ -1,0 +1,190 @@
+{
+  "1366": {
+    "first": {
+      "state": "runway",
+      "body": "Time Runway\n\nSee how long until your next event.\n\nType the one thing that comes next. Time Runway shows the gap, then gives you a calm cue when it's time to get ready.\n\nStandup\n·\n14:02\n\nExample\n12 min\nleft until Standup\nNow\n10 min\n13:50\n14:02\nPreview the 10-minute cue\nUse my own event\n\nThis is a sample. Your own event stays in this browser.\n\nVisual timers came first: TimeSense, Time Timer, Tiimo, Structured, Day Progress Bar and 5 More Minutes. This is one free page for a single event, with no account and nothing sent anywhere.\n\nNo account. Nothing leaves this browser.",
+      "fold": [
+        {
+          "name": "Preview the 10-minute cue",
+          "top": 466,
+          "bottom": 514,
+          "inside": true
+        },
+        {
+          "name": "Use my own event",
+          "top": 468,
+          "bottom": 512,
+          "inside": true
+        }
+      ]
+    },
+    "tr": [
+      {
+        "t": 0.42,
+        "name": "loaded",
+        "detail": "state=runway"
+      },
+      {
+        "t": 0.42,
+        "name": "5s reading",
+        "detail": "Time Runway | See how long until your next event. | Type the one thing that comes next. Time Runway shows the gap, then gives you a calm cue when it's time to get ready. | Standup | · | 14:02 | Example | 12 min | left until Standup | Now | 10 min | 13:50 | 14:02 | Preview the 10-minute cue | Use my own event | This is a sample. Your own event stays in this browser. | Visual timers came first: Time"
+      },
+      {
+        "t": 5.79,
+        "name": "preview",
+        "detail": "Get ready | Standup is in 10 minutes. | Finish the sentence, then close the tab. | This is a preview. | Back to the runway | 14:02 | starts at"
+      },
+      {
+        "t": 6.31,
+        "name": "form open",
+        "detail": "[{\"name\":\"5 min\",\"top\":373,\"bottom\":417,\"inside\":true},{\"name\":\"10 min\",\"top\":373,\"bottom\":417,\"inside\":true},{\"name\":\"15 min\",\"top\":373,\"bottom\":417,\"inside\":true},{\"name\":\"Start the runway\",\"top\":523,\"bottom\":571,\"inside\":true},{\"name\":\"Cancel\",\"top\":523,\"bottom\":571,\"inside\":true}]"
+      },
+      {
+        "t": 6.31,
+        "name": "form focus",
+        "detail": "INPUT#event-name-input \"\""
+      },
+      {
+        "t": 6.79,
+        "name": "runway",
+        "detail": "Project Sync | · | 14:30 | Your event | 40 min | left until Project Sync | Now | 10 min | 13:50 | 14:30 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event"
+      },
+      {
+        "t": 17.06,
+        "name": "cue",
+        "detail": "state=cue card=Get ready | Project Sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:30 | today"
+      },
+      {
+        "t": 17.06,
+        "name": "cue metrics",
+        "detail": "{\"live\":1,\"primary\":[\"I've switched\"],\"instruction\":[\"Finish the sentence, then close the tab.\"],\"bg\":\"rgb(251, 241, 222)\"}"
+      },
+      {
+        "t": 17.4,
+        "name": "switched",
+        "detail": "Nice. You can close this tab. | Project Sync | Set the next event | 14:30 | was scheduled"
+      }
+    ],
+    "cueInfo": {
+      "live": 1,
+      "primary": [
+        "I've switched"
+      ],
+      "instruction": [
+        "Finish the sentence, then close the tab."
+      ],
+      "bg": "rgb(251, 241, 222)"
+    },
+    "samples": "runway,runway,runway,runway,runway,runway,runway,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue,cue",
+    "errs": []
+  },
+  "390kb": {
+    "first": {
+      "fold": [
+        {
+          "name": "Preview the 10-minute cue",
+          "top": 501,
+          "bottom": 549,
+          "inside": true
+        },
+        {
+          "name": "Use my own event",
+          "top": 561,
+          "bottom": 605,
+          "inside": true
+        }
+      ],
+      "body": "Time Runway\n\nSee how long until your next event.\n\nType the one thing that comes next. Time Runway shows the gap, then gives you a calm cue when it's time to get ready.\n\nStandup\n·\n14:02\n\nExample\n12 min\nleft until Standup\nNow\n10 min\n13:50\n14:02\nPreview the 10-minute cue\nUse my own event\n\nThis is a sample. Your own event stays in this browser.\n\nVisual timers came first: TimeSense, Time Timer, Tiimo, Structured, Day Progress Bar and 5 More Minutes. This is one free page for a single event, with no account and nothing sent anywhere.\n\nNo account. Nothing leaves this browser.",
+      "overflow": {
+        "sw": 390,
+        "cw": 390
+      }
+    },
+    "tr": [
+      {
+        "t": 0.4,
+        "name": "loaded",
+        "detail": "[\"Preview the 10-minute cue\",\"Use my own event\"]"
+      },
+      {
+        "t": 5.41,
+        "name": "tab stops",
+        "detail": "BUTTON \"Preview the 10-minute cue\" -> BUTTON \"Use my own event\""
+      },
+      {
+        "t": 5.72,
+        "name": "form",
+        "detail": "focus=INPUT#event-name-input \"\""
+      },
+      {
+        "t": 5.76,
+        "name": "tab to time",
+        "detail": "INPUT#event-time-input \"\""
+      },
+      {
+        "t": 5.87,
+        "name": "time value",
+        "detail": "14:30"
+      },
+      {
+        "t": 5.88,
+        "name": "reached start",
+        "detail": "after 7 more tabs: BUTTON \"Start the runway\""
+      },
+      {
+        "t": 6.31,
+        "name": "runway",
+        "detail": "Project Sync | · | 14:30 | Your event | 40 min | left until Project Sync | Now | 10 min | 13:50 | 14:30 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event"
+      },
+      {
+        "t": 6.84,
+        "name": "cue",
+        "detail": "{\"state\":\"cue\",\"card\":\"Get ready | Project Sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:30 | today\",\"fold\":[{\"name\":\"I've switched\",\"top\":490,\"bottom\":538,\"inside\":true},{\"name\":\"5 more minutes\",\"top\":550,\"bottom\":598,\"inside\":true},{\"name\":\"Back to the runway\",\"top\":610,\"bottom\":654,\"inside\":true}]}"
+      }
+    ],
+    "cue": {
+      "state": "cue",
+      "card": "Get ready | Project Sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 14:30 | today",
+      "fold": [
+        {
+          "name": "I've switched",
+          "top": 490,
+          "bottom": 538,
+          "inside": true
+        },
+        {
+          "name": "5 more minutes",
+          "top": 550,
+          "bottom": 598,
+          "inside": true
+        },
+        {
+          "name": "Back to the runway",
+          "top": 610,
+          "bottom": 654,
+          "inside": true
+        }
+      ]
+    },
+    "errs": []
+  },
+  "realclock": {
+    "tr": [
+      {
+        "t": 0.36,
+        "name": "loaded",
+        "detail": "local now=Mon Dec 07 2026 20:53:37 GMT+0800 (Malaysia Time) card=Standup | · | 21:05 | Example | 12 min | left until Standup | Now | 10 min | 20:53 | 21:05 | Preview the 10-minute cue | Use my own event | This is a sample. Your own event stays in this browser."
+      },
+      {
+        "t": 0.98,
+        "name": "after 14:30 submit",
+        "detail": "state=form card=Event name | Time it starts | Your browser may show this field as AM/PM; the runway prints 24-hour time. | 14:30 has already passed today. | Get ready before | 5 min | 10 min | 15 min | Repeat on weekdays | Gentle chime when it's time | No account. No calendar access. | Use tomorrow | Cancel"
+      },
+      {
+        "t": 0.98,
+        "name": "error aria",
+        "detail": "{\"invalid\":1,\"describedby\":\"time-error time-hint\",\"focus\":\"event-time-input\"}"
+      }
+    ]
+  }
+}

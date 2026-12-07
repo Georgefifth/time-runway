@@ -1,0 +1,42 @@
+PASS 1a saved through the UI (real clock) — target 21:04 card "Project Sync | · | 21:04 | Your event | 11 min | left until Project Sync | Now | 10 min | 20:53 | 21:04 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event"
+PASS 1b live cue arrives with no reload — lead instant 2026-12-07T12:54:46.069Z observed cue 2026-12-07T12:54:00.287Z (+-45.8 s) card "Get ready | Project Sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 21:04 | today"
+PASS 1c cue reads the event name and minutes — Get ready | Project Sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes |
+PASS 1d reload keeps the saved event — cue "Get ready | Project Sync is in 10 minutes. | Finish the sentence, then close the tab. | I've switched | 5 more minutes | Back to the runway | 21:04 | today"
+PASS 1e switched card — Nice. You can close this tab. | Project Sync | Set the next event | 21:04 | was scheduled
+PASS 1f no console/page errors in the live use — []
+PASS 2 preview round trip 1366x625 — 0.35 s cue "Get ready | Standup is in 10 minutes. | Finish the sentence, then close the tab. | This is a preview. | Back to the runway | 21:06 | starts at" back "Standup | · | 21:06 | Example | 12 min | left until Standup | Now | 10 min | 20:54 | 21:06 | Preview the 10-minute cue | Use my own event | This is a sample. Your own event stays in this browser."
+PASS 2 preview round trip 390x760 — 0.36 s cue "Get ready | Standup is in 10 minutes. | Finish the sentence, then close the tab. | This is a preview. | Back to the runway | 21:06 | starts at" back "Standup | · | 21:06 | Example | 12 min | left until Standup | Now | 10 min | 20:54 | 21:06 | Preview the 10-minute cue | Use my own event | This is a sample. Your own event stays in this browser."
+PASS 2b 390 runway tap targets + no overflow — {"controls":[{"tag":"BUTTON","w":316,"h":48,"name":"Preview the 10-minute cue"},{"tag":"BUTTON","w":144,"h":44,"name":"Use my own event"}],"sw":390,"cw":390,"fonts":["16px","17px","28px","22px","14px","48px"]}
+PASS 3a empty name error — {"msg":"Give your event a name.","invalid":"true","desc":"name-error","focus":"event-name-input","stored":null}
+PASS 3b empty time error — {"msg":["Choose the time it starts."],"invalid":"true","focus":"event-time-input"}
+PASS 3c past-time error — {"msg":"08:55 has already passed today.","primary":["Use tomorrow"],"name":"Project Sync","time":"08:55","stored":null}
+PASS 3d Use tomorrow — Project Sync | · | Tomorrow · 08:55 | Your event | 23 h 55 min | left until Project Sync | Now | 10 min | Mon 09:00 | Tue 08:55 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event
+PASS 3e 390 empty-name state actions in fold — [{"name":"5 min","bottom":553,"inside":true},{"name":"10 min","bottom":553,"inside":true},{"name":"15 min","bottom":553,"inside":true},{"name":"Start the runway","bottom":741,"inside":true},{"name":"Cancel","bottom":741,"inside":true}]
+PASS 4 reduced motion: 0 s transitions — {"fill":"0s","flag":870,"card":"0s","w1":0,"w2":18.6875}
+PASS 4b reduced motion: fill still advances — fill 0.0 -> 18.7 px in 60 s
+FAIL 5 120 W name — {"sw":390,"cw":390,"cardSw":348,"cardCw":348,"text":"WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\n·\n09:15","title":null,"scripts":1,"height":53,"dialogs":0,"errs":[]}
+FAIL 5 hostile name — {"sw":390,"cw":390,"cardSw":348,"cardCw":348,"text":"<script>alert(1)</script> \"quote\"\n·\n09:15","title":null,"scripts":1,"height":53,"dialogs":0,"errs":[]}
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: 'Start the runway' })[22m
+[2m    - locator resolved to <button type="submit" data-action="submit" data-variant="primary" class="btn btn-primary">Start the runway</button>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m  - element was detached from the DOM, retrying[22m
+
+    at /home/yap/Hack/hack4service-neurohack/evaluation/scripts/final-checks.mjs:240:28 {
+  log: [
+    "  - waiting for getByRole('button', { name: 'Start the runway' })",
+    '    - locator resolved to <button type="submit" data-action="submit" data-variant="primary" class="btn btn-primary">Start the runway</button>',
+    '  - attempting click action',
+    '    - waiting for element to be visible, enabled and stable',
+    '  - element was detached from the DOM, retrying'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v22.22.2

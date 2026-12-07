@@ -161,3 +161,20 @@ Both round-1 P2s are closed (above). The fix for #1 introduced a new defect in t
 The two round-2 findings are closed (above) and the in-place fix introduced nothing new in the states I probed.
 16/16 targeted checks passed at 1366x625 and 390x760, plus the stranger task and the representative product-use case
 on commit `fc0b368` (`index-CXzgXTt2.js`, sha256 matched against a clean `git archive HEAD` build). No new defects.
+
+## Final evaluation, round 1 (evaluator run 2026-12-07) — live URL, verdict PASS (4/4/4/4/4/4), see `evaluation/final-round-1.md`
+
+Three P2s, no P0/P1. The product-level verification is in `evaluation/final-round-1.md` "Contract checks" (live cue
+arrived 0.29 s after the computed lead with no reload, persistence, keyboard-only, reduced motion, both error
+states, blocked storage, 200% zoom, 390 and 1366 folds).
+
+- [ ] P2 The form's inputs, lead chips and ghost "Cancel" button are delimited by a 2.03:1 border (WCAG AA 1.4.11 asks 3:1) | open the live URL -> "Use my own event": `#event-name-input`, `#event-time-input`, `.chip` and `.btn-ghost` all compute `border: 1px solid rgb(185,182,168)` on a `rgb(255,255,255)` card = 2.03:1, and the border is the only thing separating a 48 px white field from the white card. The switches (`#5B6662`, 5.96:1), the band outline and the cue's buttons (5.53:1) pass. `design/direction.md` line 22 prescribes `#DDDACE` (1.25:1) for input borders, so the direction needs the same correction | evidence/eval/final-r1/nontext-contrast.json + shots/form-field-border.png
+- [ ] P2 A long but contract-legal event name breaks the event line and can push the primary action under the 1366x625 fold | open the live URL → "Use my own event" → name `Monthly accessibility design review with the platform and content teams` (71 chars) → 09:15 → "Start the runway": `#event-line` goes 34 → 60 px and `· 09:15` is orphaned on its own line; with an 80-char name the caption `left until <name>` wraps to 3 lines and `[data-variant=primary]` bottom = 627 px (2 px below the fold), at 120 chars 652 px. The name span itself truncates correctly and keeps the full string in `title`. Fix: keep `· HH:MM` on the name's line (non-shrinking time span) and truncate the caption to one line | evidence/eval/final-r1/name-length.json + shots/longname-1366.png, shots/name120-1366.png
+- [ ] P2 At rest the runway band reads as an empty progress bar and its two pills read as controls | open the live URL at 1366x625: `[data-band-fill]` is 0 px wide at load, the ticks are `rgba(23,33,31,0.22)` on `#DCEBE6`, the white "Now" pill is flush against the band's 1 px border and coincides with the "13:51" label printed below it, and the sand "10 min" flag (`rgb(251,241,222)`) looks like a selectable chip and spends the cue colour before the cue. The same two pills were flagged in `evidence/visual-refine/round-01.md` item 6 | evidence/eval/final-r1/shots/band-1366.png, shots/card-1366.png, evidence/eval/final-r1/band-style.json
+- [ ] P2 Two public numbers in the README have no claims-ledger row | `README.md` line 21 claims "44 px targets, 4.5:1 text contrast"; `project/claims.md` has no row for either and `scripts/audit_claims.py` still prints `CLAIMS AUDIT OK` because its `NUM` pattern covers `%`, `ms`, `mb`, `x` and count nouns but not `px` or ratios. Both claims are true and measured (`probe/latest.json`: `smallTargets: 0`, `lowContrastShare: 0`), so this is bookkeeping, not invention; it is what keeps truth at 4 instead of 5 | README.md line 21, project/claims.md, evidence/eval/final-r1/probe/latest.json
+
+P3 notes recorded in the report but not filed: the cue's fixed instruction "Finish the sentence, then close the
+tab." fits a writer and reads oddly to anyone else; the native time field shows `02:30 PM` while the card prints
+`14:30` (documented and hinted); the Now card repeats the event name in the sentence and as a sub-line; at 390 the
+32 px scheduled clock on the cue and Now cards sits above and larger than the 22 px message; a saved event more
+than 12 h past rolls to the next day but the event line prints only `08:00` while the band says `Tue 08:00`.
