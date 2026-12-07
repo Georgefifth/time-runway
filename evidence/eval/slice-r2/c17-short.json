@@ -1,0 +1,441 @@
+{
+  "elapsed": 21.365,
+  "states": [
+    "runway",
+    "cue"
+  ],
+  "cue": {
+    "s": "cue",
+    "fig": null,
+    "event": null,
+    "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+  },
+  "events": [
+    "00:10",
+    null
+  ],
+  "bad": [],
+  "errors": [],
+  "samples": [
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "runway",
+      "fig": "11 min",
+      "event": "00:10",
+      "text": "Wind down | · | 00:10 | Your event | 11 min | left until Win"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    },
+    {
+      "s": "cue",
+      "fig": null,
+      "event": null,
+      "text": "Get ready | Wind down is in 10 minutes. | Finish the sentenc"
+    }
+  ]
+}

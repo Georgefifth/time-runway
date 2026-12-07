@@ -1,0 +1,58 @@
+{
+  "390": {
+    "text": "Time Runway\n\nSee how long until your next event.\n\nType the one thing that comes next. Time Runway shows the gap, then gives you a calm cue when it's time to get ready.\n\nStandup\n·\n19:09\n\nExample\n12 min\nleft until Standup\nNow\n10 min\n18:57\n19:09\nPreview the 10-minute cue\nUse my own event\n\nThis is a sample. Your own event stays in this browser.\n\nVisual timers came first: TimeSense, Time Timer, Tiimo, Structured, Day Progress Bar and 5 More Minutes. This is one free page for a single event, with no account and nothing sent anywhere.\n\nNo account. Nothing leaves this browser.",
+    "controls": [
+      {
+        "text": "Preview the 10-minute cue",
+        "tag": "BUTTON",
+        "top": 501,
+        "bottom": 549,
+        "w": 316,
+        "h": 48,
+        "inFold": true
+      },
+      {
+        "text": "Use my own event",
+        "tag": "BUTTON",
+        "top": 561,
+        "bottom": 605,
+        "w": 144,
+        "h": 44,
+        "inFold": true
+      }
+    ],
+    "h1": "See how long until your next event.",
+    "title": "Time Runway — see how long until your next event",
+    "scrollH": 890,
+    "innerH": 760,
+    "consoleErrors": []
+  },
+  "1366": {
+    "text": "Time Runway\n\nSee how long until your next event.\n\nType the one thing that comes next. Time Runway shows the gap, then gives you a calm cue when it's time to get ready.\n\nStandup\n·\n19:09\n\nExample\n12 min\nleft until Standup\nNow\n10 min\n18:57\n19:09\nPreview the 10-minute cue\nUse my own event\n\nThis is a sample. Your own event stays in this browser.\n\nVisual timers came first: TimeSense, Time Timer, Tiimo, Structured, Day Progress Bar and 5 More Minutes. This is one free page for a single event, with no account and nothing sent anywhere.\n\nNo account. Nothing leaves this browser.",
+    "controls": [
+      {
+        "text": "Preview the 10-minute cue",
+        "tag": "BUTTON",
+        "top": 466,
+        "bottom": 514,
+        "w": 250,
+        "h": 48,
+        "inFold": true
+      },
+      {
+        "text": "Use my own event",
+        "tag": "BUTTON",
+        "top": 468,
+        "bottom": 512,
+        "w": 144,
+        "h": 44,
+        "inFold": true
+      }
+    ],
+    "h1": "See how long until your next event.",
+    "title": "Time Runway — see how long until your next event",
+    "scrollH": 742,
+    "innerH": 625,
+    "consoleErrors": []
+  }
+}

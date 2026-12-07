@@ -16,6 +16,7 @@ import {
   nextOccurrence,
   parseClock,
   startedAgo,
+  weekdayName,
 } from "./time";
 import { renderApp, type FormError, type FormDraft, type Mode, type Model } from "./view";
 
@@ -181,6 +182,17 @@ function model(): Model {
   const nextTarget = saved
     ? nextOccurrence(saved.time, now(), saved.repeatWeekdays)
     : now();
+  const clockTarget = state.mode === "passed" ? nextTarget : state.target;
+  const clockLabel =
+    state.mode === "passed"
+      ? saved?.repeatWeekdays
+        ? `next ${weekdayName(nextTarget)}`
+        : "tomorrow"
+      : state.mode === "cue"
+        ? state.preview
+          ? "starts at"
+          : "today"
+        : "was scheduled";
   return {
     mode: state.mode,
     name,
@@ -189,7 +201,8 @@ function model(): Model {
     stored: !state.isExample,
     figure: formatRemaining(Math.max(0, left)),
     caption: `left until ${name}`,
-    clockTime: formatClock(state.target),
+    clockTime: formatClock(clockTarget),
+    clockLabel,
     band: { start: state.startedAt, target: state.target, nowPct, flagPct, lead: state.lead },
     cueSentence: cueSentence(),
     instruction: "Finish the sentence, then close the tab.",
@@ -425,9 +438,15 @@ app.addEventListener("click", (event) => {
     case "snooze":
       snooze();
       break;
-    case "open-form":
+    case "open-form": {
+      if (state.saved && state.mode === "passed") {
+        const nextDate = dateKey(nextOccurrence(state.saved.time, now(), state.saved.repeatWeekdays));
+        openForm(true, nextDate);
+        break;
+      }
       openForm(Boolean(state.saved && !state.isExample));
       break;
+    }
     case "cancel":
       state.form = null;
       state.error = null;

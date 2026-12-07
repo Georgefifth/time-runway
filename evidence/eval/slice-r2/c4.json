@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "target": "19:45",
+  "expected": "33.62",
+  "observed": {
+    "state": "runway",
+    "name": "Vendor call",
+    "time": "19:45",
+    "badge": "Your event",
+    "note": "Saved in this browser only. Forget this event",
+    "figure": "34 min",
+    "example": false
+  }
+}

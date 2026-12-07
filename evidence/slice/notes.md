@@ -61,14 +61,20 @@ The independent slice review found four contract failures and two design gaps; a
 - **C20** — with "Repeat on weekdays" on, the past-time primary said "Use tomorrow" but saved the next weekday.
   The label now derives from the form's own repeat flag and reads "Use the next weekday".
 - **C26** — the two checkbox inputs were 22x22. They are now 44x44 with a custom check mark, still labelled.
-- **C22** — the fourth Tab stop inside the native time control lost its focus ring. The field now carries a `:focus`
-  outline, so the ring stays while any internal segment has focus.
+- **C22** — the fourth Tab stop inside the native time control lost its focus ring. `:focus` alone did not match
+  when Chromium's picker button held focus; the field now also uses `:focus-within`, and all four stops plus every
+  chip measure `outline-style: solid` at both viewports.
 - **Design** — the Now, Passed and Switched cards were a short sentence in the left half of an 880 px card; they
   now pair the sentence with the scheduled time as a large mono figure on the right (the cue card too). The form
   gained a two-column field row, the switches are designed rather than native, and the wordmark is a teal tile
   mark rather than a bare glyph.
 - **"Set the next event"** on Now/Switched used to prefill the time that had just passed and submit into an error;
-  it now opens the form already aimed at the next occurrence, so one press saves tomorrow (or Monday).
+  it now opens the form already aimed at the next occurrence, so one press saves tomorrow (or Monday). "Choose
+  another time" on Passed follows the same next-occurrence path.
+- **Round 2 findings** — the 24-48 h figure said "1 days"; it now reads "1 day 0 h 10 min". The 44 px checkbox no
+  longer overhangs its label. Cancel stays inside 390x760 in the two error states (the form's buttons sit in one
+  row on mobile). The moment cards no longer repeat the clock three times: the left column is the sentence and the
+  event name, the right column is the clock (hidden text now carries "tomorrow" / "next Monday").
 
 `scripts/browser/slice-check.mjs` now covers all of the above and passes 99/99 on the live URL.
 

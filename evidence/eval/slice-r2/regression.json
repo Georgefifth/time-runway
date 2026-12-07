@@ -1,0 +1,112 @@
+[
+  {
+    "name": "C24: 0 live-region mutations in the 65 s of runway before the cue",
+    "ok": true,
+    "detail": "count=0 state=runway"
+  },
+  {
+    "name": "C24: exactly 1 mutation at the fired cue, text names the event and the minutes",
+    "ok": true,
+    "detail": "[{\"t\":1796641402778,\"text\":\"Project Sync is in 10 minutes.\",\"kind\":\"childList\"}]"
+  },
+  {
+    "name": "C23: fired cue has 'Get ready' + one instruction + one primary 'I've switched' + non-primary '5 more minutes' + a Back link",
+    "ok": true,
+    "detail": "{\"badge\":\"Get ready\",\"primaries\":[\"I've switched\"],\"ghosts\":[\"5 more minutes\",\"Back to the runway\"],\"link\":\"BUTTON\"}"
+  },
+  {
+    "name": "C28: cue card is #FBF1DE with #8A5510 ink",
+    "ok": true,
+    "detail": "rgb(251, 241, 222) / rgb(138, 85, 16) / rgb(138, 85, 16)"
+  },
+  {
+    "name": "C8: ack shows 'Nice. You can close this tab.' with one primary 'Set the next event' and state switched",
+    "ok": true,
+    "detail": "{\"state\":\"switched\",\"text\":\"Nice. You can close this tab. | Project Sync · 14:30 | Set the next event | 14:30 | scheduled\",\"primaries\":[\"Set the next event\"],\"count\":1}"
+  },
+  {
+    "name": "C8/C24: 0 live-region mutations and no state change in the 60 s after acknowledgement",
+    "ok": true,
+    "detail": "{\"count\":1,\"atCue\":1,\"state\":\"switched\",\"transitions\":\"cue>switched\"}"
+  },
+  {
+    "name": "regression: no console errors through the timed run",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "C9: '5 more minutes' returns to the runway, flag '5 min', stored lead 5, figure still ~10 min",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"card\":\"Project Sync | · | 14:30 | Your event | 10 min | left until Project Sync | Now | 5 min | 14:19 | 14:30 | Preview the 5-minute cue | Use my own event | Saved in this browser only. Forget this event\",\"flag\":\"5 min\",\"stored\":{\"name\":\"Pro"
+  },
+  {
+    "name": "C14: cue → now within 2 s, 'started just now', one primary",
+    "ok": true,
+    "detail": "{\"state\":\"now\",\"card\":\"Project Sync started just now. | Project Sync · 14:30 | Set the next event | 14:30 | was scheduled\",\"primaries\":[\"Set the next event\"],\"live\":\"Project Sync has started.\"}"
+  },
+  {
+    "name": "C13: 4 hours past → passed state with '10:34 has already passed today.' and 'Use tomorrow'",
+    "ok": true,
+    "detail": "{\"state\":\"passed\",\"card\":\"10:34 has already passed today. | Project Sync · 10:34 · the next one is Tomorrow at 10:34 | Use tomorrow | Choose another time | 10:34 | was scheduled\"}"
+  },
+  {
+    "name": "C13: 'Use tomorrow' → 'Tomorrow · 10:34' with the N h M min form",
+    "ok": true,
+    "detail": "Project Sync | · | Tomorrow · 10:34 | Your event | 20 h 4 min | left until Project Sync | Now | 10 min | Fri 14:30 | Sat 10:34 | Preview the"
+  },
+  {
+    "name": "C15: Friday 19:10 → passed naming Monday and 18:00, primary 'Use the next weekday'",
+    "ok": true,
+    "detail": "{\"state\":\"passed\",\"card\":\"18:00 has already passed today. | Project Sync · 18:00 · the next one is Monday at 18:00 | Use the next weekday | Choose another time | 18:00 | was scheduled\",\"primary\":\"Use the next weekday\"}"
+  },
+  {
+    "name": "C15: activating gives 'Monday · 18:00' within 2 min of '2 days 22 h 50 min', target is a Monday",
+    "ok": true,
+    "detail": "{\"card\":\"Project Sync | · | Monday · 18:00 | Your event | 2 days 22 h 50 min | left until Project Sync | Now | 10 min | Fri 19:10 | Mon 18:00 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event\",\"date\":\"2026-12-14\"}"
+  },
+  {
+    "name": "C34: inline confirmation opens with 'Yes, forget' and 'Keep'",
+    "ok": true,
+    "detail": "[\"Preview the 10-minute cue\",\"Use my own event\",\"Yes, forget\",\"Keep\"]"
+  },
+  {
+    "name": "C35: 'Keep' keeps storage, 'Your event' with the saved name, focus back on 'Forget this event'",
+    "ok": true,
+    "detail": "{\"stored\":true,\"card\":\"Project Sync | · | 15:10 | Your event | 1 h 3 min | left until Project Sync | Now | 10 min | 14:07 | 15:10 | Preview the 10-minute cue | Use my own event | Saved in this browser"
+  },
+  {
+    "name": "C34: 'Yes, forget' clears storage, 'Example' badge, figure 12 min, focus on 'Use my own event'",
+    "ok": true,
+    "detail": "{\"stored\":null,\"card\":\"Standup | · | 14:19 | Example | 12 min | left until Standup | Now | 10 min | 14:07 | 14:19 | Preview the 10-minute cue | Use my own event | This is a sample. Your own event stay"
+  },
+  {
+    "name": "C29: chime on → 1 AudioContext, 2 starts, <1.5 s, data-chime-count 1",
+    "ok": false,
+    "detail": "{\"ac\":1,\"starts\":1,\"dur\":0.28,\"count\":\"0\"}"
+  },
+  {
+    "name": "C29: chime switch survives a reload",
+    "ok": false,
+    "detail": "{}"
+  },
+  {
+    "name": "C29: chime off → 0 AudioContexts, 0 starts (preview plays nothing)",
+    "ok": true,
+    "detail": "{\"ac\":0,\"starts\":0}"
+  },
+  {
+    "name": "C30: localStorage throws → the app still works and says 'won't remember' once",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"warns\":1,\"errors\":0}"
+  },
+  {
+    "name": "C30: 0 window/console errors with storage blocked",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "C32: every request is same-origin",
+    "ok": true,
+    "detail": "https://hack4service-neurohack.vercel.app"
+  }
+]

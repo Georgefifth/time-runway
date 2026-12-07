@@ -1,0 +1,33 @@
+// Reproduce the "1 days" singular-plural defect and capture it.
+import { chromium } from "/home/yap/Hack/hack4service-neurohack/scripts/browser/node_modules/playwright/index.mjs";
+import fs from "node:fs";
+const LIVE = "https://hack4service-neurohack.vercel.app";
+const OUT = "evidence/eval/slice-r2";
+const iso = (y, mo, d, h, mi, s = 0) => new Date(y, mo - 1, d, h, mi, s, 0).toISOString();
+const browser = await chromium.launch();
+const ctx = await browser.newContext({ viewport: { width: 1366, height: 625 } });
+await ctx.addInitScript(() => { try { localStorage.setItem("time-runway/event-v1", JSON.stringify({ name: "Project Sync", time: "14:30", leadMinutes: 10, repeatWeekdays: false, chime: false, savedAt: Date.now() - 600000 })); } catch {} });
+const page = await ctx.newPage();
+await page.goto(`${LIVE}?at=${encodeURIComponent(iso(2026, 12, 11, 14, 19, 58))}`, { waitUntil: "load" });
+await page.waitForFunction(() => document.querySelector("#app").dataset.state === "cue", null, { timeout: 9000 });
+await page.click('[data-action="ack"]');
+await page.click('[data-action="next"]');
+await page.click('[data-variant="primary"]');
+await page.waitForTimeout(250);
+const m = await page.evaluate(() => ({ figure: document.querySelector("[data-figure]")?.innerText, card: document.querySelector("[data-card]").innerText.replace(/\n+/g, " | ") }));
+await page.screenshot({ path: `${OUT}/shots/bug-1-days-1366.png` });
+// also at 390
+const ctx2 = await browser.newContext({ viewport: { width: 390, height: 760 } });
+await ctx2.addInitScript(() => { try { localStorage.setItem("time-runway/event-v1", JSON.stringify({ name: "Project Sync", time: "14:30", leadMinutes: 10, repeatWeekdays: false, chime: false, savedAt: Date.now() - 600000 })); } catch {} });
+const p2 = await ctx2.newPage();
+await p2.goto(`${LIVE}?at=${encodeURIComponent(iso(2026, 12, 11, 14, 19, 58))}`, { waitUntil: "load" });
+await p2.waitForFunction(() => document.querySelector("#app").dataset.state === "cue", null, { timeout: 9000 });
+await p2.click('[data-action="ack"]');
+await p2.click('[data-action="next"]');
+await p2.click('[data-variant="primary"]');
+await p2.waitForTimeout(250);
+const m2 = await p2.evaluate(() => ({ figure: document.querySelector("[data-figure]")?.innerText }));
+await p2.screenshot({ path: `${OUT}/shots/bug-1-days-390.png` });
+fs.writeFileSync(`${OUT}/bug-1-days.json`, JSON.stringify({ desktop: m, mobile: m2 }, null, 2));
+console.log(JSON.stringify({ desktop: m, mobile: m2 }, null, 2));
+await browser.close();

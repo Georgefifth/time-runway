@@ -220,8 +220,8 @@ const saved = (over = {}) => ({
   await page.goto(`${BASE}/?at=2026-12-11T19:10:00`);
   await page.waitForTimeout(300);
   check("C15 friday passed", (await page.getAttribute("#app", "data-state")) === "passed");
-  const sub = await page.textContent(".moment-sub");
-  check("C15 names Monday 18:00", (sub ?? "").includes("Monday") && (sub ?? "").includes("18:00"), sub ?? "");
+  const cardText = await page.innerText("[data-card]");
+  check("C15 names Monday 18:00", cardText.includes("Monday") && cardText.includes("18:00"), cardText.replace(/\s+/g, " ").slice(0, 120));
   check("C15 next weekday label", (await page.textContent('[data-variant="primary"]')) === "Use the next weekday");
   await page.click('[data-action="use-tomorrow"]');
   await page.waitForTimeout(300);

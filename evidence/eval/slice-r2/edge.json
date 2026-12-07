@@ -1,0 +1,62 @@
+[
+  {
+    "name": "C19: empty name → 'Give your event a name.', aria-invalid, describedby, focus back, nothing saved",
+    "ok": true,
+    "detail": "{\"msg\":\"Give your event a name.\",\"invalid\":\"true\",\"described\":\"name-error\",\"focus\":\"event-name-input\",\"stored\":null}"
+  },
+  {
+    "name": "C19: empty time → 'Choose the time it starts.', aria-invalid, describedby, focus back, name kept",
+    "ok": true,
+    "detail": "{\"msg\":\"Choose the time it starts.\",\"invalid\":\"true\",\"described\":\"time-error\",\"focus\":\"event-time-input\",\"nameVal\":\"Budget review\"}"
+  },
+  {
+    "name": "edge: no console errors on validation paths",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "C21: 80-char name at 390 → no overflow, one line, full string in title and storage",
+    "ok": true,
+    "detail": "{\"lines\":1,\"docOverflow\":false,\"cardOverflow\":false,\"title\":\"WWWWWWWWWWWW…\",\"text\":\"WWWWWWWWWWWW…\",\"height\":26,\"lineHeight\":\"26.4px\",\"storedLen\":80}"
+  },
+  {
+    "name": "C21: 120-char name at 390 → no overflow, full string in title and storage",
+    "ok": true,
+    "detail": "{\"lines\":1,\"docOverflow\":false,\"cardOverflow\":false,\"title\":\"WWWWWWWWWWWW…\",\"text\":\"WWWWWWWWWWWW…\",\"height\":26,\"lineHeight\":\"26.4px\",\"storedLen\":120}"
+  },
+  {
+    "name": "E4: hostile name renders as literal text, no script node, no dialog, round-trips in storage",
+    "ok": true,
+    "detail": "{\"text\":\"…\",\"title\":\"<script>alert(1)</script> and a \\\"quote\\\"\",\"caption\":\"left until <script>alert(1)</script> and a \\\"quote\\\"\",\"scripts\":0,\"allScripts\":1,\"stored\":\"<script>alert(1)</script> and a \\\"quote\\\"\"}"
+  },
+  {
+    "name": "edge: double-click on Start the runway saves once and lands on the runway",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"stored\":{\"name\":\"Budget review\",\"time\":\"15:30\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796969221245},\"card\":\"Budget review | · | 15:30 | Your event | 1 h 23"
+  },
+  {
+    "name": "persistence: reload mid-flow keeps the saved event and its runway",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"card\":\"Budget review | · | 15:30 | Your event | 1 h 23 min | left until Budget review | Now | 10 min | 14:07 | 15:30 | Preview the 10-minute cue | Use my own event | Saved in this b"
+  },
+  {
+    "name": "edge: browser Back does not break the page",
+    "ok": false,
+    "detail": "{\"state\":\"no #app\",\"card\":\"\",\"url\":\"about:blank\"}"
+  },
+  {
+    "name": "edge: refresh with a half-filled form returns to the Example, nothing saved",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"badge\":\"Example\",\"stored\":null}"
+  },
+  {
+    "name": "edge: 200% zoom (683x313 CSS px) has no horizontal overflow and the page still renders",
+    "ok": false,
+    "detail": "{\"overflow\":false,\"primaryBottom\":507,\"innerH\":313,\"font\":\"17px\"}"
+  },
+  {
+    "name": "E1: example left open 130 s never leaves the runway and still reads a live 12-minute window",
+    "ok": true,
+    "detail": "{\"states\":[\"runway\"],\"last\":\"Standup | · | 15:14 | Example | 12 min | left until Standup | Now | 10 min | 15:02 | 15:14 | Preview the 10-minute cue |\"}"
+  }
+]

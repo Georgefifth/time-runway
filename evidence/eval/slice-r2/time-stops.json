@@ -1,0 +1,160 @@
+{
+  "empty": [
+    {
+      "id": "event-time-input",
+      "tag": "INPUT",
+      "type": "time",
+      "outline": "3px solid rgb(15, 107, 99)",
+      "painted": true,
+      "boxShadow": "none",
+      "focusVisible": true,
+      "focus": true,
+      "focusWithin": true
+    },
+    {
+      "id": "event-time-input",
+      "tag": "INPUT",
+      "type": "time",
+      "outline": "3px solid rgb(15, 107, 99)",
+      "painted": true,
+      "boxShadow": "none",
+      "focusVisible": true,
+      "focus": true,
+      "focusWithin": true
+    },
+    {
+      "id": "event-time-input",
+      "tag": "INPUT",
+      "type": "time",
+      "outline": "3px solid rgb(15, 107, 99)",
+      "painted": true,
+      "boxShadow": "none",
+      "focusVisible": true,
+      "focus": true,
+      "focusWithin": true
+    },
+    {
+      "id": "event-time-input",
+      "tag": "INPUT",
+      "type": "time",
+      "outline": "3px none rgb(23, 33, 31)",
+      "painted": false,
+      "boxShadow": "none",
+      "focusVisible": false,
+      "focus": false,
+      "focusWithin": true
+    },
+    {
+      "id": "",
+      "tag": "BUTTON",
+      "type": "button",
+      "outline": "3px solid rgb(15, 107, 99)",
+      "painted": true,
+      "boxShadow": "none",
+      "focusVisible": true,
+      "focus": true,
+      "focusWithin": true
+    },
+    {
+      "id": "",
+      "tag": "BUTTON",
+      "type": "button",
+      "outline": "3px solid rgb(15, 107, 99)",
+      "painted": true,
+      "boxShadow": "none",
+      "focusVisible": true,
+      "focus": true,
+      "focusWithin": true
+    },
+    {
+      "id": "",
+      "tag": "BUTTON",
+      "type": "button",
+      "outline": "3px solid rgb(15, 107, 99)",
+      "painted": true,
+      "boxShadow": "none",
+      "focusVisible": true,
+      "focus": true,
+      "focusWithin": true
+    }
+  ],
+  "08:55": [
+    {
+      "id": "event-time-input",
+      "tag": "INPUT",
+      "type": "time",
+      "outline": "3px solid rgb(15, 107, 99)",
+      "painted": true,
+      "boxShadow": "none",
+      "focusVisible": true,
+      "focus": true,
+      "focusWithin": true
+    },
+    {
+      "id": "event-time-input",
+      "tag": "INPUT",
+      "type": "time",
+      "outline": "3px solid rgb(15, 107, 99)",
+      "painted": true,
+      "boxShadow": "none",
+      "focusVisible": true,
+      "focus": true,
+      "focusWithin": true
+    },
+    {
+      "id": "event-time-input",
+      "tag": "INPUT",
+      "type": "time",
+      "outline": "3px solid rgb(15, 107, 99)",
+      "painted": true,
+      "boxShadow": "none",
+      "focusVisible": true,
+      "focus": true,
+      "focusWithin": true
+    },
+    {
+      "id": "event-time-input",
+      "tag": "INPUT",
+      "type": "time",
+      "outline": "3px none rgb(23, 33, 31)",
+      "painted": false,
+      "boxShadow": "none",
+      "focusVisible": false,
+      "focus": false,
+      "focusWithin": true
+    },
+    {
+      "id": "",
+      "tag": "BUTTON",
+      "type": "button",
+      "outline": "3px solid rgb(15, 107, 99)",
+      "painted": true,
+      "boxShadow": "none",
+      "focusVisible": true,
+      "focus": true,
+      "focusWithin": true
+    },
+    {
+      "id": "",
+      "tag": "BUTTON",
+      "type": "button",
+      "outline": "3px solid rgb(15, 107, 99)",
+      "painted": true,
+      "boxShadow": "none",
+      "focusVisible": true,
+      "focus": true,
+      "focusWithin": true
+    },
+    {
+      "id": "",
+      "tag": "BUTTON",
+      "type": "button",
+      "outline": "3px solid rgb(15, 107, 99)",
+      "painted": true,
+      "boxShadow": "none",
+      "focusVisible": true,
+      "focus": true,
+      "focusWithin": true
+    }
+  ]
+}

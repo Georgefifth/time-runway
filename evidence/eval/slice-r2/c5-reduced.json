@@ -1,0 +1,32 @@
+{
+  "a": {
+    "bandW": 750,
+    "markerCentre": 1,
+    "fillEnd": 1,
+    "flagCentre": 126.90625,
+    "markerPct": 0.0013333333333333333,
+    "flagPct": 0.16920833333333332,
+    "transitions": {
+      "fill": "0s|0s",
+      "flag": "0s|0s",
+      "card": "0s|0s"
+    },
+    "wall": 1796641664270
+  },
+  "b": {
+    "bandW": 750,
+    "markerCentre": 63.078125,
+    "fillEnd": 63.078125,
+    "flagCentre": 126.90625,
+    "markerPct": 0.08410416666666666,
+    "flagPct": 0.16920833333333332,
+    "transitions": {
+      "fill": "0s|0s",
+      "flag": "0s|0s",
+      "card": "0s|0s"
+    },
+    "wall": 1796641724286
+  },
+  "expected": 62.516666666666666,
+  "markerErr": 0.4385416666666657
+}

@@ -1,0 +1,167 @@
+[
+  {
+    "name": "C33 1366: name/time/chips/Start/Cancel all inside first viewport",
+    "ok": true,
+    "detail": "{\"name\":true,\"time\":true,\"chip5\":true,\"chip10\":true,\"chip15\":true,\"start\":true,\"cancel\":true,\"chip10checked\":true} start.b=521.5 cancel.b=521.5 innerH=625"
+  },
+  {
+    "name": "C33 1366: three chips 5/10/15 with 10 selected by default",
+    "ok": true,
+    "detail": "[{\"label\":\"5 min\",\"checked\":\"false\"},{\"label\":\"10 min\",\"checked\":\"true\"},{\"label\":\"15 min\",\"checked\":\"false\"}]"
+  },
+  {
+    "name": "C33 1366: click → running runway with my own event ≤30 s, ≤1 wrong click",
+    "ok": true,
+    "detail": "407 ms; 0 wrong clicks; Budget review | · | 14:30 | Your event | 23 min | left until Budget review | Now | 10 min "
+  },
+  {
+    "name": "C33 1366: no console errors",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "C33 390: name/time/chips/Start/Cancel all inside first viewport",
+    "ok": true,
+    "detail": "{\"name\":true,\"time\":true,\"chip5\":true,\"chip10\":true,\"chip15\":true,\"start\":true,\"cancel\":true,\"chip10checked\":true} start.b=687.3 cancel.b=747.3 innerH=760"
+  },
+  {
+    "name": "C33 390: three chips 5/10/15 with 10 selected by default",
+    "ok": true,
+    "detail": "[{\"label\":\"5 min\",\"checked\":\"false\"},{\"label\":\"10 min\",\"checked\":\"true\"},{\"label\":\"15 min\",\"checked\":\"false\"}]"
+  },
+  {
+    "name": "C33 390: click → running runway with my own event ≤30 s, ≤1 wrong click",
+    "ok": true,
+    "detail": "371 ms; 0 wrong clicks; Budget review | · | 14:30 | Your event | 23 min | left until Budget review | Now | 10 min "
+  },
+  {
+    "name": "C33 390: no console errors",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "C20 off: name and time kept, message linked, nothing saved",
+    "ok": true,
+    "detail": "{\"state\":\"form\",\"card\":\"Event name | Time it starts | 08:55 has already passed today. | Get ready before | 5 min | 10 min | 15 min | Repeat on weekdays | Gentle chime when it's time | No account. No calendar access. | Use tomorrow | Cancel\",\"primary\":\"Use tomorrow\",\"nameVal\":\"Budget review\",\"timeVal\":\"08:55\",\"describedBy\":\"time-error\",\"errorText\":\"08:55 has already passed today.\",\"stored\":null}"
+  },
+  {
+    "name": "C20 off: primary reads 'Use tomorrow'",
+    "ok": true,
+    "detail": "Use tomorrow"
+  },
+  {
+    "name": "C20 off: activating saves one day later and reads 'Tomorrow · 08:55'",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"card\":\"Budget review | · | Tomorrow · 08:55 | Your event | 23 h 55 min | left until Budget review | Now | 10 min | Fri 09:00 | Sat 08:55 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event\",\"stored\":{\"name\":\"Budget review\",\"time\":\"08:55\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796950810461,\"date\":\"2026-12-12\"}}"
+  },
+  {
+    "name": "C20 on (repeat): primary reads 'Use the next weekday'",
+    "ok": true,
+    "detail": "Use the next weekday | Event name | Time it starts | 08:55 has already passed today"
+  },
+  {
+    "name": "C20 on: nothing saved before the primary is used",
+    "ok": true,
+    "detail": "null"
+  },
+  {
+    "name": "C20 on: activating saves the next weekday (Monday 2026-12-14) and says Monday",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"card\":\"Budget review | · | Monday · 08:55 | Your event | 2 days 23 h 55 min | left until Budget review | Now | 10 min | Fri 09:00 | Mon 08:55 | Preview the 10-minute cue | Use my own event | Saved in this browser only. Forget this event\",\"stored\":{\"name\":\"Budget review\",\"time\":\"08:55\",\"leadMinutes\":10,\"repeatWeekdays\":true,\"chime\":false,\"savedAt\":1796950810493,\"date\":\"2026-12-14\"}}"
+  },
+  {
+    "name": "C20: 00:10 entered at 23:49 is accepted with a figure near 21 min",
+    "ok": true,
+    "detail": "runway | Wind down | · | 00:10 | Your event | 21 min | left until Wind down | Now | 10 min | 23:49 | 00:10 | "
+  },
+  {
+    "name": "C22 1366/runway: every tab stop paints a focus indicator",
+    "ok": true,
+    "detail": "14 stops; first=BUTTON:Preview the 10-minute cue"
+  },
+  {
+    "name": "C22 1366/runway-saved: every tab stop paints a focus indicator",
+    "ok": true,
+    "detail": "14 stops; first=BUTTON:Preview the 15-minute cue"
+  },
+  {
+    "name": "C22 1366/now: every tab stop paints a focus indicator",
+    "ok": true,
+    "detail": "14 stops; first=BUTTON:Set the next event"
+  },
+  {
+    "name": "C22 1366/passed: every tab stop paints a focus indicator",
+    "ok": true,
+    "detail": "14 stops; first=BUTTON:Use tomorrow"
+  },
+  {
+    "name": "C22 1366/form: Enter on 'Use my own event' opens the form and focuses the name",
+    "ok": true,
+    "detail": "event-name-input"
+  },
+  {
+    "name": "C22 1366/form: every focus stop in the form paints a ring",
+    "ok": true,
+    "detail": "event-name-input > event-time-input > event-time-input > event-time-input > event-time-input > 5 min > 10 min > 15 min > on > on > Start the runway > Cancel"
+  },
+  {
+    "name": "C22 1366: the time input keeps a visible ring on all 4 internal stops",
+    "ok": true,
+    "detail": "[\"event-time-input:3px solid rgb(15, 107, 99):fv=true\",\"event-time-input:3px solid rgb(15, 107, 99):fv=true\",\"event-time-input:3px solid rgb(15, 107, 99):fv=true\",\"event-time-input:3px none rgb(23, 33, 31):fv=false\",\"button:3px solid rgb(15, 107, 99):fv=true\"]"
+  },
+  {
+    "name": "C22 390/runway: every tab stop paints a focus indicator",
+    "ok": true,
+    "detail": "14 stops; first=BUTTON:Preview the 10-minute cue"
+  },
+  {
+    "name": "C22 390/runway-saved: every tab stop paints a focus indicator",
+    "ok": true,
+    "detail": "14 stops; first=BUTTON:Preview the 15-minute cue"
+  },
+  {
+    "name": "C22 390/now: every tab stop paints a focus indicator",
+    "ok": true,
+    "detail": "14 stops; first=BUTTON:Set the next event"
+  },
+  {
+    "name": "C22 390/passed: every tab stop paints a focus indicator",
+    "ok": true,
+    "detail": "14 stops; first=BUTTON:Use tomorrow"
+  },
+  {
+    "name": "C22 390/form: Enter on 'Use my own event' opens the form and focuses the name",
+    "ok": true,
+    "detail": "event-name-input"
+  },
+  {
+    "name": "C22 390/form: every focus stop in the form paints a ring",
+    "ok": true,
+    "detail": "event-name-input > event-time-input > event-time-input > event-time-input > event-time-input > 5 min > 10 min > 15 min > on > on > Start the runway > Cancel"
+  },
+  {
+    "name": "C22 390: the time input keeps a visible ring on all 4 internal stops",
+    "ok": true,
+    "detail": "[\"event-time-input:3px solid rgb(15, 107, 99):fv=true\",\"event-time-input:3px solid rgb(15, 107, 99):fv=true\",\"event-time-input:3px solid rgb(15, 107, 99):fv=true\",\"event-time-input:3px none rgb(23, 33, 31):fv=false\",\"button:3px solid rgb(15, 107, 99):fv=true\"]"
+  },
+  {
+    "name": "C22: Space and Enter both activate a lead chip",
+    "ok": true,
+    "detail": "space->true enter->true"
+  },
+  {
+    "name": "C22: Enter in the name field is equivalent to Start the runway",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"card\":\"Budget review | · | 15:30 | Your event | 1 h 23 min | left until Budget review | Now | 5 min | 14:07 | 15:30 | Pre"
+  },
+  {
+    "name": "C22: 60 Tabs cycle through the page's controls without trapping",
+    "ok": true,
+    "detail": "3 distinct: BUTTON:Preview the 10-minute cu / BUTTON:Use my own event / BODY:Time Runway\n\nSee how lon"
+  },
+  {
+    "name": "C22: Shift+Tab moves back one control",
+    "ok": true,
+    "detail": "BUTTON:Use my own event"
+  }
+]

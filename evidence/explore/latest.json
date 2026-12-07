@@ -2,7 +2,7 @@
   "url": "http://localhost:5188",
   "seed": 42,
   "steps_per_viewport": 20,
-  "checked_at": "2026-12-07T10:26:15.738Z",
+  "checked_at": "2026-12-07T11:17:02.202Z",
   "viewports": [
     {
       "viewport": "desktop",
@@ -155,20 +155,20 @@
         {
           "step": 3,
           "action": "dblclick",
-          "targetIdx": 1,
-          "label": "button:Use my own event"
+          "targetIdx": 0,
+          "label": "button:Back to the runway"
         },
         {
           "step": 4,
           "action": "click",
-          "targetIdx": 2,
-          "label": "button:5 min"
+          "targetIdx": 0,
+          "label": "button:Back to the runway"
         },
         {
           "step": 5,
           "action": "click",
-          "targetIdx": 7,
-          "label": "button:Start the runway"
+          "targetIdx": 1,
+          "label": "button:Use my own event"
         },
         {
           "step": 6,

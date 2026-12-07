@@ -1,0 +1,355 @@
+{
+  "at": "2026-12-07T05:50:00.000Z",
+  "runs": {
+    "390": {
+      "steps": [
+        {
+          "t": "0.2",
+          "name": "load",
+          "detail": "Time Runway | See how long until your next event. | Type the one thing that comes next. Time Runway shows the gap, then gives you a calm cue when it's time to get ready. | Standup | · | 14:02 | Example | 12 min"
+        },
+        {
+          "t": "0.2",
+          "name": "tab 1",
+          "detail": "BUTTON[button] Preview the 10-minute cue"
+        },
+        {
+          "t": "0.2",
+          "name": "tab 2",
+          "detail": "BUTTON[button] Use my own event"
+        },
+        {
+          "t": "0.2",
+          "name": "reached form link",
+          "detail": "true"
+        },
+        {
+          "t": "0.3",
+          "name": "form open",
+          "detail": "form"
+        },
+        {
+          "t": "0.3",
+          "name": "form geometry",
+          "detail": "[\"event-name-input:276-324\",\"event-time-input:362-410\",\"5 min:448-492\",\"10 min:448-492\",\"15 min:448-492\",\"on:502-546\",\"on:546-590\",\"Start the runway:639-687\",\"Cancel:699-747\"]"
+        },
+        {
+          "t": "0.3",
+          "name": "focus after open",
+          "detail": "INPUT[text] "
+        },
+        {
+          "t": "0.3",
+          "name": "after tab in form",
+          "detail": "INPUT[time] "
+        },
+        {
+          "t": "0.3",
+          "name": "typed time",
+          "detail": "[\"text=Project sync\",\"time=14:30\",\"checkbox=on\",\"checkbox=on\"]"
+        },
+        {
+          "t": "0.4",
+          "name": "reached Start the runway",
+          "detail": "true focus=BUTTON[submit] Start the runway"
+        },
+        {
+          "t": "0.6",
+          "name": "runway",
+          "detail": "{\"state\":\"runway\",\"text\":\"Project sync\\n·\\n14:30\\n\\nYour event\\n40 min\\nleft until Project sync\\nNow\\n10 min\\n13:50\\n14:30\\nPreview the 10-minute cue\\nUse my own event\\n\\nSaved in this browser only. Forget this event\"}"
+        },
+        {
+          "t": "0.6",
+          "name": "reached preview",
+          "detail": "true focus=BUTTON[button] Preview the 10-minute cue"
+        },
+        {
+          "t": "0.8",
+          "name": "cue",
+          "detail": "{\"state\":\"cue\",\"text\":\"Get ready\\n\\nProject sync is in 10 minutes.\\n\\nFinish the sentence, then close the tab.\\n\\nThis is a preview.\\n\\nBack to the runway\"}"
+        }
+      ],
+      "elapsedToRunway": "0.6",
+      "errors": [],
+      "formGeom": {
+        "fields": [
+          {
+            "label": "event-name-input",
+            "tag": "INPUT",
+            "type": "text",
+            "top": 276,
+            "bottom": 324,
+            "w": 316,
+            "h": 48,
+            "inFold": true
+          },
+          {
+            "label": "event-time-input",
+            "tag": "INPUT",
+            "type": "time",
+            "top": 362,
+            "bottom": 410,
+            "w": 316,
+            "h": 48,
+            "inFold": true
+          },
+          {
+            "label": "5 min",
+            "tag": "BUTTON",
+            "type": "button",
+            "top": 448,
+            "bottom": 492,
+            "w": 78,
+            "h": 44,
+            "inFold": true
+          },
+          {
+            "label": "10 min",
+            "tag": "BUTTON",
+            "type": "button",
+            "top": 448,
+            "bottom": 492,
+            "w": 78,
+            "h": 44,
+            "inFold": true
+          },
+          {
+            "label": "15 min",
+            "tag": "BUTTON",
+            "type": "button",
+            "top": 448,
+            "bottom": 492,
+            "w": 78,
+            "h": 44,
+            "inFold": true
+          },
+          {
+            "label": "on",
+            "tag": "INPUT",
+            "type": "checkbox",
+            "top": 502,
+            "bottom": 546,
+            "w": 44,
+            "h": 44,
+            "inFold": true
+          },
+          {
+            "label": "on",
+            "tag": "INPUT",
+            "type": "checkbox",
+            "top": 546,
+            "bottom": 590,
+            "w": 44,
+            "h": 44,
+            "inFold": true
+          },
+          {
+            "label": "Start the runway",
+            "tag": "BUTTON",
+            "type": "submit",
+            "top": 639,
+            "bottom": 687,
+            "w": 316,
+            "h": 48,
+            "inFold": true
+          },
+          {
+            "label": "Cancel",
+            "tag": "BUTTON",
+            "type": "button",
+            "top": 699,
+            "bottom": 747,
+            "w": 316,
+            "h": 48,
+            "inFold": true
+          }
+        ],
+        "innerH": 760,
+        "scrollH": 977
+      },
+      "runway": {
+        "state": "runway",
+        "text": "Project sync\n·\n14:30\n\nYour event\n40 min\nleft until Project sync\nNow\n10 min\n13:50\n14:30\nPreview the 10-minute cue\nUse my own event\n\nSaved in this browser only. Forget this event"
+      },
+      "cue": {
+        "state": "cue",
+        "text": "Get ready\n\nProject sync is in 10 minutes.\n\nFinish the sentence, then close the tab.\n\nThis is a preview.\n\nBack to the runway"
+      }
+    },
+    "1366": {
+      "steps": [
+        {
+          "t": "0.2",
+          "name": "load",
+          "detail": "Time Runway | See how long until your next event. | Type the one thing that comes next. Time Runway shows the gap, then gives you a calm cue when it's time to get ready. | Standup | · | 14:02 | Example | 12 min"
+        },
+        {
+          "t": "0.2",
+          "name": "tab 1",
+          "detail": "BUTTON[button] Preview the 10-minute cue"
+        },
+        {
+          "t": "0.2",
+          "name": "tab 2",
+          "detail": "BUTTON[button] Use my own event"
+        },
+        {
+          "t": "0.2",
+          "name": "reached form link",
+          "detail": "true"
+        },
+        {
+          "t": "0.3",
+          "name": "form open",
+          "detail": "form"
+        },
+        {
+          "t": "0.3",
+          "name": "form geometry",
+          "detail": "[\"event-name-input:236-284\",\"event-time-input:236-284\",\"5 min:324-368\",\"10 min:324-368\",\"15 min:324-368\",\"on:380-424\",\"on:380-424\",\"Start the runway:474-522\",\"Cancel:474-522\"]"
+        },
+        {
+          "t": "0.4",
+          "name": "focus after open",
+          "detail": "INPUT[text] "
+        },
+        {
+          "t": "0.4",
+          "name": "after tab in form",
+          "detail": "INPUT[time] "
+        },
+        {
+          "t": "0.4",
+          "name": "typed time",
+          "detail": "[\"text=Project sync\",\"time=14:30\",\"checkbox=on\",\"checkbox=on\"]"
+        },
+        {
+          "t": "0.4",
+          "name": "reached Start the runway",
+          "detail": "true focus=BUTTON[submit] Start the runway"
+        },
+        {
+          "t": "0.6",
+          "name": "runway",
+          "detail": "{\"state\":\"runway\",\"text\":\"Project sync\\n·\\n14:30\\n\\nYour event\\n40 min\\nleft until Project sync\\nNow\\n10 min\\n13:50\\n14:30\\nPreview the 10-minute cue\\nUse my own event\\n\\nSaved in this browser only. Forget this event\"}"
+        },
+        {
+          "t": "0.6",
+          "name": "reached preview",
+          "detail": "true focus=BUTTON[button] Preview the 10-minute cue"
+        },
+        {
+          "t": "0.8",
+          "name": "cue",
+          "detail": "{\"state\":\"cue\",\"text\":\"Get ready\\n\\nProject sync is in 10 minutes.\\n\\nFinish the sentence, then close the tab.\\n\\nThis is a preview.\\n\\nBack to the runway\\n\\n14:30\\nstarts at\"}"
+        }
+      ],
+      "elapsedToRunway": "0.6",
+      "errors": [],
+      "formGeom": {
+        "fields": [
+          {
+            "label": "event-name-input",
+            "tag": "INPUT",
+            "type": "text",
+            "top": 236,
+            "bottom": 284,
+            "w": 340,
+            "h": 48,
+            "inFold": true
+          },
+          {
+            "label": "event-time-input",
+            "tag": "INPUT",
+            "type": "time",
+            "top": 236,
+            "bottom": 284,
+            "w": 295,
+            "h": 48,
+            "inFold": true
+          },
+          {
+            "label": "5 min",
+            "tag": "BUTTON",
+            "type": "button",
+            "top": 324,
+            "bottom": 368,
+            "w": 78,
+            "h": 44,
+            "inFold": true
+          },
+          {
+            "label": "10 min",
+            "tag": "BUTTON",
+            "type": "button",
+            "top": 324,
+            "bottom": 368,
+            "w": 78,
+            "h": 44,
+            "inFold": true
+          },
+          {
+            "label": "15 min",
+            "tag": "BUTTON",
+            "type": "button",
+            "top": 324,
+            "bottom": 368,
+            "w": 78,
+            "h": 44,
+            "inFold": true
+          },
+          {
+            "label": "on",
+            "tag": "INPUT",
+            "type": "checkbox",
+            "top": 380,
+            "bottom": 424,
+            "w": 44,
+            "h": 44,
+            "inFold": true
+          },
+          {
+            "label": "on",
+            "tag": "INPUT",
+            "type": "checkbox",
+            "top": 380,
+            "bottom": 424,
+            "w": 44,
+            "h": 44,
+            "inFold": true
+          },
+          {
+            "label": "Start the runway",
+            "tag": "BUTTON",
+            "type": "submit",
+            "top": 474,
+            "bottom": 522,
+            "w": 174,
+            "h": 48,
+            "inFold": true
+          },
+          {
+            "label": "Cancel",
+            "tag": "BUTTON",
+            "type": "button",
+            "top": 474,
+            "bottom": 522,
+            "w": 101,
+            "h": 48,
+            "inFold": true
+          }
+        ],
+        "innerH": 625,
+        "scrollH": 716
+      },
+      "runway": {
+        "state": "runway",
+        "text": "Project sync\n·\n14:30\n\nYour event\n40 min\nleft until Project sync\nNow\n10 min\n13:50\n14:30\nPreview the 10-minute cue\nUse my own event\n\nSaved in this browser only. Forget this event"
+      },
+      "cue": {
+        "state": "cue",
+        "text": "Get ready\n\nProject sync is in 10 minutes.\n\nFinish the sentence, then close the tab.\n\nThis is a preview.\n\nBack to the runway\n\n14:30\nstarts at"
+      }
+    }
+  }
+}

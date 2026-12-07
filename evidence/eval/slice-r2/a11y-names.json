@@ -1,0 +1,122 @@
+{
+  "390": {
+    "names": [
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "name": "Event name"
+      },
+      {
+        "tag": "INPUT",
+        "type": "time",
+        "name": "Time it starts"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "name": "5 min"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "name": "10 min"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "name": "15 min"
+      },
+      {
+        "tag": "INPUT",
+        "type": "checkbox",
+        "name": "Repeat on weekdays"
+      },
+      {
+        "tag": "INPUT",
+        "type": "checkbox",
+        "name": "Gentle chime when it's time"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "name": "Start the runway"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "name": "Cancel"
+      }
+    ],
+    "geo": {
+      "boxRight": 81,
+      "spanLeft": 79,
+      "gap": -2,
+      "boxW": 44,
+      "boxH": 44,
+      "labelW": 316,
+      "labelH": 44
+    },
+    "labelClickToggles": true,
+    "hasA11ySnapshot": false
+  },
+  "1366": {
+    "names": [
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "name": "Event name"
+      },
+      {
+        "tag": "INPUT",
+        "type": "time",
+        "name": "Time it starts"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "name": "5 min"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "name": "10 min"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "name": "15 min"
+      },
+      {
+        "tag": "INPUT",
+        "type": "checkbox",
+        "name": "Repeat on weekdays"
+      },
+      {
+        "tag": "INPUT",
+        "type": "checkbox",
+        "name": "Gentle chime when it's time"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "name": "Start the runway"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "name": "Cancel"
+      }
+    ],
+    "geo": {
+      "boxRight": 352,
+      "spanLeft": 350,
+      "gap": -2,
+      "boxW": 44,
+      "boxH": 44,
+      "labelW": 187,
+      "labelH": 44
+    },
+    "labelClickToggles": true,
+    "hasA11ySnapshot": false
+  }
+}

@@ -100,7 +100,7 @@
     {
       "name": "C4 figure agrees",
       "ok": true,
-      "detail": "39 min vs ~39"
+      "detail": "38 min vs ~38"
     },
     {
       "name": "C4 no badge",
@@ -120,7 +120,7 @@
     {
       "name": "C11 storage shape",
       "ok": true,
-      "detail": "{\"name\":\"Design review\",\"time\":\"19:35\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796640964291}"
+      "detail": "{\"name\":\"Design review\",\"time\":\"19:55\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796642247625}"
     },
     {
       "name": "C6 cue on the test clock",
@@ -240,7 +240,7 @@
     {
       "name": "C15 names Monday 18:00",
       "ok": true,
-      "detail": "Project Sync · 18:00 · the next one is Monday at 18:00"
+      "detail": "18:00 has already passed today. Project Sync Use the next weekday Choose another time 18:00 next Monday"
     },
     {
       "name": "C15 next weekday label",
@@ -345,12 +345,12 @@
     {
       "name": "C26 mobile form primary above fold",
       "ok": true,
-      "detail": "{\"x\":37,\"y\":639.328125,\"width\":316,\"height\":48}"
+      "detail": "{\"x\":37,\"y\":639.328125,\"width\":186,\"height\":48}"
     },
     {
       "name": "C33 mobile cancel above fold",
       "ok": true,
-      "detail": "{\"x\":37,\"y\":699.328125,\"width\":316,\"height\":48}"
+      "detail": "{\"x\":235,\"y\":639.328125,\"width\":118,\"height\":48}"
     },
     {
       "name": "C26 mobile form no overflow",
@@ -360,7 +360,7 @@
     {
       "name": "C26 mobile cue primary above fold",
       "ok": true,
-      "detail": "{\"x\":37,\"y\":414.109375,\"width\":316,\"height\":48}"
+      "detail": "{\"x\":37,\"y\":490.109375,\"width\":316,\"height\":48}"
     },
     {
       "name": "C26 mobile cue no overflow",
@@ -370,7 +370,7 @@
     {
       "name": "C26 mobile passed primary above fold",
       "ok": true,
-      "detail": "{\"x\":37,\"y\":401.359375,\"width\":316,\"height\":48}"
+      "detail": "{\"x\":37,\"y\":452.5625,\"width\":316,\"height\":48}"
     },
     {
       "name": "C26 mobile passed no overflow",

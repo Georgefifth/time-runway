@@ -27,6 +27,8 @@ describe("formatRemaining", () => {
   it("uses days from 24 hours, keeping non-zero minutes", () => {
     expect(formatRemaining(2 * DAY + 23 * HOUR)).toBe("2 days 23 h");
     expect(formatRemaining(2 * DAY + 22 * HOUR + 50 * MINUTE)).toBe("2 days 22 h 50 min");
+    expect(formatRemaining(DAY + 10 * MINUTE)).toBe("1 day 0 h 10 min");
+    expect(formatRemaining(2 * DAY)).toBe("2 days 0 h");
   });
 });
 

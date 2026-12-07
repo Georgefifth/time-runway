@@ -56,7 +56,7 @@ export function formatRemaining(ms: number): string {
   const days = Math.floor(total / (24 * 60));
   const hours = Math.floor((total % (24 * 60)) / 60);
   const minutes = total % 60;
-  const head = `${days} days ${hours} h`;
+  const head = `${days} ${days === 1 ? "day" : "days"} ${hours} h`;
   return minutes === 0 ? head : `${head} ${minutes} min`;
 }
 

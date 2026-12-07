@@ -1,0 +1,37 @@
+[
+  {
+    "name": "C1: h1, 24-word subline, 'Example' badge, event line Standup · 14:19, figure 12 min, caption, band with Now + '10 min', sample line, preview button",
+    "ok": true,
+    "detail": "{\"event\":\"Standup · 14:19\",\"fig\":\"12 min\",\"flag\":\"10 min\",\"band\":\"Now | 10 min\",\"words\":24}"
+  },
+  {
+    "name": "C1: every pinned element inside 1366x625 and no shift over the next 1 s",
+    "ok": true,
+    "detail": "{\"h1\":{\"top\":62,\"bottom\":103},\"sub\":{\"top\":115,\"bottom\":167},\"card\":{\"top\":183,\"bottom\":573},\"band\":{\"top\":364,\"bottom\":420},\"primary\":{\"top\":466,\"bottom\":514}}"
+  },
+  {
+    "name": "C1: no layout shift after load",
+    "ok": true,
+    "detail": "loadMs=157 shifted=false cls=0.0012595079948294601"
+  },
+  {
+    "name": "C2: preview within 2 s with the pinned lines, one instruction ≤120 chars ending in one full stop, one primary 'Back to the runway', no 'I've switched', text stable at 1.5 s and 3.0 s",
+    "ok": true,
+    "detail": "65 ms; instr=\"Finish the sentence, then close the tab.\" bg=rgb(255, 255, 255); stable=true"
+  },
+  {
+    "name": "C3: back returns the Example with the same clock, 12 min and focus on the preview button",
+    "ok": true,
+    "detail": "{\"state\":\"runway\",\"badge\":\"Example\",\"time\":\"14:19\",\"figure\":\"12 min\",\"focus\":\"Preview the 10-minute cue\"}"
+  },
+  {
+    "name": "C4: own event shows the name and HH:MM, no 'Example', 'Saved in this browser only', figure within 1 minute",
+    "ok": false,
+    "detail": "{\"state\":\"runway\",\"name\":\"Vendor call\",\"time\":\"19:50\",\"badge\":\"Your event\",\"note\":\"Saved in this browser only. Forget this event\",\"figure\":\"5 h 43 min\",\"expected\":\"38.71\"}"
+  },
+  {
+    "name": "regression: no console errors on the landing flow",
+    "ok": true,
+    "detail": ""
+  }
+]
