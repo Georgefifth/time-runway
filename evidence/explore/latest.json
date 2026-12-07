@@ -1,0 +1,274 @@
+{
+  "url": "http://localhost:5188",
+  "seed": 42,
+  "steps_per_viewport": 20,
+  "checked_at": "2026-12-07T10:26:15.738Z",
+  "viewports": [
+    {
+      "viewport": "desktop",
+      "steps_executed": 20,
+      "violation": null,
+      "trace": [
+        {
+          "step": 1,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Use my own event"
+        },
+        {
+          "step": 2,
+          "action": "click",
+          "targetIdx": 7,
+          "label": "button:Start the runway"
+        },
+        {
+          "step": 3,
+          "action": "fill",
+          "targetIdx": 1,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:time"
+        },
+        {
+          "step": 4,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:5 min"
+        },
+        {
+          "step": 5,
+          "action": "click",
+          "targetIdx": 7,
+          "label": "button:Start the runway"
+        },
+        {
+          "step": 6,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:5 min"
+        },
+        {
+          "step": 7,
+          "action": "check",
+          "targetIdx": 6,
+          "label": "input:chime"
+        },
+        {
+          "step": 8,
+          "action": "dblclick",
+          "targetIdx": 2,
+          "label": "button:5 min"
+        },
+        {
+          "step": 9,
+          "action": "click",
+          "targetIdx": 4,
+          "label": "button:15 min"
+        },
+        {
+          "step": 10,
+          "action": "reload",
+          "label": "page.reload()"
+        },
+        {
+          "step": 11,
+          "action": "dblclick",
+          "targetIdx": 1,
+          "label": "button:Use my own event"
+        },
+        {
+          "step": 12,
+          "action": "click",
+          "targetIdx": 4,
+          "label": "button:15 min"
+        },
+        {
+          "step": 13,
+          "action": "fill",
+          "targetIdx": 0,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:Project Sync"
+        },
+        {
+          "step": 14,
+          "action": "fill",
+          "targetIdx": 0,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:Project Sync"
+        },
+        {
+          "step": 15,
+          "action": "fill",
+          "targetIdx": 0,
+          "value": "",
+          "label": "input:Project Sync"
+        },
+        {
+          "step": 16,
+          "action": "click",
+          "targetIdx": 7,
+          "label": "button:Start the runway"
+        },
+        {
+          "step": 17,
+          "action": "fill",
+          "targetIdx": 0,
+          "value": "",
+          "label": "input:Project Sync"
+        },
+        {
+          "step": 18,
+          "action": "click",
+          "targetIdx": 7,
+          "label": "button:Start the runway"
+        },
+        {
+          "step": 19,
+          "action": "click",
+          "targetIdx": 7,
+          "label": "button:Start the runway"
+        },
+        {
+          "step": 20,
+          "action": "dblclick",
+          "targetIdx": 4,
+          "label": "button:15 min"
+        }
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "steps_executed": 20,
+      "violation": null,
+      "trace": [
+        {
+          "step": 1,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Preview the 10-minute cue"
+        },
+        {
+          "step": 2,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:Back to the runway"
+        },
+        {
+          "step": 3,
+          "action": "dblclick",
+          "targetIdx": 1,
+          "label": "button:Use my own event"
+        },
+        {
+          "step": 4,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:5 min"
+        },
+        {
+          "step": 5,
+          "action": "click",
+          "targetIdx": 7,
+          "label": "button:Start the runway"
+        },
+        {
+          "step": 6,
+          "action": "fill",
+          "targetIdx": 1,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:time"
+        },
+        {
+          "step": 7,
+          "action": "dblclick",
+          "targetIdx": 2,
+          "label": "button:5 min"
+        },
+        {
+          "step": 8,
+          "action": "check",
+          "targetIdx": 5,
+          "label": "input:repeat"
+        },
+        {
+          "step": 9,
+          "action": "check",
+          "targetIdx": 6,
+          "label": "input:chime"
+        },
+        {
+          "step": 10,
+          "action": "reload",
+          "label": "page.reload()"
+        },
+        {
+          "step": 11,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Use my own event"
+        },
+        {
+          "step": 12,
+          "action": "fill",
+          "targetIdx": 0,
+          "value": "-999999",
+          "label": "input:Project Sync"
+        },
+        {
+          "step": 13,
+          "action": "click",
+          "targetIdx": 3,
+          "label": "button:10 min"
+        },
+        {
+          "step": 14,
+          "action": "fill",
+          "targetIdx": 1,
+          "value": "",
+          "label": "input:time"
+        },
+        {
+          "step": 15,
+          "action": "fill",
+          "targetIdx": 0,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:Project Sync"
+        },
+        {
+          "step": 16,
+          "action": "click",
+          "targetIdx": 4,
+          "label": "button:15 min"
+        },
+        {
+          "step": 17,
+          "action": "dblclick",
+          "targetIdx": 8,
+          "label": "button:Cancel"
+        },
+        {
+          "step": 18,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Use my own event"
+        },
+        {
+          "step": 19,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:5 min"
+        },
+        {
+          "step": 20,
+          "action": "fill",
+          "targetIdx": 1,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:time"
+        }
+      ]
+    }
+  ],
+  "status": "ok",
+  "reproduced": null,
+  "flaky_warning": false,
+  "replay_command": "node scripts/browser/explore.mjs \"http://localhost:5188\" --seed 42 --steps 20 --out \"/home/yap/Hack/hack4service-neurohack/evidence/explore\""
+}

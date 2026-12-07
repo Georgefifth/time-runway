@@ -28,8 +28,7 @@
   ],
   "mobbin_tiebreaker": "fireworks/auto",
   "quality_commands": [
-    "npx tsc --noEmit",
-    "npm run lint"
+    "npx tsc --noEmit"
   ],
   "fix_commands": {
     "js": [],

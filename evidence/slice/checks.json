@@ -1,0 +1,471 @@
+{
+  "total": 93,
+  "failed": 0,
+  "results": [
+    {
+      "name": "C1 heading",
+      "ok": true,
+      "detail": "See how long until your next event."
+    },
+    {
+      "name": "C1 example badge",
+      "ok": true,
+      "detail": "Example"
+    },
+    {
+      "name": "C1 figure 12 min",
+      "ok": true,
+      "detail": "12 min"
+    },
+    {
+      "name": "C1 band has Now and 10 min",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C1 primary fully in 1366x625",
+      "ok": true,
+      "detail": "{\"x\":308,\"y\":460.765625,\"width\":250,\"height\":48}"
+    },
+    {
+      "name": "C2 preview sentence",
+      "ok": true,
+      "detail": "Standup is in 10 minutes."
+    },
+    {
+      "name": "C2 preview note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C2 single primary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C2 primary label",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C2 no I've switched",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C2 card stable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C2 preview card white",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C3 back restores focus",
+      "ok": true,
+      "detail": "preview"
+    },
+    {
+      "name": "C3 example returns",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C22 tab reaches a control",
+      "ok": true,
+      "detail": "open-form"
+    },
+    {
+      "name": "C22 visible focus ring",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C33 chips",
+      "ok": true,
+      "detail": "[\"5 min\",\"10 min\",\"15 min\"]"
+    },
+    {
+      "name": "C33 default 10",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C4 saved name",
+      "ok": true,
+      "detail": "Design review"
+    },
+    {
+      "name": "C4 figure agrees",
+      "ok": true,
+      "detail": "38 min vs ~38"
+    },
+    {
+      "name": "C4 no badge",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C4 saved note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C11 persistence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C11 storage shape",
+      "ok": true,
+      "detail": "{\"name\":\"Design review\",\"time\":\"19:05\",\"leadMinutes\":10,\"repeatWeekdays\":false,\"chime\":false,\"savedAt\":1796639259912}"
+    },
+    {
+      "name": "C6 cue on the test clock",
+      "ok": true,
+      "detail": "runway->cue"
+    },
+    {
+      "name": "C6 cue sentence",
+      "ok": true,
+      "detail": "Project Sync is in 10 minutes."
+    },
+    {
+      "name": "C6 cue surface",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C6 cue text colour",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C23 single primary on fired cue",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "C23 snooze is secondary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C23 back link exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C8 switched",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C8 sentence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C8 single primary next",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C9 snooze returns to runway",
+      "ok": true,
+      "detail": "runway"
+    },
+    {
+      "name": "C9 flag reads 5 min",
+      "ok": true,
+      "detail": "5 min"
+    },
+    {
+      "name": "C9 stored lead 5",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "C9 re-fire at 14:25",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C9 re-fire text",
+      "ok": true,
+      "detail": "Project Sync is in 5 minutes."
+    },
+    {
+      "name": "C12 now on arrival",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C12 now sentence",
+      "ok": true,
+      "detail": "Project Sync started 10 minutes ago."
+    },
+    {
+      "name": "C13 passed on arrival",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C13 passed sentence",
+      "ok": true,
+      "detail": "14:00 has already passed today."
+    },
+    {
+      "name": "C13 use tomorrow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C13 tomorrow runway",
+      "ok": true,
+      "detail": "Tomorrow · 14:00"
+    },
+    {
+      "name": "C13 hours format",
+      "ok": true,
+      "detail": "19 h 55 min"
+    },
+    {
+      "name": "C15 friday passed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C15 names Monday 18:00",
+      "ok": true,
+      "detail": "Project Sync · 18:00 · the next one is Monday at 18:00"
+    },
+    {
+      "name": "C15 next weekday label",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C15 runway Monday label",
+      "ok": true,
+      "detail": "Monday · 18:00"
+    },
+    {
+      "name": "C15 days format",
+      "ok": true,
+      "detail": "2 days 22 h 50 min"
+    },
+    {
+      "name": "C16 monday 20 min",
+      "ok": true,
+      "detail": "20 min"
+    },
+    {
+      "name": "C16 monday cue",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C17 21 min before midnight",
+      "ok": true,
+      "detail": "21 min"
+    },
+    {
+      "name": "C20 past error",
+      "ok": true,
+      "detail": "08:55 has already passed today."
+    },
+    {
+      "name": "C20 aria invalid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C20 describedby",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C20 primary use tomorrow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C20 name kept",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C20 nothing saved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C20 00:10 accepted",
+      "ok": true,
+      "detail": "runway"
+    },
+    {
+      "name": "C20 00:10 figure",
+      "ok": true,
+      "detail": "21 min"
+    },
+    {
+      "name": "C24 single live region",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C24 no per-second announcements",
+      "ok": true,
+      "detail": "before=0"
+    },
+    {
+      "name": "C24 one cue announcement",
+      "ok": true,
+      "detail": "after=1"
+    },
+    {
+      "name": "C23 reduced motion 0s",
+      "ok": true,
+      "detail": "0s"
+    },
+    {
+      "name": "C26 mobile runway primary above fold",
+      "ok": true,
+      "detail": "{\"x\":37,\"y\":495.859375,\"width\":316,\"height\":48}"
+    },
+    {
+      "name": "C26 mobile runway no overflow",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "C26 mobile form primary above fold",
+      "ok": true,
+      "detail": "{\"x\":37,\"y\":630.125,\"width\":316,\"height\":48}"
+    },
+    {
+      "name": "C33 mobile cancel above fold",
+      "ok": true,
+      "detail": "{\"x\":37,\"y\":690.125,\"width\":316,\"height\":48}"
+    },
+    {
+      "name": "C26 mobile form no overflow",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "C26 mobile cue primary above fold",
+      "ok": true,
+      "detail": "{\"x\":37,\"y\":408.90625,\"width\":316,\"height\":48}"
+    },
+    {
+      "name": "C26 mobile cue no overflow",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "C26 mobile passed primary above fold",
+      "ok": true,
+      "detail": "{\"x\":37,\"y\":396.15625,\"width\":316,\"height\":48}"
+    },
+    {
+      "name": "C26 mobile passed no overflow",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "C20 long name one line",
+      "ok": true,
+      "detail": "{\"x\":37,\"y\":243.375,\"width\":211,\"height\":26.390625}"
+    },
+    {
+      "name": "C20 long name title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C20 long name no overflow",
+      "ok": true,
+      "detail": "0/0"
+    },
+    {
+      "name": "C20 120-char name accepted",
+      "ok": true,
+      "detail": "120"
+    },
+    {
+      "name": "C15 long format no mobile overflow",
+      "ok": true,
+      "detail": "0/0"
+    },
+    {
+      "name": "C15 long format figure",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C29 chime two tones",
+      "ok": true,
+      "detail": "{\"contexts\":1,\"starts\":2}"
+    },
+    {
+      "name": "C29 chime count",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C30 storage fallback sentence",
+      "ok": true,
+      "detail": "This browser won't remember your event. It works until you close the tab."
+    },
+    {
+      "name": "C30 still runs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C30 flow completes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C32 same-origin only",
+      "ok": true,
+      "detail": "http://localhost:5188"
+    },
+    {
+      "name": "C31 no stray keys",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "C35 keep keeps event",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C35 focus back on forget",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C34 example returns",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C34 storage cleared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C34 focus on use my own event",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}
