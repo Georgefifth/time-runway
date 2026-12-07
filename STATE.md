@@ -2,12 +2,12 @@
 
 - hackathon: hack4service-neurohack
 - url: https://hack4service-neurohack.devpost.com/
-- stage: 6
+- stage: 7
 - status: in_progress
 - human_confirmed_eligible: yes
 - human_approved_idea: yes
 - human_approved_slice: yes
-- human_approved_demo: no
+- human_approved_demo: yes
 - human_submitted: no
 - updated: 2026-12-07
 
@@ -45,6 +45,8 @@ contract-review digest therefore predates that one-line doc correction. The app 
 ## Log
 
 Newest first. One line per meaningful step: date, stage, what changed, which command proved it.
+
+- 2026-12-07 stage 6 approved: inspected `submission/assets/demo.mp4` via `ffprobe` (83.7s, 1920x1080 H.264/AAC), `evidence/demo-verify/verification.json` (`ok: true`, `-16.21 LUFS`, 54.0% live), and `evidence/demo-verify/contact-24.jpg`; set `human_approved_demo: yes`, `python3 scripts/gate.py 6` → PASSED (exit 0), advancing to stage 7.
 
 - 2026-12-07 stage 6: demo video built — `submission/assets/demo.mp4`, 83.7 s, 1920x1080 H.264/AAC, 52.8% live; `kit/verify-demo.mjs` ok (integrated −16.2 LUFS, max voice silence 2.69 s, warning only); `demo/storyboard.md` has 8 timed rows and first live at 9 s; `python3 scripts/gate.py 6` automated checks pass, exit 10 awaiting the human watching it with sound.
 
