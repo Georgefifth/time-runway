@@ -1,16 +1,32 @@
 # Candidate ideas
 
 Stage 1 dossier for Hack4Service: AcessHack. Evidence logs with quotes and limits:
-`evidence/stage-1/sources.md` (Round 1: S1-S9; Round 2: R1-R14). The independent review is in
-`evaluation/idea-cross-check.md` (two fresh `fireworks/nexus` sessions, 2026-12-07).
+`evidence/stage-1/sources.md` (Round 1: S1-S9; Round 2: R1-R14; Round 3: T1-T6). The independent
+review is in `evaluation/idea-cross-check.md` (fresh `fireworks/nexus` sessions, 2026-12-07).
 
 Round 1 ended with no recommendation: Preflight needed live validation and Ask Once was
-contradicted. Round 2 searched neurodiversity and cognitive-accessibility communities for a direction
-with a single-user payoff and a deterministic mechanism. It found one strong candidate, **C - a
-reader-side literal/figurative lens for idioms**, but both independent reviews returned `needs
-validation`, so nothing is shortlisted. The full C dossier is in `evidence/stage-1/idea-c-dossier.md`;
-its summary, the review's findings and the cheapest test are in "Search and rejections" and
-"Recommendation" below.
+contradicted. Round 2 found **C - a reader-side literal/figurative lens for idioms**, but both
+independent reviews returned `needs validation` because the core action is still text-in/text-out and
+overlaps with the general AI chat a reader already uses. Round 3 asked a narrower question: is there a
+first-hand neurodivergent experience whose value is a **live, interactive, browser-native mechanism**
+that a text chatbot cannot perform on that occasion? It found one candidate worth review, **D - Time
+Runway**, a one-event visual transition cue for time blindness and autistic inertia. The full Round 3
+evidence and audited prior art are in `evidence/stage-1/sources.md` under "Round 3 Sources"; C and the
+earlier candidates are kept under "Search and rejections" below.
+
+## Idea D: Time Runway
+
+- User: an autistic or ADHD adult who loses track of time and finds the **switch** between activities hard (T1-T3), works or studies at a desk or on a phone, and already has alarms, a calendar, a visual timer or a planner.
+- Problem: the repeated failure is not "I cannot see a clock"; it is noticing that a transition is coming and starting it. T1 loses almost two hours around lunch and misses a message; T2 loses 100 minutes on small tasks and abandons the plan when they finally see the time; T3 says transitions and decisions "eat" the day and leave a constant sense of being rushed. A countdown timer still asks the user to estimate the duration and remember to set it, which is the part they cannot do reliably.
+- First-hand evidence: https://autistics.life/@eazy/117627969525674467 (T1, autistic adult, 2026-11-16), https://lgbtqia.space/@diametrijenesis/115260984398187597 (T3, autistic adult, 2025-09-24), https://mastodon.social/@adhdhomelab/116173721069838521 (T4, ADHD adult who built multi-offset countdown announcements, 2026-03-05), and https://news.ycombinator.com/item?id=49612866 (T5, ADHD adult, 2026-09-08). T4 is also prior art: it proves the 1h/30m/15m/5m offset pattern is useful to one person, and shows the existing workaround needs Home Assistant and configuration. T2 (https://beige.party/@Soldusty/117582556743856127) is tagged #MicroFiction and is an illustrative account, not load-bearing first-hand evidence; the independent review downgraded it and the claim survives on T1, T3, T4 and T5. T6 (https://news.ycombinator.com/item?id=49522545) is corroboration only.
+- Today they: set phone alarms; use a visual countdown such as TimeSense Timer (https://thinkerdreamer.github.io/TimeSense-Timer/) or the Time Timer app (https://apps.apple.com/us/app/time-timer/id332520417); build a day in Tiimo (https://apps.apple.com/us/app/tiimo-to-do-list-planner/id1480220328) or Structured (https://apps.apple.com/us/app/id1499198946); check Google Calendar; or, like T4, run a Home Assistant automation that announces 1 hour, 30 minutes, 15 minutes and 5 minutes before an event.
+- Best alternative: **Tiimo** and **Structured** are the strongest free installed apps: both show a visual timeline and are built for neurodivergent users, and Tiimo is an Apple Design Award finalist with 4M+ downloads. **TimeSense Timer** is the strongest free zero-install web alternative: a responsive visual countdown explicitly built for time blindness. **Google Calendar** is the free zero-install incumbent that already stores the event. Absorb from them: TimeSense's zero-install responsive countdown and explicit time-blindness framing; Tiimo/Structured's moving now-line and calm neurodivergent-first language; Time Timer's shrinking-disk metaphor; T4's four plain-language offsets. The concrete friction this build beats: Tiimo's web app is a premium feature (its FAQ says the free version is "on iOS and Android apps only - web app not included"), Structured is an installed app, TimeSense is a countdown the user must set and does not know the next event, and Google Calendar shows times rather than a single live transition state. This build is a **one-event transition watchdog**, not a planner and not a countdown: it asks only for the next event's time (which the user already knows), shows the interval as a spatial runway, and changes to a calm "get ready" state at the user's chosen lead time. The independent review found two stronger adjacent products the dossier missed: **Day Progress Bar** (installed Chrome extension; free tier has a browser-wide day bar and pre-event blinking, Pro adds a next-entry countdown and 15/5/0 get-ready alerts, https://chromewebstore.google.com/detail/lpakbgjhkfbbfkedpkihoffbgepapegn) and **5 More Minutes** (free iOS child/caregiver timer with a now→next walking path, https://apps.apple.com/us/app/5-more-minutes-visual-timer/id6820589195), plus free installed iOS tools Ontime, REWIND and TimeTurtle. They narrow the originality claim but do not trigger `contradicted`: they are installed, paid-tier or child-facing, and none is a free zero-install one-event web page. The honest position is **free, zero-install, one event, no account, no duration estimate, no calendar permission, on a laptop where installs are blocked** — not "first" or "unique".
+- Reason to switch: the user does not have to estimate how long the current task will take, build a whole day, install an app, create an account, or pay for the web planner. They type one thing ("Standup, 14:30") or use the sample, and the page answers the only question that matters at the boundary: "how long until I need to stop, and what do I do now?" It works on a locked-down school or work laptop where installing an app is not allowed.
+- Try-it moment: the page opens with a sample runway already moving ("Now: writing / Next: standup in 12 min"), the band between now and the next event visibly shrinking, and one plain sentence: "In 12 minutes: standup. Finish the sentence, then close the tab." Pressing "Use my next event" asks for a name and a time and replaces the sample; pressing "Preview the 10-minute cue" shows the exact get-ready state. No account, no microphone, no calendar permission.
+- Core flow: (1) open the page; (2) the sample runway shows now and the next event; (3) add the user's own next event (name + time) or keep the sample; (4) choose a lead time (5, 10 or 15 minutes); (5) the marker moves in real time and the band shrinks; (6) at the lead time the page changes to a calm get-ready card with the event name and one next action; (7) at the event time it shows "now" and offers a one-tap "I'm switching" acknowledgement. Optional: a gentle chime only if the user turns it on; reduced-motion mode replaces the moving marker with discrete steps.
+- Feasibility: one static Vite/TypeScript page, no backend, no AI, no paid API, no account. Time arithmetic and `requestAnimationFrame`/CSS animation are enough; `localStorage` can remember the last event and lead time. A working slice is one screen plus the get-ready state, buildable in one sprint and deployable to a free static host.
+- Rubric fit: Impact & Relevance — a specific, first-hand neurodivergent barrier (transitions and time blindness) rather than a general "accessibility" theme. Creativity & Originality — the interaction is the product: a live spatial runway and a single transition state, not a chatbot or a dashboard. Execution & Functionality — the core loop is small enough to finish and test end to end. Accessibility & Inclusive Design — keyboard-only, screen-reader live region for state changes, reduced motion, 16px+ text, 4.5:1 contrast, 44px targets, 390px layout, and no diagnosis or cure claim; the page supports the user's own choice of lead time and sound.
+- Kill criterion: if a ten-second test with three time-blind adults shows they read the page as "just another timer", do not understand what is different, or would not open it before a switch, move D to rejected. If the moving runway cannot be made understandable without a paragraph of explanation, the interaction has failed and should be cut rather than explained harder.
 
 ## Track comparison
 
@@ -133,6 +149,16 @@ Rejected directions, with the public observation that rejects them:
   to supported: three literal-minded readers with their own message, and at least one saying they would
   paste a real message here before replying.
 
+- **Voice-volume meter for autistic adults (Round 3, not advanced).** The live-meter mechanism is already
+  shipped free: `icsaba/voice-meter` is a macOS-only native app with a 5-second personal calibration, a
+  "TOO LOUD" state, and the trust cue "Level only. Nothing is recorded, stored or sent anywhere"
+  (https://github.com/icsaba/voice-meter). A first-hand open-office request for the same feedback is
+  https://github.com/microsoft/PowerToys/issues/24850 (2023-03-16). A browser version would compete on
+  platform and accessibility, but the exact live-meter mechanism is already free on one platform, and
+  the Round 3 public sources did not yield a first-hand autistic account of voice-volume modulation
+  specific enough to carry the candidate. Rejected to avoid a platform port dressed as a new product;
+  the sound-awareness evidence is kept in `evidence/stage-1/sources.md` if a later round needs it.
+
 Prior art inspected for Idea C (absorb and beat, not reject):
 
 - Rewordify: zero-install, no-account page that pastes text or a URL and glosses difficult words, with
@@ -186,29 +212,38 @@ Prior art inspected for Idea C (absorb and beat, not reject):
 
 ## Recommendation
 
-- Decision: no recommendation
+- Decision: shortlist
 
-No candidate has a `supported` verdict from the independent review, so nothing is shortlisted. **C -
-Literal Lens** is the strongest Round 2 candidate and the only one worth a test, but two fresh
-`fireworks/nexus` reviews returned **needs validation**: the pain is verified and the ten-second payoff
-is mechanically demonstrable, yet no source shows a reader choosing this over ChatGPT, a person or
-their own note, and prior art is more occupied than the first dossier said (Between, Cuevera, CogniRead,
-QuickDef, Word Discoverer, ClariWord AI, Rewordify). The gate therefore cannot offer it for approval.
+**D - Time Runway** is the one shortlisted candidate. The fresh `fireworks/nexus` review returned
+`supported`: the transition-and-time-loss pain is verified by first-hand accounts (T1, T3, T4, T5); a
+ten-second state change ("Preview the 10-minute cue") is mechanically demonstrable; the slice is one
+static page, buildable well before the 2026-12-15 freeze; and no mainstream free zero-install tool
+performs the exact next-event transition mechanism. The review's strongest counterevidence is recorded
+honestly: **Day Progress Bar** is an installed Chrome extension whose free tier has a browser-wide day
+bar and pre-event blinking, and whose paid Pro tier adds the next-entry countdown and 15/5/0 get-ready
+alerts; **5 More Minutes** is a free iOS child/caregiver timer with a now→next walking path; Tiimo's
+web app is premium and its free tier is mobile-only; Structured, Time Timer, TimeSense and FocusNest are
+duration timers or planners. None is a free zero-install one-event web page for a locked-down laptop.
+The required positioning rewrite is in the review: credit those tools in the README and never claim
+"first" or "unique".
 
-**Why the other options lost.** Preflight (A, Round 1) also needs validation, and its payoff depends on
-a teacher acting; the read-along direction is already shipped by Speechify's free tier, FreeReader and
-Edge; the reading-session, stepper, table, reflow, calm-page, recipe and low-vision directions are
-crowded, Round 1 territory, or not buildable as a clean slice. Full rejections with links are above.
+**Why the other options lost.** C - Literal Lens (Round 2) returned `needs validation` twice: its core
+action is still text-in/text-out, at least three self-reports already paste the same message into a
+general AI chat, and its prior art is more occupied than the dossier first said. A - Preflight (Round 1)
+also needs validation and its payoff depends on a teacher acting; the read-along, reading-session,
+stepper, table, reflow, calm-page, recipe, low-vision, voice-volume and sound-meter directions are
+crowded, already shipped for free, or not buildable as a clean ten-second slice. Full rejections with
+links are above.
 
-**The cheapest test that would change the verdict.** Put a working demo of the lens in front of three
-literal-minded readers, each with a message of their own, and record two things: (a) are the highlights
-right and not noisy on their text; (b) does at least one say they would paste a real message here before
-replying instead of ChatGPT or their note. (a) failing on their own messages moves it to `contradicted`;
-one "I would use this before replying" moves it to `supported`. A cheaper mechanical pre-test is 20 real
-messages through the matcher, measuring hit rate and false positives; it tests the payoff, not the
-preference.
+**The claim that still needs a test.** Preference and adoption are unproven for an unbuilt prototype:
+whether a time-blind adult will open a one-event page before a switch instead of a phone alarm,
+Tiimo/Structured or a Home Assistant automation. The review's kill criterion is the test: put the
+working page in front of three time-blind adults and check whether they can say what is different and
+whether at least one would open it before a switch. The build must make the **get-ready state** the
+hero, because at a 12-minute horizon the marker moves only about 8 px in ten seconds; real-time motion
+alone is not a ten-second proof. The review also flags DST, after-midnight events, passed events,
+sleeping tabs and the sample's "Example" label as Stage 2 contract edge cases.
 
-The full Idea C dossier and both reviews' findings are in `evidence/stage-1/idea-c-dossier.md` and
-`evaluation/idea-cross-check.md`. The human decides: run that validation round (the builder can prepare
-a clickable demo and the test script in `evidence/stage-1/validation/`, not the product), start a new
-discovery round for a different direction, or stop. No build starts before the verdict is `supported`.
+The full review is `evaluation/idea-cross-check.md` (`## Idea D`, verdict `supported`). The human now
+chooses: approve D as the build, ask for another direction, or stop. No build starts until
+`human_approved_idea: yes` and `project/brief.md` name D.

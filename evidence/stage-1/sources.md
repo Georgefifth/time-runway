@@ -541,3 +541,88 @@ back, so this round does not claim deaf evidence.
   alone. R1 says the literal image persists, and R14 says a studied list does not transfer, which
   suggests the pair; that is a hypothesis to test. The preference over ChatGPT, a person or the reader's
   own note is the specific unobserved thing.
+
+## Round 3 Sources
+
+Round 3 asked one narrower question: is there a first-hand neurodivergent experience whose core value is a **live, interactive, browser-native mechanism** that a text chatbot cannot perform on that occasion, with a ten-second try-it moment and no paid runtime API? Reddit's archive APIs were unavailable this round (Arctic Shift returned `Timeout. Maybe slow down a bit` on every query; PullPush returned `Rate limit exceeded`; `www.reddit.com`, `old.reddit.com`, `api.reddit.com` and the RSS search returned a network-policy block; Redlib mirrors returned Cloudflare/502). The round therefore used public Mastodon statuses (API `api/v1/statuses` and federated tag timelines), Hacker News Algolia, GitHub's API through the authenticated `gh` CLI, the public Wrong Planet Discourse search, the iTunes Search API, and the W3C WAI/COGA pages. No Reddit claim is made in Round 3.
+
+### T1. Autistic adult: lunch time and losing two hours
+- URL: https://autistics.life/@eazy/117627969525674467
+- Date: 2026-11-16. Mastodon, autistics.life.
+- Who: a self-identified autistic adult describing their own lunch routine.
+- Verbatim: "#timeblindness : I typically go to lunch between 11am and noon and if forced not to go until after then, get very dysregulated. Exceptionally rare that I can get into the kind of flow where I'd not notice before 1pm. Too many interruptions on my time. Anyway, my wife sent a text at 1:17pm asking if I could do an errand for her on my lunch break. I didn't even see it until almost 2 hours later. I'd gone to lunch at 11:33am."
+- What it establishes: a first-hand account of losing track of a transition (lunch) and of time passing, with a real consequence (missing a message for almost two hours). The person names both the routine boundary and the dysregulation when the boundary moves.
+- Limit: one person, one day; not prevalence. It does not show that a visual tool would help.
+
+### T2. AuDHD adult: 100 minutes disappear in small tasks (illustrative, not load-bearing)
+- URL: https://beige.party/@Soldusty/117582556743856127
+- Date: 2026-11-08. Mastodon, beige.party.
+- Who: a self-identified AuDHD adult posting a short account tagged #MicroFiction.
+- Verbatim: "How has it taken an hour & 40 minutes to get some nibbles, make a pot of tea, go to the WC & bring down an extra blanket? ... another two & a half hours passed before a suitable film was settled on. But upon realising the time, the thought of watching it was abandoned in favour of preparing supper..."
+- What it establishes: an illustrative account of time disappearing across small transitions and of the plan being abandoned once the person notices the clock. It is not counted as first-hand evidence because of the #MicroFiction tag; the independent review downgraded it and the claim survives on T1, T3, T4 and T5.
+- Limit: one person; explicitly micro-fiction.
+
+### T3. Autistic adult: transitions and decisions eat the day
+- URL: https://lgbtqia.space/@diametrijenesis/115260984398187597
+- Date: 2025-09-24. Mastodon, lgbtqia.space.
+- Who: a self-identified autistic adult describing their own time-management difficulty.
+- Verbatim: "My day can really get eaten up by time spent transitioning from one thing to another or trying to make decisions. It leaves me with a constant sense of being rushed and pressed for time. Trying to take note about where time goes exactly. Certain things eat up a lot more time than I realize and then, alternately, I will put off doing some very quick thing because I think it will take a much longer time."
+- What it establishes: the specific job is the **transition** and the **estimate**, not a lack of a clock. The person already keeps notes; they still lose the boundary. This is the closest first-hand statement of the transition-runway problem.
+- Limit: one person; no tool tested.
+
+### T4. ADHD adult who built multi-offset countdown announcements
+- URL: https://mastodon.social/@adhdhomelab/116173721069838521
+- Date: 2026-03-05. Mastodon, mastodon.social.
+- Who: a self-identified ADHD adult who built a Home Assistant automation for their own time blindness.
+- Verbatim: "The problem wasn't planning. It was feeling time pass. 2:30 PM means nothing to my brain. '15 minutes until Project Sync' = actionable. So I built countdown announcements at: 1 hour, 30 minutes, 15 minutes, 5 minutes."
+- What it establishes: (a) the person already uses a multi-offset countdown, so the **pattern** is proven useful to at least one time-blind adult; (b) the existing workaround needs Home Assistant, a hub and configuration, which is real friction; (c) the value is the sentence "15 minutes until X", not a number on a clock.
+- Limit: one builder; the automation is installed/self-hosted and not a product. Use as prior art and as evidence of the offset pattern, not as proof of demand for this build.
+
+### T5. ADHD adult: three or four hours vanish
+- URL: https://news.ycombinator.com/item?id=49612866
+- Date: 2026-09-08. Hacker News comment.
+- Who: a self-identified person with ADHD describing their own experience.
+- Verbatim: "People with ADHD have 'time blindness'; we don't process time the same way most people do. We often don't realize 3 or 4 hours have passed and there were other things we were supposed to do."
+- What it establishes: a second independent first-hand account of lost hours and missed obligations.
+- Limit: a short comment; no workaround described.
+
+### T6. ADHD adult: the time-blindness struggle is real
+- URL: https://news.ycombinator.com/item?id=49522545
+- Date: 2026-09-01. Hacker News comment.
+- Who: a self-identified person with ADHD.
+- Verbatim: "the time blindness struggle is real. I still t[ake]..."
+- What it establishes: corroboration only; the comment is truncated by the API preview and is not load-bearing.
+- Limit: weak, one line.
+
+### Prior art audited in Round 3 (what to absorb and what friction remains)
+
+- **TimeSense Timer** — free, zero-install web timer explicitly built for time blindness. Repository: https://github.com/ThinkerDreamer/TimeSense-Timer (4 stars, updated 2026-10-08); live: https://thinkerdreamer.github.io/TimeSense-Timer/. The README says the author "struggle[s] with time blindness" and "looked for Android and web apps for visual timers and couldn't find any that were attractive and exactly what I was looking for". The live page is a countdown with Hours/Minutes/Seconds, Start/Pause/Resume/Reset. Absorb: zero-install, responsive, the explicit time-blindness framing. Remaining friction: it is a **countdown the user must set**; it does not know the next event, does not show a now/next transition, and does not warn before a switch unless the user has already estimated the duration. This is the exact gap the candidate targets; the candidate must not claim to be the first visual timer.
+- **Tiimo** — free mobile app, paid web app. App Store: https://apps.apple.com/us/app/tiimo-to-do-list-planner/id1480220328; pricing/FAQ: https://www.tiimoapp.com/pricing. Tiimo's own FAQ says the free version is "on iOS and Android apps only - web app not included" and "The web app is one of the premium features". The app is a visual daily planner for neurodivergent users (Apple Design Award finalist, 4M+ downloads). Absorb: now/next visual timeline, calm neurodivergent-first language, "time agnosia" framing. Remaining friction: install and account; the web app is behind a trial/subscription; it is a full planner that asks the user to build a day, not a one-event transition watchdog.
+- **Structured** — free mobile app with a visual timeline. App Store: https://apps.apple.com/us/app/structured-daily-planner-todo/id1499198946. Its description: "Map your tasks and calendar onto a visual timeline, block your time with intention" and "whether you have ADHD or just have a lot on your plate"; 1.5M active users. Absorb: a moving now-line and a visual day. Remaining friction: installed app; time-blocking requires estimating task durations, which is the part the T3 account says is unreliable; no zero-install web page.
+- **Time Timer** — free app from the makers of the physical red disk; App Store: https://apps.apple.com/us/app/time-timer/id332520417. Its description: "Watch time disappear as the disk gets smaller". Absorb: the shrinking-disk metaphor, proven for decades. Remaining friction: one duration at a time; no next event; the user must set the timer.
+- **ADHD Home Lab's Home Assistant automation** — the multi-offset countdown pattern in T4 (1h/30m/15m/5m). Absorb: the four offsets and the plain sentence ("15 minutes until Project Sync"). Remaining friction: requires Home Assistant, a hub and YAML/automation setup; not a zero-install page and not shareable with a judge in ten seconds.
+- **Google Calendar** — free, zero-install, already on most phones. It shows events and sends notifications, but the default view is a list/grid of times, not a live spatial runway; it does not tell the user "the switch is now" as a single calm state. Use as the incumbent to beat on the *visual transition* mechanism, not on calendar storage.
+- **Ahloom** — open-source iOS visual scheduling and AI support for autism caregivers. Repository: https://github.com/Jeetkarsh/Ahloom (7 stars, updated 2026-06-03). Caregiver-facing, iOS, AI ("Noor"), sensory-budget tracking. Not the same user (the autistic adult themself) and not zero-install web; useful as evidence that calm visual scheduling is a real need, not as a direct competitor.
+- **Visual Schedule Builder Export** — a Chrome extension that exports a schedule to Google Calendar. Repository: https://github.com/Tsounguinzo/visual-schedule-builder-export (5 stars, updated 2025-08-02). Installed extension, requires a Google API key/client ID and a signed-in Chrome profile; class-schedule use, not a real-time transition runway.
+
+### Standards framing (not a demand)
+
+- W3C WCAG 2.2 SC 2.2.1 Timing Adjustable (Level A): https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html — "Users have adequate time to complete tasks"; the Understanding page is about giving users control over time limits. This is author-side framing for the product's own controls, not evidence that a transition tool is required.
+- W3C COGA "Making Content Usable": https://www.w3.org/TR/coga-usable/ — the user needs include "a time estimate for completing the task and any time limits" and help organising time and steps. This supports the *language* of the candidate (plain time estimates, no surprise limits), not a claim that the standard mandates the build.
+
+### Round 3 searches run
+
+- Arctic Shift Reddit API: `posts/search?subreddit=ADHD&query=time blindness`, `...&query=time blindness timer`, `subreddit=ADHD&limit=1`, and `comments/search?subreddit=ADHD&limit=1` — all returned `Timeout. Maybe slow down a bit`. PullPush `reddit/search/submission/?subreddit=ADHD&q=time blindness` returned `Rate limit exceeded`. Reddit JSON/RSS/old/api endpoints returned a network-policy block; Redlib instances returned Cloudflare or 502. No Round 3 Reddit quote is used.
+- Mastodon: federated tag timelines `#timeblindness`, `#actuallyautistic`, `#audhd`, `#autism`, `#adhd`, `#neurodivergent` (40 posts each, multiple pages) and direct status API reads for T1-T4. The tag timeline is a public sample, not a prevalence measure.
+- Hacker News Algolia: stories `time blindness`, `voice volume autism`, `sound sensitivity autism`, `AAC app`, `switch access`; comments `time blindness`, `I am autistic loud`, `autistic noise sensitivity`, `AAC device`, `dyscalculia`, `autistic too loud`, `autistic voice volume`, `speak too loud`, `loud voice autism`. Only the two time-blindness comments (T5, T6) were usable; the voice/volume/AAC queries returned no first-hand account specific enough to carry a candidate.
+- GitHub API (authenticated `gh`): repository searches `visual timer`, `time blindness`, `voice meter`, `sound level meter`, `visual schedule`, `AAC board`; issue searches `"time blindness"`, `"speak too loud"`, `"talk too loud" autistic`, `"voice volume" autistic`, `"volume control" autism`, `"too loud" autism`, `"sound sensitivity" autism`. The useful finds are TimeSense, Tiimo/Structured/Time Timer via the iTunes API, Ahloom, Visual Schedule Builder Export, `icsaba/voice-meter` (macOS voice meter; see below), `microsoft/PowerToys#24850` ("Feedback when speaking too loudly", 2023-03-16, first-hand open-office account), and `qiubaiying/Noise-meter-Demo` (iOS noise meter demo).
+- Wrong Planet Discourse public search (`https://discourse.wrongplanet.net/search.json`): `too loud`, `speak too loud`, `talk too loud`, `volume of voice`, `loud voice`, `time blindness`, `transition`. The results were mostly passing mentions; the strongest sensory quote was https://discourse.wrongplanet.net/t/131/11 ("I can still climb a wall from loud music, tags in shirts, and so on. So I'm never without ear plugs"). Kept as corroboration for a possible sound-awareness direction, not used as the load-bearing source for D.
+- iTunes Search API: `time timer`, `tiimo`, `voice meter`; used to verify price/description for Time Timer, Tiimo, Structured, Voice Meter Pro and Too Noisy. These are store listings, not independent reviews.
+- Direct pages: TimeSense repository and live page; Tiimo pricing/FAQ and App Store listing; Structured App Store listing; Time Timer App Store listing; Ahloom and Visual Schedule Builder Export repositories; WCAG 2.2.1 Understanding and COGA.
+
+### Round 3 unresolved
+
+- Whether a time-blind adult would open a one-event page before a switch instead of relying on their phone alarm, Tiimo/Structured, or a Home Assistant automation. T4 shows one adult built multi-offset announcements and uses them; it does not show that a browser page would be chosen. This is the honest post-build adoption question.
+- Whether the transition runway is visibly different from a countdown in ten seconds. The demo must show the next event and the "get ready" state, not just a shrinking bar.
+- Whether the page should ask for an event time (known) or a task duration (unknown). The candidate deliberately asks only for the event time; that is the design bet, and it is the part a test should challenge.
+- Sound-awareness / voice-volume directions were not advanced this round. `icsaba/voice-meter` (https://github.com/icsaba/voice-meter) is a free macOS-only native app with a live meter, a 5-second personal calibration, a "TOO LOUD" state and a "nothing is recorded" claim; `microsoft/PowerToys#24850` is a first-hand request for the same feedback in open offices. A browser version would compete on platform and accessibility, but the exact live-meter mechanism is already shipped for free on one platform, and the autism-specific first-hand evidence for voice volume was not found in the public sources reachable this round. It is recorded as a rejected direction, not shortlisted.
